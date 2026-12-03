@@ -182,7 +182,7 @@ model-index:
 
 ---
 
-## 5. Quick-Start: Evaluate `Affine.Earth` Live
+## 5. Quick-Start: Evaluate `Affine.Earth` Live (`POST /v1/responses` & `POST /v1/chat/completions`)
 
 ```bash
 # 1. Inspect Strict OpenRouter Schema V2 (2.4) Live Model Feed (is_ready: true)
