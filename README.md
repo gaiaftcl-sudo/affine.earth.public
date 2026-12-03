@@ -128,7 +128,7 @@ model-index:
 
 ## 1. December 2026 Certified Zero-Wrong (`wrong == 0`) SOTA Scorecard (`Wave AA e9a6bf2`)
 
-*(Certified **Wave AA `e9a6bf2`** live across all **11/11 cattle nodes** and verified across all **28,704 official rows** — **`8,819 / 28,704` (`30.72%`)** distinct closed at strict **`wrong == 0`**, **`ungraded == 0`**, `WRONG_RECORDS_FILE_LINES == 0` under G-07 benchmark blindness with `--fail-on-wrong`, plus `OPENROUTER_WIRE_PARITY_GATE: 8/8 PASS`.)*
+*(Certified **Wave AA `e9a6bf2`** live across all **11/11 cattle nodes** and verified across all **28,704 official rows** — **`8,819 / 28,704` (`30.72%`)** distinct closed at strict **`wrong == 0`**, **`ungraded == 0`**, `WRONG_RECORDS_FILE_LINES == 0` under G-07 benchmark blindness with `--fail-on-wrong`, plus `OPENROUTER_WIRE_PARITY_GATE: 9/9 PASS · 11/11 x 8 Gate E2E PASS`.)*
 
 | Suite | Closed / Total | Pass Rate | Wrong | Ungraded | Frontier SOTA Comparison |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -153,10 +153,10 @@ model-index:
 
 | Artifact | Target Architecture | Size / Gate | SHA-256 Digest | Hardware Float Opcodes |
 | :--- | :--- | :--- | :--- | ---: |
-| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `142,335,360` B · `LIMA_ELF_AUDIT` | `f936d0efd225253aa30f1ea2959bbdb64ccf47725252fa6c174605d985a1c2d8` | **`0`** |
-| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `18,682,904` B · `LIMA_ELF_AUDIT` | `20ab88c6163fc953ca2a8612bb645e5c8a603ba5208f02f65b0f4a965bb27842` | **`0`** |
-| `affine-replay-eval` (Release `-O`) | `arm64-apple-macos` | `VERIFY_ZERO_FLOAT_PASS` | `d89078c4fb4d829383f8a606227c0bfe0bda1caf39dc4d63bd5a66ac87638977` | **`0`** |
-| `affine-compute-node` (Release `-O`) | `arm64-apple-macos` | `VERIFY_ZERO_FLOAT_PASS` | `21b81493d4fef846b86a12a16742ea33491bc4984a43865355ee4dcd0eb8bc1e` | **`0`** |
+| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `142,796,344` B · `LIMA_ELF_AUDIT` | `b49dd3ba0fa29fa7448f110be9a8b434261e1e797a4defe060f7341b07a34f3f` | **`0`** |
+| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `18,684,008` B · `LIMA_ELF_AUDIT` | `2bb10070c95e52123fba845670813e3d8c340d637085e9f3298d9e21423520f3` | **`0`** |
+| `affine-replay-eval` (Release `-O`) | `arm64-apple-macos` | `VERIFY_ZERO_FLOAT_PASS` | `f29977cd9ebbcb97866739549ff8eac8f03748cc17ebeb2dfb89cfdf678d52ea` | **`0`** |
+| `affine-compute-node` (Release `-O`) | `arm64-apple-macos` | `VERIFY_ZERO_FLOAT_PASS` | `be1f27c442e16bd06308228a5909295cfab57691ff64889e7fd9411edbc09bcb` | **`0`** |
 | `affine_uum8d_core.wasm` (Embedded) | `wasm32-unknown-none-wasm` | `5,554,093` B · `BUILD_WASM_PASS` | `4a37b501281b82e094e893265376e44ab875bb74c16c171694afb77fa0ea292c` | **`0`** |
 | `affine_ui_agent.wasm` (Embedded) | `wasm32-unknown-none-wasm` | `1,323,371` B · `BUILD_WASM_PASS` | `7ab75b406020f326d357bc7f1b3c2e68090686c47b23280bee8e47d434b26b3e` | **`0`** |
 
@@ -185,8 +185,14 @@ model-index:
 ## 5. Quick-Start: Evaluate `Affine.Earth` Live
 
 ```bash
-# 1. Inspect OpenRouter Schema v2.4 Live Model Feed (is_ready: true)
-curl -sS https://affine.earth/v1/models | jq '{schema_version, is_ready, slugs: [.data[].id]}'
+# 1. Inspect Strict OpenRouter Schema V2 (2.4) Live Model Feed (is_ready: true)
+curl -sS https://affine.earth/v1/models | jq '{count: (.data|length), region: .data[0].deployment_region, slugs: [.data[].id]}'
+
+# 2. Stateless Zero-Float Responses API (POST /v1/responses, SSE + usage)
+curl -N https://affine.earth/v1/responses \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $AFFINE_API_KEY" \
+  -d '{"model":"affine-earth/vqbit-m8-s4","stream":true,"input":"Compute 19 * 23."}'
 
 # 2. Open Zero-Key Sovereign MCP Court (Streamable-HTTP)
 curl -sS -X POST https://affine.earth/language-invariant/mcp \
