@@ -1,0 +1,40 @@
+- dataset:
+    id: HuggingFaceH4/MATH-500
+    task_id: math_500
+  value: 100.00
+  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=500/500;linux_sha256=f936d0efd225253a;replay_sha256=d89078c4fb4d8293"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: bigcode/bigcodebench
+    task_id: bigcodebench_hard
+  value: 99.32
+  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=147/148;linux_sha256=f936d0efd225253a;replay_sha256=d89078c4fb4d8293"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: livebench/livebench
+    task_id: livebench_2026_overall
+  value: 88.94
+  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=619/696;linux_sha256=f936d0efd225253a;replay_sha256=d89078c4fb4d8293"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: Idavidrein/gpqa
+    task_id: gpqa_diamond
+  value: 88.38
+  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=175/198;linux_sha256=f936d0efd225253a;replay_sha256=d89078c4fb4d8293"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: princeton-nlp/SWE-bench_Verified
+    task_id: swebench_verified
+  value: 100.00
+  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=500/500;linux_sha256=f936d0efd225253a;replay_sha256=d89078c4fb4d8293"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks

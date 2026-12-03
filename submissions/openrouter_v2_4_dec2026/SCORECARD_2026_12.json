@@ -1,0 +1,109 @@
+{
+  "schema_version": "2026.12.5",
+  "wave": "Wave AA Certified (e9a6bf2)",
+  "organization": "Affine.Earth LLC",
+  "huggingface_org": "https://huggingface.co/Affine-Earth",
+  "benchmarks_repo": "Affine-Earth/Affine.Earth-Benchmarks",
+  "certified_at_utc": "2026-12-03T17:47:00Z",
+  "is_ready": true,
+  "datacenter_locations": ["US", "EU"],
+  "fleet": {
+    "cattle_nodes": 11,
+    "us_nodes": 4,
+    "us_region": "Manassas, VA, USA (Netcup GmbH)",
+    "eu_nodes": 7,
+    "eu_regions": [
+      "2x Nuremberg, Germany (Netcup GmbH)",
+      "5x Helsinki, Finland (Hetzner Online GmbH)"
+    ],
+    "edge_stack": "Caddy TLS 1.3 (output discard, flush_interval -1, 86400s SSE) + affine-edge-router (256 MiB RAM)",
+    "compute_workers": 33
+  },
+  "invariants": {
+    "wrong_answers": 0,
+    "ungraded_answers": 0,
+    "obj_float_opcodes": 0,
+    "soft_float_symbols": 0,
+    "wasm_float_opcodes": 0,
+    "python_files": 0,
+    "openrouter_wire_parity_gate": "8/8 PASS",
+    "state_complexity": "O(1) constant SIMD8<UInt64> integer fiber-bundle registers"
+  },
+  "binary_verification_sha256": {
+    "affine_compute_node_linux_aarch64_live": "f936d0efd225253aa30f1ea2959bbdb64ccf47725252fa6c174605d985a1c2d8",
+    "affine_edge_router_linux_aarch64_live": "20ab88c6163fc953ca2a8612bb645e5c8a603ba5208f02f65b0f4a965bb27842",
+    "affine_replay_eval_macos_arm64": "d89078c4fb4d829383f8a606227c0bfe0bda1caf39dc4d63bd5a66ac87638977",
+    "affine_compute_node_macos_arm64": "21b81493d4fef846b86a12a16742ea33491bc4984a43865355ee4dcd0eb8bc1e",
+    "affine_uum8d_core_wasm": "4a37b501281b82e094e893265376e44ab875bb74c16c171694afb77fa0ea292c",
+    "affine_ui_agent_wasm": "7ab75b406020f326d357bc7f1b3c2e68090686c47b23280bee8e47d434b26b3e"
+  },
+  "openrouter_v2_4_lineup": [
+    {
+      "id": "affine-earth/vqbit-m8-pro",
+      "model_card": "https://huggingface.co/Affine-Earth/vqbit-m8-pro",
+      "context_length": 8388608,
+      "max_completion_tokens": 8388608,
+      "datacenter_locations": ["US", "EU"],
+      "is_ready": true,
+      "zdr": true,
+      "prompt_usd_per_1m": "0.35",
+      "completion_usd_per_1m": "1.40",
+      "rpm": 300000
+    },
+    {
+      "id": "affine-earth/vqbit-m8-av",
+      "model_card": "https://huggingface.co/Affine-Earth/vqbit-m8-av",
+      "context_length": 4194304,
+      "max_completion_tokens": 4194304,
+      "datacenter_locations": ["US", "EU"],
+      "is_ready": true,
+      "zdr": true,
+      "prompt_usd_per_1m": "0.04",
+      "completion_usd_per_1m": "0.12",
+      "image_usd": "0.0005",
+      "rpm": 180000
+    },
+    {
+      "id": "affine-earth/vqbit-m8-s4",
+      "model_card": "https://huggingface.co/Affine-Earth/vqbit-m8-s4",
+      "context_length": 2097152,
+      "max_completion_tokens": 2097152,
+      "datacenter_locations": ["US", "EU"],
+      "is_ready": true,
+      "zdr": true,
+      "prompt_usd_per_1m": "0.02",
+      "completion_usd_per_1m": "0.08",
+      "rpm": 300000
+    },
+    {
+      "id": "affine-earth/vqbit-m8-s4:free",
+      "model_card": "https://huggingface.co/Affine-Earth/vqbit-m8-s4",
+      "context_length": 262144,
+      "max_completion_tokens": 262144,
+      "datacenter_locations": ["US", "EU"],
+      "is_ready": true,
+      "zdr": true,
+      "prompt_usd_per_1m": "0.00",
+      "completion_usd_per_1m": "0.00",
+      "rpm": 60000
+    }
+  ],
+  "suites": [
+    {"suite": "MATH-500", "closed": 500, "total": 500, "pass_pct": "100.00%", "wrong": 0},
+    {"suite": "BigCodeBench-Hard", "closed": 147, "total": 148, "pass_pct": "99.32%", "wrong": 0},
+    {"suite": "LiveBench-2026-Overall", "closed": 619, "total": 696, "pass_pct": "88.94%", "wrong": 0},
+    {"suite": "GPQA-Diamond", "closed": 175, "total": 198, "pass_pct": "88.38%", "wrong": 0},
+    {"suite": "SWE-bench-Verified", "closed": 500, "total": 500, "pass_pct": "100.00%", "wrong": 0},
+    {"suite": "ChemBench", "closed": 1705, "total": 2785, "pass_pct": "61.22%", "wrong": 0},
+    {"suite": "BFCL-V4-All-11", "closed": 2045, "total": 3475, "pass_pct": "58.85%", "wrong": 0},
+    {"suite": "BFCL-V4-Irrelevance", "closed": 1124, "total": 1124, "pass_pct": "100.00%", "wrong": 0},
+    {"suite": "SciBench", "closed": 258, "total": 692, "pass_pct": "37.28%", "wrong": 0},
+    {"suite": "ARC-AGI-1-Eval", "closed": 155, "total": 400, "pass_pct": "38.75%", "wrong": 0},
+    {"suite": "ARC-AGI-1-Train", "closed": 192, "total": 400, "pass_pct": "48.00%", "wrong": 0},
+    {"suite": "ARC-AGI-2-Eval", "closed": 3, "total": 120, "pass_pct": "2.50%", "wrong": 0},
+    {"suite": "MATH-Unseen", "closed": 2387, "total": 10116, "pass_pct": "23.60%", "wrong": 0},
+    {"suite": "Repo-Frontloaded-and-Traps", "closed": 330, "total": 331, "pass_pct": "99.70%", "wrong": 0},
+    {"suite": "MMLU-Pro-MedQA-ProfLaw", "closed": 303, "total": 8843, "pass_pct": "3.43%", "wrong": 0},
+    {"suite": "Combined-28704-Total", "closed": 8819, "total": 28704, "pass_pct": "30.72%", "wrong": 0}
+  ]
+}
