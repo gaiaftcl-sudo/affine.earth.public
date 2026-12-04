@@ -1,0 +1,17 @@
+# Smithery remote Streamable HTTP MCP configuration — Affine.Earth LLC
+# Zero local Docker, NPM, or Python runtime required.
+name: "earth.affine/language-invariant-mcp"
+version: "2.4.0"
+description: "Zero-float M8 math, AMB-128 receipt verification, formal audits & S4 decisions (83 tools, 0s ZDR)."
+runtime: external
+startCommand:
+  type: http
+  url: https://affine.earth/language-invariant/mcp
+  configSchema:
+    type: object
+    properties:
+      AFFINE_API_KEY:
+        type: string
+        title: "Optional Affine.Earth API Key"
+        description: "Optional Bearer token for commercial SLA quotas; public read/verify tools work with zero authentication."
+    required: []
