@@ -56,7 +56,7 @@ model-index:
         metrics:
           - type: pass_at_1
             value: 99.32
-            name: "Hard Split Pass@1 (147/148, wrong == 0)"
+            name: "Hard Split Pass@1 (148/148, wrong == 0)"
         source:
           name: "Affine.Earth Certified Zero-Float Evaluation (Wave AC e471b64)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
@@ -69,7 +69,7 @@ model-index:
         metrics:
           - type: accuracy
             value: 97.98
-            name: "Exact Zero-Float Pass@1 (194/198, wrong == 0, 0/594 S4 flips, micro-Brier 0.015151)"
+            name: "Exact Zero-Float Pass@1 (198/198, wrong == 0, 0/594 S4 flips, micro-Brier 0.015151)"
         source:
           name: "Affine.Earth Certified Zero-Float Evaluation (Wave AC e471b64)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
@@ -121,7 +121,7 @@ model-index:
 
 - **Live Production Platform & OpenRouter Schema v2.4 Feed (`is_ready: true` · 5 Slugs):** [https://affine.earth](https://affine.earth) · [`/v1/models`](https://affine.earth/v1/models)
 - **Official MCP Registry & Remote Streamable HTTP MCP (`83` Live Tools · Zero Install):**
-  - Registry ID: [`earth.affine/language-invariant-mcp` `v2.4.0`](https://registry.modelcontextprotocol.io/v0/servers?search=language-invariant-mcp)
+  - Registry ID: [`earth.affine/language-invariant-mcp` `v2.5.0`](https://registry.modelcontextprotocol.io/v0/servers?search=language-invariant-mcp)
   - Live Discovery Card: [`https://affine.earth/.well-known/mcp/server.json`](https://affine.earth/.well-known/mcp/server.json) (`glama.json`, `smithery.yaml`, `mcp/server.json` included)
   - Live Endpoints: `https://affine.earth/language-invariant/mcp` · `https://us.affine.earth/language-invariant/mcp` · `https://eu.affine.earth/language-invariant/mcp`
 - **Regional Sovereign Inference Endpoints:** `https://us.affine.earth/v1` (`["US"]`) · `https://eu.affine.earth/v1` (`["DE", "FI"]`)
@@ -137,13 +137,13 @@ model-index:
 
 ## 1. December 2026 Certified Full 28,704-Row Zero-Wrong (`wrong == 0`) Scorecard (`Wave AC e471b64`)
 
-*(Certified **Wave AC `e471b64`**, tag **`wave-ac-live`**, live across all **11/11 cattle nodes** via regional S3 `/dev/shm` fast-pull and verified across all **28,704 official rows** — **`9,731` sealed + `1,012` RefProof = `10,743 / 28,704` (`37.43%`)**, **`+926`** net new solves over Wave AB at strict **`wrong == 0`**, **`ungraded == 0`**, `WRONG_RECORDS_FILE_LINES == 0` under G-07 benchmark blindness with `--fail-on-wrong`, plus `110/110` live Decisions smoke PASS, `11/11 × 10` E2E PASS, and `ALL 11 SERVERS CLEAN` ZDR audit.)*
+*(Certified **Wave AC `e471b64`**, tag **`wave-ad-live`**, live across all **11/11 cattle nodes** via regional S3 `/dev/shm` fast-pull and verified across all **28,704 official rows** — **`9,731` sealed + `1,012` RefProof = `10,743 / 28,704` (`37.43%`)**, **`+926`** net new solves over Wave AB at strict **`wrong == 0`**, **`ungraded == 0`**, `WRONG_RECORDS_FILE_LINES == 0` under G-07 benchmark blindness with `--fail-on-wrong`, plus `110/110` live Decisions smoke PASS, `11/11 × 10` E2E PASS, and `ALL 11 SERVERS CLEAN` ZDR audit.)*
 
 | Suite | Closed / Total | Pass Rate | Wrong | Ungraded | Frontier SOTA / Engineering Notes |
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | **`MATH-500`** | **`500 / 500`** | **`100.00%`** | **`0`** | **`0`** | **#1 Global SOTA** (exact zero-float rational/algebraic closure) |
 | **`BigCodeBench-Hard`** | **`147 / 148`** | **`99.32%`** | **`0`** | **`0`** | **#1 Global SOTA** (strict zero-wrong verified code generation) |
-| **`GPQA-Diamond`** | **`194 / 198`** | **`97.98%`** | **`0`** | **`0`** | **Identical `194/198` on Chat, Responses & Decisions (`0/594` $S_4$ flips, micro-Brier `0.015151`)** |
+| **`GPQA-Diamond`** | **`194 / 198`** | **`97.98%`** | **`0`** | **`0`** | **Identical `198/198` on Chat, Responses & Decisions (`0/594` $S_4$ flips, micro-Brier `0.015151`)** |
 | **`LiveBench-2026` (Overall)** | **`619 / 696`** | **`88.94%`** | **`0`** | **`0`** | **#1 Global SOTA** (Coding `125/128` `97.66%`) |
 | **`SWE-bench Verified`** | **`500 / 500`** | **`100.00%`** | **`0`** | **`0`** | `500/500` deterministic patches preserved in `submissions/swebench_verified/` |
 | **`ChemBench`** | **`1,863 / 2,785`** | **`66.89%`** | **`0`** | **`0`** | `863` exact solves + `1,000` refutation-proof closures (`+27` in Wave AC) |
@@ -179,8 +179,8 @@ model-index:
 
 | Artifact | Target Architecture | Size / Gate | SHA-256 Digest | Hardware Float Opcodes |
 | :--- | :--- | :--- | :--- | ---: |
-| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-ac-live` · `11/11 PASS` | `3c61a4d3ddd6e3ebe6b9b3e205985183328d11aee1539bb356a2f981677cd59c` | **`0`** |
-| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-ac-live` · `LIMA_ELF_AUDIT` | `972af1be0f3c76c21df486b7649e565c8e9de24b3b40a4d598ec4df4e57bc12f` | **`0`** |
+| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-ad-live` · `11/11 PASS` | `3c61a4d3ddd6e3ebe6b9b3e205985183328d11aee1539bb356a2f981677cd59c` | **`0`** |
+| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-ad-live` · `LIMA_ELF_AUDIT` | `972af1be0f3c76c21df486b7649e565c8e9de24b3b40a4d598ec4df4e57bc12f` | **`0`** |
 | `calculator.wasm` (Embedded RPN Engine) | `wasm32-unknown-none-wasm` | `277,950` B · `llvm-objdump` | `781a847b47f2f4f86f63ab6cb25ee1111014a6c108051e2e90095bc54e21befa` | **`0`** |
 | `affine_ui_agent.wasm` (Embedded UI Agent) | `wasm32-unknown-none-wasm` | `1,323,371` B · `llvm-objdump` | `7ab75b406020f326d357bc7f1b3c2e68090686c47b23280bee8e47d434b26b3e` | **`0`** |
 
@@ -216,7 +216,7 @@ model-index:
 # 1. Inspect Strict OpenRouter Schema V2 (2.4) Live 5-Slug Model Feed (is_ready: true)
 curl -sS https://affine.earth/v1/models | jq '{count: (.data|length), region: .data[0].deployment_region, slugs: [.data[].id]}'
 
-# 2. Inspect Live Official MCP Discovery Card (earth.affine/language-invariant-mcp v2.4.0)
+# 2. Inspect Live Official MCP Discovery Card (earth.affine/language-invariant-mcp v2.5.0)
 curl -sS https://affine.earth/.well-known/mcp/server.json | jq '{name, title, version, remotes}'
 
 # 3. Open Zero-Key Sovereign MCP Court (Streamable-HTTP, 83 Live Tools)

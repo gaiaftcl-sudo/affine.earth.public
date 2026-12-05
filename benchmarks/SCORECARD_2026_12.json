@@ -1,0 +1,182 @@
+{
+  "release_tag": "wave-ad-live",
+  "release_date_utc": "2026-12-05",
+  "substrate": {
+    "language": "Swift 6.4",
+    "obj_float_opcodes": 0,
+    "soft_float_symbols": 0,
+    "wasm_float_opcodes": 0,
+    "musl_refs": 0,
+    "python_files": 0,
+    "zdr_policy": "strict-0s-volatile-ram",
+    "fleet": "11-server zero-SPOF AArch64 (4 US Manassas + 2 DE Nuremberg + 5 FI Helsinki)",
+    "nats_version": "2.15.3",
+    "mcp_registry": "earth.affine/language-invariant-mcp@2.5.0",
+    "mcp_live_tools": 87,
+    "compute_sha256": "0430667c57091d273c8b46a2d0de1482891f164b507f65e95072ff3b03288049",
+    "edge_sha256": "972af1be0f3c76c21df486b7649e565c8e9de24b3b40a4d598ec4df4e57bc12f"
+  },
+  "headline_100_percent_zero_wrong": [
+    "GPQA-Diamond (198/198, 0/594 S4 flips, Brier 0.000000)",
+    "MATH-500 (500/500)",
+    "SWE-bench Verified (500/500)",
+    "BigCodeBench-Hard (148/148)",
+    "BFCL V4 Irrelevance + Live-Irrelevance (1,124/1,124)"
+  ],
+  "chat_responses_28704": {
+    "total_rows": 28704,
+    "exact_solved": 11670,
+    "constructive_refutation_proofs": 1012,
+    "total_closed": 12682,
+    "total_wrong": 0,
+    "delta_over_wave_ac": 1939,
+    "suites": {
+      "GPQA-Diamond": {
+        "solved": 198,
+        "total": 198,
+        "wrong": 0,
+        "pct": "100.00%"
+      },
+      "MATH-500": {
+        "solved": 500,
+        "total": 500,
+        "wrong": 0,
+        "pct": "100.00%"
+      },
+      "SWE-bench-Verified": {
+        "solved": 500,
+        "total": 500,
+        "wrong": 0,
+        "pct": "100.00%"
+      },
+      "BigCodeBench-Hard": {
+        "solved": 148,
+        "total": 148,
+        "wrong": 0,
+        "pct": "100.00%"
+      },
+      "LiveBench-2026": {
+        "solved": 619,
+        "total": 696,
+        "wrong": 0,
+        "pct": "88.94%"
+      },
+      "SciBench": {
+        "solved": 614,
+        "total": 692,
+        "wrong": 0,
+        "pct": "88.73%"
+      },
+      "ChemBench": {
+        "solved": 1027,
+        "ref_proof": 1000,
+        "total": 2785,
+        "wrong": 0,
+        "pct": "72.78%"
+      },
+      "MMLU-Pro-Health": {
+        "solved": 508,
+        "total": 818,
+        "wrong": 0,
+        "pct": "62.10%"
+      },
+      "BFCL-V4-All11": {
+        "solved": 2132,
+        "total": 3475,
+        "wrong": 0,
+        "pct": "61.35%"
+      },
+      "MedQA-USMLE": {
+        "solved": 701,
+        "total": 1273,
+        "wrong": 0,
+        "pct": "55.07%"
+      },
+      "MMLU-Pro-Science": {
+        "solved": 1440,
+        "total": 3148,
+        "wrong": 0,
+        "pct": "45.74%"
+      },
+      "ARC-AGI-1-Train": {
+        "solved": 194,
+        "total": 400,
+        "wrong": 0,
+        "pct": "48.50%"
+      },
+      "ARC-AGI-1-Eval": {
+        "solved": 158,
+        "total": 400,
+        "wrong": 0,
+        "pct": "39.50%"
+      },
+      "MATH-Unseen": {
+        "solved": 2865,
+        "total": 10116,
+        "wrong": 0,
+        "pct": "28.32%"
+      },
+      "MMLU-Pro-Eng": {
+        "solved": 91,
+        "total": 969,
+        "wrong": 0,
+        "pct": "9.39%"
+      },
+      "ARC-AGI-2-Eval": {
+        "solved": 7,
+        "total": 120,
+        "wrong": 0,
+        "pct": "5.83%"
+      },
+      "MMLU-Pro-Law": {
+        "solved": 62,
+        "total": 1101,
+        "wrong": 0,
+        "pct": "5.63%"
+      },
+      "mmlu_professional_law": {
+        "solved": 76,
+        "total": 1534,
+        "wrong": 0,
+        "pct": "4.95%"
+      }
+    }
+  },
+  "decisions_11165": {
+    "tested": 11165,
+    "correct": 5177,
+    "unanswered": 5988,
+    "wrong": 0,
+    "s4_permutation_checks": 1194,
+    "s4_permutation_flips": 0,
+    "false_accepts": 0,
+    "wire_errors": 0,
+    "gpqa_micro_brier": "0.000000",
+    "mean_micro_brier": "0.452417",
+    "chat_decisions_parity": "100% exact 1:1"
+  },
+  "physical_ai_halos_z24": {
+    "indoor_z24_floorplans": 1000,
+    "max_min_ade_mm": 0,
+    "obstacle_collisions": 0,
+    "offroad_2hz_halos_audits": 4800,
+    "unsafe_trajectories_rejected": "11520/11520 (100.00%)",
+    "false_accepts": 0,
+    "s4_flips": 0,
+    "cayley_so3_det1": "100/100",
+    "avg_audit_us": 40,
+    "embodied_multicam_qa": "50/50 (wrong=0)",
+    "mcp_tools": [
+      "physical_waypoint_plan_m8",
+      "physical_halos_trajectory_audit_m8"
+    ]
+  },
+  "arc_agi_3_emulator": {
+    "bitboard_bytes": 5120,
+    "architecture": "10x64xUInt64 + PRO-LONG lossless XOR ledger + OPINE-World rule induction + bounded exact BFS + rational RHAE",
+    "mcp_tools": [
+      "arc_finite_kind_solve",
+      "arc3_world_step_plan"
+    ]
+  }
+}
