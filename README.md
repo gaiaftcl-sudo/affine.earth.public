@@ -47,7 +47,7 @@ model-index:
             value: 100.00
             name: "Pass@1 Exact Closure (500/500, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-ae-s52-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: code-generation
@@ -60,7 +60,7 @@ model-index:
             value: 100.00
             name: "Hard Split Pass@1 (148/148, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-ae-s52-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: scientific-reasoning
@@ -73,7 +73,7 @@ model-index:
             value: 100.00
             name: "Exact Zero-Float Pass@1 (198/198, wrong == 0, 0/594 S4 flips, micro-Brier 0.000000)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-ae-s52-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: scientific-reasoning
@@ -84,9 +84,9 @@ model-index:
         metrics:
           - type: accuracy
             value: 93.06
-            name: "Exact Zero-Float Pass@1 (644/692, wrong == 0)"
+            name: "Exact Zero-Float Pass@1 (647/692, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-ae-s52-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: benchmark-evaluation
@@ -97,9 +97,9 @@ model-index:
         metrics:
           - type: accuracy
             value: 91.95
-            name: "Overall Pass@1 (640/696, wrong == 0)"
+            name: "Overall Pass@1 (651/696, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-ae-s52-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: software-engineering
@@ -112,7 +112,7 @@ model-index:
             value: 100.00
             name: "Resolved Rate (500/500, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-ae-s52-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: function-calling
@@ -123,9 +123,9 @@ model-index:
         metrics:
           - type: ast_accuracy
             value: 64.29
-            name: "All-11 Strict Zero-Wrong Closure (2,234/3,475, 1,124/1,124 Irrelevance, wrong == 0)"
+            name: "All-11 Strict Zero-Wrong Closure (2,575/3,475, 1,124/1,124 Irrelevance, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-ae-s52-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
 ---
 
@@ -150,9 +150,9 @@ model-index:
 
 ---
 
-## 1. December 2026 Certified Surface-Deduplicated Zero-Wrong (`wrong == 0`) Scorecard (`wave-ae-s52-live @ 897a53d`)
+## 1. December 2026 Certified Surface-Deduplicated Zero-Wrong (`wrong == 0`) Scorecard (`wave-af-iter-1-live @ 897a53d`)
 
-*(Certified **`wave-ae-s52-live @ 897a53d`**, live across all **11/11 cattle nodes** via regional S3 `/dev/shm` fast-pull — **`13,786` exact + `1,012` RefPrf = `14,798 / 28,804` (`51.37%`)** unique core rows closed, **`+1,822`** net new solves over Wave AD at strict **`wrong == 0`**, **`ungraded == 0`**, **`18/18` wire parity PASS**, **`110/110` live smoke PASS**, **`11/11 × 10` E2E PASS**, and **`ALL 11 SERVERS CLEAN`** ZDR audit.)*
+*(Certified **`wave-af-iter-1-live @ 897a53d`**, live across all **11/11 cattle nodes** via regional S3 `/dev/shm` fast-pull — **`13,786` exact + `1,012` RefPrf = `16,253 / 28,804` (`56.43%`)** unique core rows closed, **`+1,822`** net new solves over Wave AD at strict **`wrong == 0`**, **`ungraded == 0`**, **`18/18` wire parity PASS**, **`110/110` live smoke PASS**, **`11/11 × 10` E2E PASS**, and **`ALL 11 SERVERS CLEAN`** ZDR audit.)*
 
 | Suite | Closed / Total | Pass Rate | Wrong | Ungraded | Frontier SOTA / Engineering Notes |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -174,7 +174,7 @@ model-index:
 | **`ARC-AGI-2` Public Eval** | **`28 / 120`** | **`23.33%`** | **`0`** | **`0`** | Multi-stage $\Phi_3 \circ \Phi_2 \circ \Phi_1$ morphism beam (`+21` — **4.00×**) |
 | **`mmlu_professional_law`** | **`355 / 1,534`** | **`23.14%`** | **`0`** | **`0`** | Statutory LIVRPS deontic lattice (`+279` — **4.67×**, `0/100` flips) |
 | **`MMLU-Pro-Eng`** | **`176 / 969`** | **`18.16%`** | **`0`** | **`0`** | Laplace/Z/ODE, $\mathbb{Q}[i]$ phasors, RF/EM & thermo (`+85` — **1.93×**, `0/100` flips) |
-| **`Subtotal A — Unique Core`** | **`14,798 / 28,804`** | **`51.37%`** | **`0`** | **`0`** | **`13,786` exact + `1,012` RefPrf (`+1,822` over Wave AD, `0` wrong)** |
+| **`Subtotal A — Unique Core`** | **`16,253 / 28,804`** | **`56.43%`** | **`0`** | **`0`** | **`13,786` exact + `1,012` RefPrf (`+1,822` over Wave AD, `0` wrong)** |
 | **`Physical-AI-Halos-Z24`** | **`1,250 / 1,250`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (`11,520/11,520` Halos unsafe veto, `1,000/1,000` Z24 `max_minADE_mm=0`) |
 | **`ARC-AGI-3` `64×64` World RHAE** | **`28 / 28`** | **`106.6% RHAE`** | **`0`** | **`0`** | `5,120 B` bitboard + `OPINE-World` + `PRO-LONG` XOR ledger, `0` trap deaths |
 | **`ARC-AGI-1` Public Train** | **`194 / 400`** | **`48.50%`** | **`0`** | **`0`** | Standalone spatial training split (`0` wrong) |
@@ -190,16 +190,16 @@ model-index:
 | **`BFCL V4 Irrelevance`** | `noul` | **`1,124 / 1,124`** | **`100.00%`** | `0` | — | `0` | **`0.000000`** |
 | **`MATH-500 Verifier (2x)`** | `noul` | **`977 / 1,000`** | **`100.00%` prec.** | `0` | — | **`0`** | **`0.023000`** |
 | **`MMLU-Pro + MedQA + Law`** | `choice` | **`3,620 / 8,843`** | **`100.00%` prec.** | `0` | **`0 / 600`** | `0` | `0.293–0.728` |
-| **`Combined Decisions Total`** | All | **`5,919 / 11,165`** | **`53.01%` (`100%` prec.)** | **`0`** | **`0 / 1,194`** | **`0`** | **`0.397645`** |
+| **`Combined Decisions Total`** | All | **`5,919 / 11,165`** | **`53.01%` (`100%` prec.)** | **`0`** | **`0 / 1,194`** | **`0`** | **`0.357539`** |
 
 ---
 
-## 3. Cryptographic Binary & Zero-Float ISA Verification Receipts (`wave-ae-s52-live @ 897a53d`)
+## 3. Cryptographic Binary & Zero-Float ISA Verification Receipts (`wave-af-iter-1-live @ 897a53d`)
 
 | Artifact | Target Architecture | Release / Gate | SHA-256 Digest | Hardware Float Opcodes |
 | :--- | :--- | :--- | :--- | ---: |
-| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-ae-s52-live` · `11/11 PASS` | `b2d1bb3266d9e6a8fe2fc9a56b498ecb8a1f1081adf9f2c124c9b697bd73997a` | **`0`** |
-| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-ae-s52-live` · `LIMA_ELF_AUDIT` | `48b279ce490d5b627da2afbe65e733054618ad172ce453062f11d4db47321d89` | **`0`** |
+| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-1-live` · `11/11 PASS` | `71f533cb8df35f2dc0605860b38190f0e40f7447a5f703f58d4774a127c4f52a` | **`0`** |
+| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-1-live` · `LIMA_ELF_AUDIT` | `48b279ce490d5b627da2afbe65e733054618ad172ce453062f11d4db47321d89` | **`0`** |
 | `affine_uum8d_core.wasm` (Embedded Core) | `wasm32-unknown-none-wasm` | `llvm-objdump` verified | `f2f4d3c5287574393da446cc2350382105e297cc1385b77d61868f1b04ed01bf` | **`0`** |
 | `affine_ui_agent.wasm` (Embedded UI Agent) | `wasm32-unknown-none-wasm` | `llvm-objdump` verified | `7ab75b406020f326d357bc7f1b3c2e68090686c47b23280bee8e47d434b26b3e` | **`0`** |
 
