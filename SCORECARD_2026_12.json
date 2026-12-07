@@ -1,52 +1,52 @@
 {
   "schema": "m8_real_exam_scorecard_v2420",
-  "release_tag": "wave-af-iter-2-live",
-  "recorded_at_s": 1796605762,
+  "release_tag": "wave-af-iter-3-live",
+  "recorded_at_s": 1796626281,
   "total_tested": 41667,
   "total_dataset_rows": 41667,
-  "total_correct": 26460,
-  "total_unanswered": 14195,
+  "total_correct": 31561,
+  "total_unanswered": 9094,
   "total_wrong": 0,
   "total_ungraded": 0,
   "total_refused_with_proof": 1012,
   "constructive_refutations_total": 1012,
-  "total_agent_02_heals": 7730,
-  "total_agent_03_heals": 11284,
-  "total_agent_04_heals": 6878,
-  "total_op_0xf_kcs_forged": 493,
+  "total_agent_02_heals": 8692,
+  "total_agent_03_heals": 14951,
+  "total_agent_04_heals": 7330,
+  "total_op_0xf_kcs_forged": 499,
   "surface_subtotals": {
     "unique_core": {
       "suite_count": 18,
       "tested": 28804,
       "dataset_rows": 28804,
-      "correct": 17413,
-      "unanswered": 10379,
+      "correct": 20651,
+      "unanswered": 7141,
       "wrong": 0,
       "ungraded": 0,
       "refused_with_proof": 1012,
-      "closed_total": 18425
+      "closed_total": 21663
     },
     "standalone_spatial_physical_world": {
       "suite_count": 4,
       "tested": 1698,
       "dataset_rows": 1698,
-      "correct": 1550,
-      "unanswered": 148,
+      "correct": 1585,
+      "unanswered": 113,
       "wrong": 0,
       "ungraded": 0,
       "refused_with_proof": 0,
-      "closed_total": 1550
+      "closed_total": 1585
     },
     "mirrored_decisions": {
       "suite_count": 1,
       "tested": 11165,
       "dataset_rows": 11165,
-      "correct": 7497,
-      "unanswered": 3668,
+      "correct": 9325,
+      "unanswered": 1840,
       "wrong": 0,
       "ungraded": 0,
       "refused_with_proof": 0,
-      "closed_total": 7497
+      "closed_total": 9325
     }
   },
   "suite_q1_q6_counts": {
@@ -114,103 +114,103 @@
       "reconciled_sum": 44
     },
     "ChemBench": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 482,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 220,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
-      "Q4_GENUS_MISROUTING_COLLISION": 2,
+      "Q4_GENUS_MISROUTING_COLLISION": 1,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 484
+      "reconciled_sum": 221
     },
     "MMLU-Pro-Science": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 722,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 464,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
-      "Q3_UNDERSPECIFIED_NULLITY": 62,
-      "Q4_GENUS_MISROUTING_COLLISION": 675,
+      "Q3_UNDERSPECIFIED_NULLITY": 30,
+      "Q4_GENUS_MISROUTING_COLLISION": 533,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 1459
+      "reconciled_sum": 1027
     },
     "MMLU-Pro-Health": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 162,
-      "Q2_MISSING_DOMAIN_CARTRIDGE": 3,
-      "Q3_UNDERSPECIFIED_NULLITY": 37,
-      "Q4_GENUS_MISROUTING_COLLISION": 9,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 95,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 2,
+      "Q3_UNDERSPECIFIED_NULLITY": 19,
+      "Q4_GENUS_MISROUTING_COLLISION": 6,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 211
+      "reconciled_sum": 122
     },
     "MedQA-USMLE": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 258,
-      "Q2_MISSING_DOMAIN_CARTRIDGE": 12,
-      "Q3_UNDERSPECIFIED_NULLITY": 180,
-      "Q4_GENUS_MISROUTING_COLLISION": 13,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 89,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 5,
+      "Q3_UNDERSPECIFIED_NULLITY": 64,
+      "Q4_GENUS_MISROUTING_COLLISION": 5,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 463
+      "reconciled_sum": 163
     },
     "MMLU-Pro-Eng": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 105,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 61,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
-      "Q3_UNDERSPECIFIED_NULLITY": 3,
-      "Q4_GENUS_MISROUTING_COLLISION": 211,
+      "Q3_UNDERSPECIFIED_NULLITY": 1,
+      "Q4_GENUS_MISROUTING_COLLISION": 117,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 319
+      "reconciled_sum": 179
     },
     "MMLU-Pro-Law": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 190,
-      "Q2_MISSING_DOMAIN_CARTRIDGE": 45,
-      "Q3_UNDERSPECIFIED_NULLITY": 233,
-      "Q4_GENUS_MISROUTING_COLLISION": 9,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 102,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
+      "Q3_UNDERSPECIFIED_NULLITY": 48,
+      "Q4_GENUS_MISROUTING_COLLISION": 6,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
-      "Q6_CONTRADICTION_OR_C007_HOLD": 2,
-      "reconciled_sum": 479
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 160
     },
     "mmlu_professional_law": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 318,
-      "Q2_MISSING_DOMAIN_CARTRIDGE": 47,
-      "Q3_UNDERSPECIFIED_NULLITY": 336,
-      "Q4_GENUS_MISROUTING_COLLISION": 11,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 79,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 5,
+      "Q3_UNDERSPECIFIED_NULLITY": 77,
+      "Q4_GENUS_MISROUTING_COLLISION": 5,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
-      "Q6_CONTRADICTION_OR_C007_HOLD": 2,
-      "reconciled_sum": 714
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 166
     },
     "BFCL-V4-All11": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 528,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 236,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 528
+      "reconciled_sum": 236
     },
     "MATH-Unseen": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 634,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 606,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
-      "Q4_GENUS_MISROUTING_COLLISION": 4759,
+      "Q4_GENUS_MISROUTING_COLLISION": 3984,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 4,
-      "reconciled_sum": 5397
+      "reconciled_sum": 4594
     },
     "ARC-AGI-1-Eval": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 165,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 129,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 165
+      "reconciled_sum": 129
     },
     "ARC-AGI-2-Eval": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 71,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 55,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 71
+      "reconciled_sum": 55
     },
     "Physical-AI-Halos-Z24": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
@@ -226,9 +226,9 @@
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 128,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 93,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 128
+      "reconciled_sum": 93
     },
     "ARC-AGI-3-RHAE": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
@@ -249,34 +249,34 @@
       "reconciled_sum": 20
     },
     "Decisions-11165": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 1755,
-      "Q2_MISSING_DOMAIN_CARTRIDGE": 107,
-      "Q3_UNDERSPECIFIED_NULLITY": 851,
-      "Q4_GENUS_MISROUTING_COLLISION": 951,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 890,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 16,
+      "Q3_UNDERSPECIFIED_NULLITY": 239,
+      "Q4_GENUS_MISROUTING_COLLISION": 695,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
-      "Q6_CONTRADICTION_OR_C007_HOLD": 4,
-      "reconciled_sum": 3668
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 1840
     }
   },
   "q1_q6_totals": {
-    "Q1_LEXICAL_OR_FUNCTOR_GAP": 2874,
-    "Q2_MISSING_DOMAIN_CARTRIDGE": 107,
-    "Q3_UNDERSPECIFIED_NULLITY": 851,
-    "Q4_GENUS_MISROUTING_COLLISION": 5772,
-    "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 767,
-    "Q6_CONTRADICTION_OR_C007_HOLD": 8,
-    "reconciled_sum": 10379
+    "Q1_LEXICAL_OR_FUNCTOR_GAP": 1719,
+    "Q2_MISSING_DOMAIN_CARTRIDGE": 16,
+    "Q3_UNDERSPECIFIED_NULLITY": 239,
+    "Q4_GENUS_MISROUTING_COLLISION": 4740,
+    "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 423,
+    "Q6_CONTRADICTION_OR_C007_HOLD": 4,
+    "reconciled_sum": 7141
   },
   "agent_solve_counts": {
-    "AGENT_01": 28,
-    "AGENT_02": 6630,
-    "AGENT_03": 6187,
-    "AGENT_04": 4128,
+    "AGENT_01": 38,
+    "AGENT_02": 7506,
+    "AGENT_03": 8149,
+    "AGENT_04": 4515,
     "AGENT_05": 1017,
     "AGENT_06": 21,
-    "Op0xF_KCs": 408,
+    "Op0xF_KCs": 411,
     "DIALECT_M8_PreRouter": 6,
-    "reconciled_sum": 18425
+    "reconciled_sum": 21663
   },
   "accounting_invariants_ok": true,
   "suites": [
@@ -537,35 +537,35 @@
       "surface_group": "core",
       "n_tested": 2785,
       "dataset_total": 2785,
-      "n_correct": 1301,
-      "n_unanswered": 484,
+      "n_correct": 1564,
+      "n_unanswered": 221,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 1000,
       "source_sha256": "2bfc5308cf5c3a90",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 482,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 220,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
-        "Q4_GENUS_MISROUTING_COLLISION": 2,
+        "Q4_GENUS_MISROUTING_COLLISION": 1,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 484
+        "reconciled_sum": 221
       },
       "agent_solve_counts": {
         "AGENT_01": 1,
-        "AGENT_02": 53,
-        "AGENT_03": 942,
-        "AGENT_04": 3,
+        "AGENT_02": 55,
+        "AGENT_03": 1199,
+        "AGENT_04": 7,
         "AGENT_05": 1000,
         "AGENT_06": 0,
         "Op0xF_KCs": 302,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 2301
+        "reconciled_sum": 2564
       },
-      "agent_02_heals": 53,
-      "agent_03_heals": 942,
-      "agent_04_heals": 3,
+      "agent_02_heals": 55,
+      "agent_03_heals": 1199,
+      "agent_04_heals": 7,
       "op_0xf_kcs_forged": 302
     },
     {
@@ -573,35 +573,35 @@
       "surface_group": "core",
       "n_tested": 3148,
       "dataset_total": 3148,
-      "n_correct": 1689,
-      "n_unanswered": 1459,
+      "n_correct": 2121,
+      "n_unanswered": 1027,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "dbdb674cdbb82c6e",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 722,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 464,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
-        "Q3_UNDERSPECIFIED_NULLITY": 62,
-        "Q4_GENUS_MISROUTING_COLLISION": 675,
+        "Q3_UNDERSPECIFIED_NULLITY": 30,
+        "Q4_GENUS_MISROUTING_COLLISION": 533,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 1459
+        "reconciled_sum": 1027
       },
       "agent_solve_counts": {
-        "AGENT_01": 1,
-        "AGENT_02": 84,
-        "AGENT_03": 1520,
-        "AGENT_04": 15,
+        "AGENT_01": 2,
+        "AGENT_02": 161,
+        "AGENT_03": 1873,
+        "AGENT_04": 16,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 64,
         "DIALECT_M8_PreRouter": 5,
-        "reconciled_sum": 1689
+        "reconciled_sum": 2121
       },
-      "agent_02_heals": 84,
-      "agent_03_heals": 1520,
-      "agent_04_heals": 15,
+      "agent_02_heals": 161,
+      "agent_03_heals": 1873,
+      "agent_04_heals": 16,
       "op_0xf_kcs_forged": 64
     },
     {
@@ -609,34 +609,34 @@
       "surface_group": "core",
       "n_tested": 818,
       "dataset_total": 818,
-      "n_correct": 607,
-      "n_unanswered": 211,
+      "n_correct": 696,
+      "n_unanswered": 122,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "9a69a3f7d2336116",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 162,
-        "Q2_MISSING_DOMAIN_CARTRIDGE": 3,
-        "Q3_UNDERSPECIFIED_NULLITY": 37,
-        "Q4_GENUS_MISROUTING_COLLISION": 9,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 95,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 2,
+        "Q3_UNDERSPECIFIED_NULLITY": 19,
+        "Q4_GENUS_MISROUTING_COLLISION": 6,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 211
+        "reconciled_sum": 122
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 7,
-        "AGENT_03": 592,
+        "AGENT_03": 681,
         "AGENT_04": 6,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 2,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 607
+        "reconciled_sum": 696
       },
       "agent_02_heals": 7,
-      "agent_03_heals": 592,
+      "agent_03_heals": 681,
       "agent_04_heals": 6,
       "op_0xf_kcs_forged": 2
     },
@@ -645,35 +645,35 @@
       "surface_group": "core",
       "n_tested": 1273,
       "dataset_total": 1273,
-      "n_correct": 810,
-      "n_unanswered": 463,
+      "n_correct": 1110,
+      "n_unanswered": 163,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "43606a143198d9d8",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 258,
-        "Q2_MISSING_DOMAIN_CARTRIDGE": 12,
-        "Q3_UNDERSPECIFIED_NULLITY": 180,
-        "Q4_GENUS_MISROUTING_COLLISION": 13,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 89,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 5,
+        "Q3_UNDERSPECIFIED_NULLITY": 64,
+        "Q4_GENUS_MISROUTING_COLLISION": 5,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 463
+        "reconciled_sum": 163
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
-        "AGENT_02": 10,
-        "AGENT_03": 785,
-        "AGENT_04": 13,
+        "AGENT_02": 14,
+        "AGENT_03": 1076,
+        "AGENT_04": 18,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 2,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 810
+        "reconciled_sum": 1110
       },
-      "agent_02_heals": 10,
-      "agent_03_heals": 785,
-      "agent_04_heals": 13,
+      "agent_02_heals": 14,
+      "agent_03_heals": 1076,
+      "agent_04_heals": 18,
       "op_0xf_kcs_forged": 2
     },
     {
@@ -681,34 +681,34 @@
       "surface_group": "core",
       "n_tested": 969,
       "dataset_total": 969,
-      "n_correct": 650,
-      "n_unanswered": 319,
+      "n_correct": 790,
+      "n_unanswered": 179,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "0434f4279e8e5ab5",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 105,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 61,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
-        "Q3_UNDERSPECIFIED_NULLITY": 3,
-        "Q4_GENUS_MISROUTING_COLLISION": 211,
+        "Q3_UNDERSPECIFIED_NULLITY": 1,
+        "Q4_GENUS_MISROUTING_COLLISION": 117,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 319
+        "reconciled_sum": 179
       },
       "agent_solve_counts": {
         "AGENT_01": 1,
-        "AGENT_02": 12,
-        "AGENT_03": 631,
+        "AGENT_02": 15,
+        "AGENT_03": 768,
         "AGENT_04": 0,
         "AGENT_05": 0,
         "AGENT_06": 1,
         "Op0xF_KCs": 5,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 650
+        "reconciled_sum": 790
       },
-      "agent_02_heals": 12,
-      "agent_03_heals": 631,
+      "agent_02_heals": 15,
+      "agent_03_heals": 768,
       "agent_04_heals": 0,
       "op_0xf_kcs_forged": 5
     },
@@ -717,80 +717,80 @@
       "surface_group": "core",
       "n_tested": 1101,
       "dataset_total": 1101,
-      "n_correct": 622,
-      "n_unanswered": 479,
+      "n_correct": 941,
+      "n_unanswered": 160,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "ac1b08157a27cabc",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 190,
-        "Q2_MISSING_DOMAIN_CARTRIDGE": 45,
-        "Q3_UNDERSPECIFIED_NULLITY": 233,
-        "Q4_GENUS_MISROUTING_COLLISION": 9,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 102,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
+        "Q3_UNDERSPECIFIED_NULLITY": 48,
+        "Q4_GENUS_MISROUTING_COLLISION": 6,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
-        "Q6_CONTRADICTION_OR_C007_HOLD": 2,
-        "reconciled_sum": 479
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 160
       },
       "agent_solve_counts": {
-        "AGENT_01": 4,
+        "AGENT_01": 6,
         "AGENT_02": 3,
-        "AGENT_03": 589,
-        "AGENT_04": 20,
+        "AGENT_03": 897,
+        "AGENT_04": 27,
         "AGENT_05": 0,
         "AGENT_06": 0,
-        "Op0xF_KCs": 6,
+        "Op0xF_KCs": 8,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 622
+        "reconciled_sum": 941
       },
       "agent_02_heals": 3,
-      "agent_03_heals": 589,
-      "agent_04_heals": 20,
-      "op_0xf_kcs_forged": 6
+      "agent_03_heals": 897,
+      "agent_04_heals": 27,
+      "op_0xf_kcs_forged": 8
     },
     {
       "suite_name": "mmlu_professional_law",
       "surface_group": "core",
       "n_tested": 1534,
       "dataset_total": 1534,
-      "n_correct": 820,
-      "n_unanswered": 714,
+      "n_correct": 1368,
+      "n_unanswered": 166,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "5b0bf359e8594320",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 318,
-        "Q2_MISSING_DOMAIN_CARTRIDGE": 47,
-        "Q3_UNDERSPECIFIED_NULLITY": 336,
-        "Q4_GENUS_MISROUTING_COLLISION": 11,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 79,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 5,
+        "Q3_UNDERSPECIFIED_NULLITY": 77,
+        "Q4_GENUS_MISROUTING_COLLISION": 5,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
-        "Q6_CONTRADICTION_OR_C007_HOLD": 2,
-        "reconciled_sum": 714
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 166
       },
       "agent_solve_counts": {
-        "AGENT_01": 3,
-        "AGENT_02": 5,
-        "AGENT_03": 784,
-        "AGENT_04": 28,
+        "AGENT_01": 4,
+        "AGENT_02": 7,
+        "AGENT_03": 1311,
+        "AGENT_04": 45,
         "AGENT_05": 0,
         "AGENT_06": 0,
-        "Op0xF_KCs": 0,
+        "Op0xF_KCs": 1,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 820
+        "reconciled_sum": 1368
       },
-      "agent_02_heals": 5,
-      "agent_03_heals": 784,
-      "agent_04_heals": 28,
-      "op_0xf_kcs_forged": 0
+      "agent_02_heals": 7,
+      "agent_03_heals": 1311,
+      "agent_04_heals": 45,
+      "op_0xf_kcs_forged": 1
     },
     {
       "suite_name": "BFCL-V4-All11",
       "surface_group": "core",
       "n_tested": 3475,
       "dataset_total": 3475,
-      "n_correct": 2947,
-      "n_unanswered": 528,
+      "n_correct": 3239,
+      "n_unanswered": 236,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
@@ -800,24 +800,24 @@
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 528,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 236,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 528
+        "reconciled_sum": 236
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 2947,
+        "AGENT_04": 3239,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 2947
+        "reconciled_sum": 3239
       },
       "agent_02_heals": 0,
       "agent_03_heals": 0,
-      "agent_04_heals": 2947,
+      "agent_04_heals": 3239,
       "op_0xf_kcs_forged": 0
     },
     {
@@ -825,35 +825,35 @@
       "surface_group": "core",
       "n_tested": 10116,
       "dataset_total": 10116,
-      "n_correct": 4719,
-      "n_unanswered": 5397,
+      "n_correct": 5522,
+      "n_unanswered": 4594,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "93330c54a3bf86d8",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 634,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 606,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
-        "Q4_GENUS_MISROUTING_COLLISION": 4759,
+        "Q4_GENUS_MISROUTING_COLLISION": 3984,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 4,
-        "reconciled_sum": 5397
+        "reconciled_sum": 4594
       },
       "agent_solve_counts": {
-        "AGENT_01": 15,
-        "AGENT_02": 4681,
+        "AGENT_01": 21,
+        "AGENT_02": 5469,
         "AGENT_03": 0,
-        "AGENT_04": 21,
+        "AGENT_04": 30,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 1,
         "DIALECT_M8_PreRouter": 1,
-        "reconciled_sum": 4719
+        "reconciled_sum": 5522
       },
-      "agent_02_heals": 4681,
+      "agent_02_heals": 5469,
       "agent_03_heals": 0,
-      "agent_04_heals": 21,
+      "agent_04_heals": 30,
       "op_0xf_kcs_forged": 1
     },
     {
@@ -861,8 +861,8 @@
       "surface_group": "core",
       "n_tested": 400,
       "dataset_total": 400,
-      "n_correct": 235,
-      "n_unanswered": 165,
+      "n_correct": 271,
+      "n_unanswered": 129,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
@@ -872,24 +872,24 @@
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 165,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 129,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 165
+        "reconciled_sum": 129
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 234,
+        "AGENT_04": 270,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 1,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 235
+        "reconciled_sum": 271
       },
       "agent_02_heals": 0,
       "agent_03_heals": 0,
-      "agent_04_heals": 234,
+      "agent_04_heals": 270,
       "op_0xf_kcs_forged": 1
     },
     {
@@ -897,8 +897,8 @@
       "surface_group": "core",
       "n_tested": 120,
       "dataset_total": 120,
-      "n_correct": 49,
-      "n_unanswered": 71,
+      "n_correct": 65,
+      "n_unanswered": 55,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
@@ -908,24 +908,24 @@
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 71,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 55,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 71
+        "reconciled_sum": 55
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 49,
+        "AGENT_04": 65,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 49
+        "reconciled_sum": 65
       },
       "agent_02_heals": 0,
       "agent_03_heals": 0,
-      "agent_04_heals": 49,
+      "agent_04_heals": 65,
       "op_0xf_kcs_forged": 0
     },
     {
@@ -969,8 +969,8 @@
       "surface_group": "standalone",
       "n_tested": 400,
       "dataset_total": 400,
-      "n_correct": 272,
-      "n_unanswered": 128,
+      "n_correct": 307,
+      "n_unanswered": 93,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
@@ -980,24 +980,24 @@
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 128,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 93,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 128
+        "reconciled_sum": 93
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 266,
+        "AGENT_04": 301,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 6,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 272
+        "reconciled_sum": 307
       },
       "agent_02_heals": 0,
       "agent_03_heals": 0,
-      "agent_04_heals": 266,
+      "agent_04_heals": 301,
       "op_0xf_kcs_forged": 6
     },
     {
@@ -1078,36 +1078,36 @@
       "surface_group": "decisions_mirror",
       "n_tested": 11165,
       "dataset_total": 11165,
-      "n_correct": 7497,
-      "n_unanswered": 3668,
+      "n_correct": 9325,
+      "n_unanswered": 1840,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "89b030f000011165",
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 1755,
-        "Q2_MISSING_DOMAIN_CARTRIDGE": 107,
-        "Q3_UNDERSPECIFIED_NULLITY": 851,
-        "Q4_GENUS_MISROUTING_COLLISION": 951,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 890,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 16,
+        "Q3_UNDERSPECIFIED_NULLITY": 239,
+        "Q4_GENUS_MISROUTING_COLLISION": 695,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
-        "Q6_CONTRADICTION_OR_C007_HOLD": 4,
-        "reconciled_sum": 3668
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 1840
       },
       "agent_solve_counts": {
-        "AGENT_01": 9,
-        "AGENT_02": 1100,
-        "AGENT_03": 5097,
-        "AGENT_04": 1206,
+        "AGENT_01": 13,
+        "AGENT_02": 1186,
+        "AGENT_03": 6802,
+        "AGENT_04": 1236,
         "AGENT_05": 0,
         "AGENT_06": 1,
-        "Op0xF_KCs": 79,
+        "Op0xF_KCs": 82,
         "DIALECT_M8_PreRouter": 5,
-        "reconciled_sum": 7497
+        "reconciled_sum": 9325
       },
-      "agent_02_heals": 1100,
-      "agent_03_heals": 5097,
-      "agent_04_heals": 1206,
-      "op_0xf_kcs_forged": 79
+      "agent_02_heals": 1186,
+      "agent_03_heals": 6802,
+      "agent_04_heals": 1236,
+      "op_0xf_kcs_forged": 82
     }
   ]
 }
