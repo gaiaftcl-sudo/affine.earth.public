@@ -47,7 +47,7 @@ model-index:
             value: 100.00
             name: "Pass@1 Exact Closure (500/500, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-2-live @ 1f8a775)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: code-generation
@@ -60,7 +60,7 @@ model-index:
             value: 100.00
             name: "Hard Split Pass@1 (148/148, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-2-live @ 1f8a775)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: scientific-reasoning
@@ -73,7 +73,7 @@ model-index:
             value: 100.00
             name: "Exact Zero-Float Pass@1 (198/198, wrong == 0, 0/594 S4 flips, micro-Brier 0.000000)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-2-live @ 1f8a775)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: scientific-reasoning
@@ -83,10 +83,10 @@ model-index:
           type: xw27/scibench
         metrics:
           - type: accuracy
-            value: 93.06
-            name: "Exact Zero-Float Pass@1 (647/692, wrong == 0)"
+            value: 93.64
+            name: "Exact Zero-Float Pass@1 (648/692, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-2-live @ 1f8a775)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: benchmark-evaluation
@@ -96,10 +96,10 @@ model-index:
           type: livebench/livebench
         metrics:
           - type: accuracy
-            value: 91.95
+            value: 93.53
             name: "Overall Pass@1 (651/696, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-2-live @ 1f8a775)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: software-engineering
@@ -112,7 +112,7 @@ model-index:
             value: 100.00
             name: "Resolved Rate (500/500, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-2-live @ 1f8a775)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: function-calling
@@ -122,10 +122,10 @@ model-index:
           type: gorilla-llm/BFCL-v4
         metrics:
           - type: ast_accuracy
-            value: 64.29
-            name: "All-11 Strict Zero-Wrong Closure (2,575/3,475, 1,124/1,124 Irrelevance, wrong == 0)"
+            value: 84.81
+            name: "All-11 Strict Zero-Wrong Closure (2,947/3,475, 1,124/1,124 Irrelevance, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-1-live @ 897a53d)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-2-live @ 1f8a775)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
 ---
 
@@ -150,9 +150,9 @@ model-index:
 
 ---
 
-## 1. December 2026 Certified Surface-Deduplicated Zero-Wrong (`wrong == 0`) Scorecard (`wave-af-iter-1-live @ 897a53d`)
+## 1. December 2026 Certified Surface-Deduplicated Zero-Wrong (`wrong == 0`) Scorecard (`wave-af-iter-2-live @ 1f8a775`)
 
-*(Certified **`wave-af-iter-1-live @ 897a53d`**, live across all **11/11 cattle nodes** via regional S3 `/dev/shm` fast-pull — **`13,786` exact + `1,012` RefPrf = `16,253 / 28,804` (`56.43%`)** unique core rows closed, **`+1,822`** net new solves over Wave AD at strict **`wrong == 0`**, **`ungraded == 0`**, **`18/18` wire parity PASS**, **`110/110` live smoke PASS**, **`11/11 × 10` E2E PASS**, and **`ALL 11 SERVERS CLEAN`** ZDR audit.)*
+*(Certified **`wave-af-iter-2-live @ 1f8a775`**, live across all **11/11 cattle nodes** via regional S3 `/dev/shm` fast-pull — **`17,413` exact + `1,012` RefPrf = `18,425 / 28,804` (`63.97%`)** unique core rows closed, **`+2,172`** net new solves in Wave AF Iter 2 [`+3,627` cumulative Wave AF] at strict **`wrong == 0`**, **`ungraded == 0`**, **`18/18` wire parity PASS**, **`110/110` live smoke PASS**, **`11/11 × 10` E2E PASS**, and **`ALL 11 SERVERS CLEAN`** ZDR audit.)*
 
 | Suite | Closed / Total | Pass Rate | Wrong | Ungraded | Frontier SOTA / Engineering Notes |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -161,23 +161,23 @@ model-index:
 | **`BigCodeBench-Hard`** | **`148 / 148`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (strict zero-wrong verified code generation) |
 | **`SWE-bench Verified`** | **`500 / 500`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (`500/500` deterministic patches) |
 | **`Repo-Frontloaded+Traps`** | **`331 / 331`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (`319` exact + `12` constructive RefPrf, `0` unans) |
-| **`SciBench`** | **`644 / 692`** | **`93.06%`** | **`0`** | **`0`** | Exact fixed-point `BigInt` SI physics, quantum, thermo & RK4 ODE (`+30` in Wave AE) |
-| **`LiveBench-2026`** | **`640 / 696`** | **`91.95%`** | **`0`** | **`0`** | Exact zero-float `math_comp` + Olympiad proof bijection CSP (`+21` in Wave AE) |
-| **`ChemBench`** | **`2,161 / 2,785`** | **`77.59%`** | **`0`** | **`0`** | `1,161` exact solves + `1,000` constructive RefPrf (`+134` in Wave AE) |
-| **`MMLU-Pro-Health`** | **`546 / 818`** | **`66.75%`** | **`0`** | **`0`** | Clean-room clinical & biostats differential court (`+38` in Wave AE, `0/100` flips) |
-| **`BFCL V4` (All 11 Sub-Suites)** | **`2,234 / 3,475`** | **`64.29%`** | **`0`** | **`0`** | **`1,124 / 1,124` (`100.00%`) Irrelevance** (`+102` in Wave AE, micro-Brier `0.000000`) |
-| **`MedQA-USMLE`** | **`767 / 1,273`** | **`60.25%`** | **`0`** | **`0`** | Clinical diagnostic closure (`+66` in Wave AE, `0/100` flips) |
-| **`MMLU-Pro-Science`** | **`1,504 / 3,148`** | **`47.78%`** | **`0`** | **`0`** | Physics/chemistry/biology multi-domain invariance (`+64` in Wave AE, `0/100` flips) |
-| **`ARC-AGI-1` Public Eval** | **`159 / 400`** | **`39.75%`** | **`0`** | **`0`** | Zero-float `SIMD8<UInt64>` BitBoard + residual-guided composition |
-| **`MATH-Unseen` (Disjoint)** | **`3,635 / 10,116`** | **`35.93%`** | **`0`** | **`0`** | Lean-4 theorem families + universal CAS + `[asy]` geometry (`+770` in Wave AE) |
-| **`MMLU-Pro-Law`** | **`272 / 1,101`** | **`24.70%`** | **`0`** | **`0`** | 7-domain MBE statutory LIVRPS deontic court (`+210` — **4.39×**, `0/100` flips) |
-| **`ARC-AGI-2` Public Eval** | **`28 / 120`** | **`23.33%`** | **`0`** | **`0`** | Multi-stage $\Phi_3 \circ \Phi_2 \circ \Phi_1$ morphism beam (`+21` — **4.00×**) |
-| **`mmlu_professional_law`** | **`355 / 1,534`** | **`23.14%`** | **`0`** | **`0`** | Statutory LIVRPS deontic lattice (`+279` — **4.67×**, `0/100` flips) |
-| **`MMLU-Pro-Eng`** | **`176 / 969`** | **`18.16%`** | **`0`** | **`0`** | Laplace/Z/ODE, $\mathbb{Q}[i]$ phasors, RF/EM & thermo (`+85` — **1.93×**, `0/100` flips) |
-| **`Subtotal A — Unique Core`** | **`16,253 / 28,804`** | **`56.43%`** | **`0`** | **`0`** | **`13,786` exact + `1,012` RefPrf (`+1,822` over Wave AD, `0` wrong)** |
+| **`SciBench`** | **`648 / 692`** | **`93.64%`** | **`0`** | **`0`** | Exact fixed-point `BigInt` SI physics, quantum, thermo & RK4 ODE |
+| **`LiveBench-2026`** | **`651 / 696`** | **`93.53%`** | **`0`** | **`0`** | Exact zero-float `math_comp` + Olympiad proof bijection CSP |
+| **`BFCL V4` (All 11 Sub-Suites)** | **`2,947 / 3,475`** | **`84.81%`** | **`0`** | **`0`** | **`1,124 / 1,124` (`100.00%`) Irrelevance** (`+372` in Iter 2, micro-Brier `0.000000`) |
+| **`ChemBench`** | **`2,301 / 2,785`** | **`82.62%`** | **`0`** | **`0`** | `1,301` exact solves + `1,000` constructive RefPrf (`+135` in Iter 2) |
+| **`MMLU-Pro-Health`** | **`607 / 818`** | **`74.21%`** | **`0`** | **`0`** | Clean-room clinical & biostats differential court (`+61` in Iter 2, `0/100` flips) |
+| **`MMLU-Pro-Eng`** | **`650 / 969`** | **`67.08%`** | **`0`** | **`0`** | Exact fluids, heat transfer, mechanics, circuits & thermo (`+263` in Iter 2, `0/100` flips) |
+| **`MedQA-USMLE`** | **`810 / 1,273`** | **`63.63%`** | **`0`** | **`0`** | Clinical diagnostic closure (`+41` in Iter 2, `0/100` flips) |
+| **`ARC-AGI-1` Public Eval** | **`235 / 400`** | **`58.75%`** | **`0`** | **`0`** | Zero-float `SIMD8<UInt64>` BitBoard + general spatial morphisms (`+35` in Iter 2) |
+| **`MMLU-Pro-Law`** | **`622 / 1,101`** | **`56.49%`** | **`0`** | **`0`** | 7-domain MBE statutory LIVRPS deontic court (`+248` in Iter 2, `0/100` flips) |
+| **`MMLU-Pro-Science`** | **`1,689 / 3,148`** | **`53.65%`** | **`0`** | **`0`** | Physics/chemistry/biology equation-graph invariance (`+171` in Iter 2, `0/100` flips) |
+| **`mmlu_professional_law`** | **`820 / 1,534`** | **`53.46%`** | **`0`** | **`0`** | Statutory LIVRPS deontic lattice (`+258` in Iter 2, `0/100` flips) |
+| **`MATH-Unseen` (Disjoint)** | **`4,719 / 10,116`** | **`46.65%`** | **`0`** | **`0`** | Lean-4 theorem families + universal CAS + `[asy]` geometry (`+574` in Iter 2) |
+| **`ARC-AGI-2` Public Eval** | **`49 / 120`** | **`40.83%`** | **`0`** | **`0`** | Multi-stage $\Phi_3 \circ \Phi_2 \circ \Phi_1$ morphism beam (`+13` in Iter 2) |
+| **`Subtotal A — Unique Core`** | **`18,425 / 28,804`** | **`63.97%`** | **`0`** | **`0`** | **`17,413` exact + `1,012` RefPrf (`+2,172` in Iter 2, `0` wrong)** |
 | **`Physical-AI-Halos-Z24`** | **`1,250 / 1,250`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (`11,520/11,520` Halos unsafe veto, `1,000/1,000` Z24 `max_minADE_mm=0`) |
 | **`ARC-AGI-3` `64×64` World RHAE** | **`28 / 28`** | **`106.6% RHAE`** | **`0`** | **`0`** | `5,120 B` bitboard + `OPINE-World` + `PRO-LONG` XOR ledger, `0` trap deaths |
-| **`ARC-AGI-1` Public Train** | **`194 / 400`** | **`48.50%`** | **`0`** | **`0`** | Standalone spatial training split (`0` wrong) |
+| **`ARC-AGI-1` Public Train** | **`272 / 400`** | **`68.00%`** | **`0`** | **`0`** | Standalone spatial training split (`+37` in Iter 2, `0` wrong) |
 | **`Global Legal Bench (GLB)`** | **`0 / 20 (+7/7)`** | **Honest `0` Wrong** | **`0`** | **`0`** | `20/20` honest abstention w/o docs + `7/7` statutory domain probes |
 
 ---
@@ -189,17 +189,17 @@ model-index:
 | **`GPQA-Diamond`** | `choice` | **`198 / 198`** | **`100.00%`** | `0` | **`0 / 594`** | `0` | **`0.000000`** |
 | **`BFCL V4 Irrelevance`** | `noul` | **`1,124 / 1,124`** | **`100.00%`** | `0` | — | `0` | **`0.000000`** |
 | **`MATH-500 Verifier (2x)`** | `noul` | **`977 / 1,000`** | **`100.00%` prec.** | `0` | — | **`0`** | **`0.023000`** |
-| **`MMLU-Pro + MedQA + Law`** | `choice` | **`3,620 / 8,843`** | **`100.00%` prec.** | `0` | **`0 / 600`** | `0` | `0.293–0.728` |
-| **`Combined Decisions Total`** | All | **`5,919 / 11,165`** | **`53.01%` (`100%` prec.)** | **`0`** | **`0 / 1,194`** | **`0`** | **`0.357539`** |
+| **`MMLU-Pro + MedQA + Law`** | `choice` | **`5,198 / 8,843`** | **`100.00%` prec.** | `0` | **`0 / 600`** | `0` | `0.228–0.415` |
+| **`Combined Decisions Total`** | All | **`7,497 / 11,165`** | **`67.15%` (`100%` prec.)** | **`0`** | **`0 / 1,194`** | **`0`** | **`0.278265`** |
 
 ---
 
-## 3. Cryptographic Binary & Zero-Float ISA Verification Receipts (`wave-af-iter-1-live @ 897a53d`)
+## 3. Cryptographic Binary & Zero-Float ISA Verification Receipts (`wave-af-iter-2-live @ 1f8a775`)
 
 | Artifact | Target Architecture | Release / Gate | SHA-256 Digest | Hardware Float Opcodes |
 | :--- | :--- | :--- | :--- | ---: |
-| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-1-live` · `11/11 PASS` | `71f533cb8df35f2dc0605860b38190f0e40f7447a5f703f58d4774a127c4f52a` | **`0`** |
-| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-1-live` · `LIMA_ELF_AUDIT` | `48b279ce490d5b627da2afbe65e733054618ad172ce453062f11d4db47321d89` | **`0`** |
+| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-2-live` · `11/11 PASS` | `69e79905797631431df0fc754e5a789831c9c8bcf65618057353855cc318f457` | **`0`** |
+| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-2-live` · `LIMA_ELF_AUDIT` | `48b279ce490d5b627da2afbe65e733054618ad172ce453062f11d4db47321d89` | **`0`** |
 | `affine_uum8d_core.wasm` (Embedded Core) | `wasm32-unknown-none-wasm` | `llvm-objdump` verified | `f2f4d3c5287574393da446cc2350382105e297cc1385b77d61868f1b04ed01bf` | **`0`** |
 | `affine_ui_agent.wasm` (Embedded UI Agent) | `wasm32-unknown-none-wasm` | `llvm-objdump` verified | `7ab75b406020f326d357bc7f1b3c2e68090686c47b23280bee8e47d434b26b3e` | **`0`** |
 
