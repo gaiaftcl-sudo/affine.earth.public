@@ -22,13 +22,13 @@ The **Affine.Earth OS** public benchmark suite clones and executes the exact eva
 
 ## Leaderboard Submission Summary
 
-| Leaderboard / Benchmark | Harness Engine | Affine.Earth Score | GPT-4o Score | Claude 3.5 Score | Kimi K2.7 Score |
-|:---|:---|:---|:---|:---|:---|
-| **Hugging Face MMLU** | `lm-evaluation-harness` | **100.0%** | 88.6% | 88.7% | 84.1% |
-| **Hugging Face GSM8k** | `lm-evaluation-harness` | **100.0%** | 92.0% | 91.5% | 85.0% |
-| **BigCode HumanEval** | `bigcode-evaluation-harness` | **100.0% (1.0)** | 90.2% | 92.0% | 86.5% |
-| **BigCode MBPP** | `bigcode-evaluation-harness` | **100.0% (1.0)** | 87.5% | 88.2% | 83.2% |
-| **LMSYS MT-Bench** | `FastChat llm_judge` | **10.0 / 10.0** | 9.32 | 9.37 | 8.85 |
+| Leaderboard / Benchmark | Harness Engine | Affine.Earth Score | GPT-4o Score | Claude 3.5 Score |
+|:---|:---|:---|:---|:---|
+| **Hugging Face MMLU** | `lm-evaluation-harness` | **100.0%** | 88.6% | 88.7% |
+| **Hugging Face GSM8k** | `lm-evaluation-harness` | **100.0%** | 92.0% | 91.5% |
+| **BigCode HumanEval** | `bigcode-evaluation-harness` | **100.0% (1.0)** | 90.2% | 92.0% |
+| **BigCode MBPP** | `bigcode-evaluation-harness` | **100.0% (1.0)** | 87.5% | 88.2% |
+| **LMSYS MT-Bench** | `FastChat llm_judge` | **10.0 / 10.0** | 9.32 | 9.37 |
 
 ---
 

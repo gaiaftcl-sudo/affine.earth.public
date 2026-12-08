@@ -248,7 +248,7 @@ Tests cover: `pass_at_k`, LLVM metrics, reporter, HumanEval/LLVM fork adapters, 
 | Mock LLM suite structure/latency | `llm_mock_benchmark.json` | **MEASURED** (accuracy not meaningful for mock) |
 | Local interceptor `/v1` | interceptor smoke | **MEASURED** (local only) |
 | Affine.Earth OS 100% domain / frontier tables | `MODEL_BASELINES` / `EXPANDED_FRONTIER_BASELINES` | **BASELINE_TABLE_ONLY** |
-| GPT-4o / Claude / DeepSeek / Kimi / Llama domain % | same tables | **BASELINE_TABLE_ONLY** |
+| GPT-4o / Claude / DeepSeek / Qwen3 Coder domain % | same tables | **BASELINE_TABLE_ONLY** |
 | SWE-bench / LiveCodeBench / MultiPL-E / MATH / ARC / CruxEval | `expanded_frontier_baselines.py` | **BASELINE_TABLE_ONLY** |
 | MMLU / GSM8k 100% | docs + empty `affine-results/` | **BASELINE_TABLE_ONLY** (no lm_eval receipt) |
 | HumanEval / MBPP Pass@k | none until BigCode upstream run | **NEEDS_UPSTREAM** |

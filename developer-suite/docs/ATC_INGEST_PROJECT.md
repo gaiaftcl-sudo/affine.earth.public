@@ -51,7 +51,7 @@ pip install -e ".[dev]"
 cp .env.example .env   # AFFINE_BASE_URL=https://affine.earth
 ```
 
-## One-command recipe (ran)
+## Single-invocation recipe (ran)
 
 ```bash
 python3 examples/14_atc_ingest_project_openusd.py

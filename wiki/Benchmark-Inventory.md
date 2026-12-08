@@ -36,7 +36,7 @@ Canonical inventory for every test/benchmark surface in this repository, with **
 
 - MMLU / GSM8k / HumanEval / MBPP / MT-Bench **100%** claims without harness-native logs  
 - Expanded frontier SWE-bench / LiveCodeBench / MultiPL-E / MATH / ARC / CruxEval Affine 100% rows  
-- Domain scoreboard GPT-4o / Claude / DeepSeek / Kimi / Llama percentages in `affine_earth_vs_frontier_models.*`  
+- Domain scoreboard GPT-4o / Claude / DeepSeek / Qwen3 Coder percentages in `affine_earth_vs_frontier_models.*`  
 - Heredoc files `affine-bigcode-results.json` and `affine-mt-bench-results.json`
 
 ## Measured this inventory pass

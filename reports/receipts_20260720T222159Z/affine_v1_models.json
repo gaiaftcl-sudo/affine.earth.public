@@ -349,7 +349,7 @@
             </div>
           </div>
           <div class="frontier-suggest" id="frontierSuggest" aria-label="Suggested starting points">
-            <button type="button" class="frontier-chip" data-frontier="visual_geometry" data-query="kimi visual spatial" title="Sealed visual-spatial geometry">Visual geometry</button>
+            <button type="button" class="frontier-chip" data-frontier="visual_geometry" data-query="visual spatial geometry" title="Sealed visual-spatial geometry">Visual geometry</button>
             <button type="button" class="frontier-chip" data-frontier="agentic_decomposition" data-query="agentic moe gate" title="Sealed agentic routing bonds">Agentic decomposition</button>
           </div>
         </main>

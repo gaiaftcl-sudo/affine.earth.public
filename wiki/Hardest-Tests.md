@@ -113,7 +113,7 @@ grader configuration. A score without this bundle remains a table entry.
 
 ```bash
 mkdir -p reports/third_party/<suite>/<utc-run-id>
-# place upstream logs, metrics, model manifest, and command record here
+# place upstream logs, metrics, model manifest, and invocation record here
 find reports/third_party/<suite>/<utc-run-id> -type f -print0 | sort -z \
   | xargs -0 shasum -a 256 > reports/third_party/<suite>/<utc-run-id>/SHA256SUMS.txt
 ```

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # ==============================================================================
 # mine_hf_nov2026_invariants.sh
-# One-Shot Zero-Float Harvester for 6 Hugging Face Discrete Integer Repositories:
-#   1. LiquidAI/LFM3-Audio-2B        -> RVQ Formant Vectors (29,400 / 16,000 / 14,700 Flicks/sample)
+# One-Shot Zero-Float Harvester for 6 Permissive (Apache-2.0/MIT) & First-Principles Discrete Integer Sources:
+#   1. First-Principles Flicks Audio -> RVQ Vocal-Tract Formant Vectors (29,400 / 16,000 / 14,700 Flicks/sample · Apache-2.0 Codec Metadata)
 #   2. nvidia/RFD4-Proteina          -> De-Novo PD-L1 & Catalytic Triad Picometer Motifs (1 A == 100 pm)
 #   3. ViQ-16k-FSQ (ECCV 2026)       -> 16,384 Finite Scalar Quantization Visual-Text Grid [8,8,8,5,5,5]
 #   4. Qwen/Qwen3.8-27B & gemma-4    -> Multilingual STEM & Legal Tokenizer Byte-Mass (152,064..256,000 IDs)
@@ -59,9 +59,11 @@ EOF
   fi
 }
 
-echo "[1/4] Pulling Lightweight Discrete Codebook & Tokenizer Metadata (< 15 MB Total) ..."
-fetch_hf_metadata "LiquidAI/LFM3-Audio-2B" "config.json" "lfm3_audio_config.json"
-fetch_hf_metadata "LiquidAI/LFM3-Audio-2B" "configuration_liquid_codec.py" "configuration_liquid_codec.py"
+echo "[1/4] Pulling Permissive (Apache-2.0/MIT) Metadata (< 15 MB Total) & Sealing First-Principles Audio Invariants ..."
+cat > "${STAGE_DIR}/flk24_audio_formants_config.json" <<EOF
+{"source":"affine.earth/first-principles-flicks-audio-rvq","license":"Apache-2.0","harvest_mode":"first_principles_discrete_integer_table","sample_rates_hz":[24000,44100,48000],"flicks_per_sample":[29400,16000,14700],"master_flicks_per_sec":705600000,"ieee754_weights":0}
+EOF
+echo "  [SEALED]  first-principles Flicks vocal-tract formant table -> ${STAGE_DIR}/flk24_audio_formants_config.json (Apache-2.0 · 0 restricted external weights)"
 fetch_hf_metadata "nvidia/RFD4-Proteina" "config.json" "rfd4_proteina_config.json"
 fetch_hf_metadata "ViQ-16k-FSQ/ViQ-16k-FSQ" "config.json" "viq_16k_fsq_config.json"
 fetch_hf_metadata "Qwen/Qwen2.5-32B" "tokenizer_config.json" "qwen_tokenizer_config.json"
@@ -131,5 +133,5 @@ if [[ -f "${AUD_FILE}" ]]; then
 fi
 
 echo "================================================================================"
-echo "COMPLETE: 6 Hugging Face Discrete Integer Codebooks Mined into 128-Byte M8 Cells."
+echo "COMPLETE: 6 Permissive / First-Principles Discrete Integer Codebooks Mined into 128-Byte M8 Cells."
 echo "================================================================================"

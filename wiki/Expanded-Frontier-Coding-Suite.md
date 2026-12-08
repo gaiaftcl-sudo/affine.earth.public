@@ -27,4 +27,3 @@ This page is a **HISTORICAL RECEIPT** of published coding-benchmark aggregates u
 | 🥉 **Gemini 2.0 Thinking** | 58.2% | 59.1% | 87.0% | 91.5% | 88.0% |
 | 🔹 **DeepSeek R1** | 49.2% | 65.9% | 86.1% | 90.8% | 87.6% |
 | 🔹 **Qwen 2.5 / 3 Coder** | 44.5% | 51.2% | 85.7% | 88.4% | 85.1% |
-| 🔹 **Llama 3.3 / 4** | 38.8% | 42.1% | 81.4% | 85.0% | 82.0% |

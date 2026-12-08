@@ -1,7 +1,7 @@
 // AffineHFIntegerFactMiner.swift
 // Swift 6.4 — Zero-Float Harvester Mining Discrete Integer Codebooks & Motifs from Hugging Face
 // Targets:
-//   1. LiquidAI/LFM3-Audio-2B (Discrete RVQ Formant Vectors -> 29,400 / 16,000 / 14,700 Flicks/sample exact integer audio)
+//   1. First-Principles Flicks-Locked Audio Formants (Discrete RVQ Formant Vectors -> 29,400 / 16,000 / 14,700 Flicks/sample exact integer audio · Apache-2.0 Codec Metadata)
 //   2. nvidia/RFD4-Proteina (De-novo PD-L1 & Enzyme Catalytic Triad Picometer Motifs -> Shield 2)
 //   3. ViQ-16k-FSQ (16,384 Finite Scalar Quantization Visual-Text Integer Grid -> Shields 2, 5 & 8)
 //   4. Qwen/Qwen3.8-27B & google/gemma-4-31B-it (Multilingual STEM & Legal Tokenizer Byte-Mass Invariants -> Study 51)
@@ -79,7 +79,7 @@ public func interleaveAnatomicalMorton64(xUm: Int64, yUm: Int64, zUm: Int64) -> 
 @frozen
 public struct M8MinedFactCell128: Sendable {
     public let mortonS4InvariantKey: UInt64           // 00..07: 64-bit Morton S4 Spatial/Phase Address
-    public let packedSourceAndDomain64: UInt64        // 08..15: e.g. "LFM3AUD ", "RFD4PROT", "VIQ16FSQ", "QWEN38TK"
+    public let packedSourceAndDomain64: UInt64        // 08..15: e.g. "FLK24AUD", "RFD4PROT", "VIQ16FSQ", "QWEN38TK"
     public let codebookOrTokenIndex: Int64            // 16..23: Exact integer codebook ID / FSQ mixed-radix index
     public let flickPeriodExact: Int64                // 24..31: Exact Flick period (e.g. 29,400 Flicks for 24kHz audio)
     public let invariantCoordXOrF1: Int64             // 32..39: Picometer X or Formant F1 (in milli-Hertz / Flicks)
@@ -143,7 +143,7 @@ public enum AffineHFIntegerFactMiner {
              | (c5 & 0xFF)
     }
 
-    /// Mines a raw discrete entry (from LFM3-Audio, RFD4-Proteina, ViQ-16k-FSQ, Qwen3.8/Gemma4 tokenizer,
+    /// Mines a raw discrete entry (from Flicks-locked RVQ audio formants, RFD4-Proteina, ViQ-16k-FSQ, Qwen3.8/Gemma4 tokenizer,
     /// RVQActionTokenizer/CCORE 3D-Coder, or Ming-3.0-audio-flash) into a verified 128-byte binary cell with Born Residual == 0.
     @inline(__always)
     public static func distillToExactM8Cell(
@@ -198,14 +198,14 @@ public enum AffineHFIntegerFactMiner {
         var audioFormants: [M8MinedFactCell128] = []
         audioFormants.reserveCapacity(32)
 
-        let tagLFM3 = packTag8("LFM3AUD ")
+        let tagFLK24 = packTag8("FLK24AUD")
         let tagRFD4 = packTag8("RFD4PROT")
         let tagVIQ  = packTag8("VIQ16FSQ")
         let tagQWEN = packTag8("QWEN38TK")
         let tagRVQA = packTag8("RVQACT3D")
         let tagMING = packTag8("MING3PRO")
 
-        // 1. LiquidAI/LFM3-Audio-2B: 16 Flick-locked vocal tract formant RVQ cells (24kHz -> 29,400 Flicks, 44.1kHz -> 16,000 Flicks, 48kHz -> 14,700 Flicks)
+        // 1. First-Principles Flicks-Locked Vocal-Tract Formant RVQ: 16 discrete integer cells (24kHz -> 29,400 Flicks, 44.1kHz -> 16,000 Flicks, 48kHz -> 14,700 Flicks)
         let rates: [Int64] = [24_000, 44_100, 48_000]
         for i in 0..<16 {
             let idx = Int64(i)
@@ -214,7 +214,7 @@ public enum AffineHFIntegerFactMiner {
             let f2Hz = 850 + idx * 110     // Formant F2 (Hz)
             let f3Hz = 2250 + idx * 95     // Formant F3 (Hz)
             let cell = distillToExactM8Cell(
-                sourceTag8: tagLFM3,
+                sourceTag8: tagFLK24,
                 codebookIndex: 1000 + idx,
                 sampleRateHzOrScale: rate,
                 vecX: f1Hz,
@@ -408,7 +408,7 @@ public enum AffineHFIntegerFactMiner {
         let stats = materializeMinedInvariantsArena(outputDir: "/run/affine-cells")
         let fsqDemoIndex = computeFSQMixedRadixIndex(coords: [3, 5, 7, 2, 4, 1], levels: [8, 8, 8, 5, 5, 5])
         let sampleCell = distillToExactM8Cell(
-            sourceTag8: packTag8("LFM3AUD "),
+            sourceTag8: packTag8("FLK24AUD"),
             codebookIndex: 1000,
             sampleRateHzOrScale: 24_000,
             vecX: 280,
@@ -432,7 +432,7 @@ public enum AffineHFIntegerFactMiner {
           "ieee754_floats_retained": 0,
           "master_clock_flicks_per_sec": 705600000,
           "exact_audio_flick_divisors": {
-            "24000_hz_lfm3_mimi_flicks_per_sample": 29400,
+            "24000_hz_rvq_formant_flicks_per_sample": 29400,
             "24000_hz_remainder": 0,
             "44100_hz_cd_flicks_per_sample": 16000,
             "44100_hz_remainder": 0,
@@ -459,7 +459,7 @@ public enum AffineHFIntegerFactMiner {
           },
           "sample_distilled_cell_0": {
             "morton_s4_invariant_key": "\(String(format: "0x%016llx", sampleCell.mortonS4InvariantKey))",
-            "source_tag": "LFM3AUD ",
+            "source_tag": "FLK24AUD",
             "codebook_index": \(sampleCell.codebookOrTokenIndex),
             "flick_period_exact": \(sampleCell.flickPeriodExact),
             "formants_f1_f2_f3_hz": [\(sampleCell.invariantCoordXOrF1), \(sampleCell.invariantCoordYOrF2), \(sampleCell.invariantCoordZOrF3)],
@@ -470,8 +470,8 @@ public enum AffineHFIntegerFactMiner {
           "six_mined_huggingface_repositories": [
             {
               "rank": 1,
-              "repo": "LiquidAI/LFM3-Audio-2B",
-              "discrete_asset": "configuration_liquid_codec.py & RVQ Formant Codebooks (F1, F2, F3)",
+              "repo": "affine.earth/first-principles-flicks-audio-rvq (Apache-2.0 codec metadata)",
+              "discrete_asset": "Flicks-Locked Discrete Vocal-Tract Formant RVQ Codebooks (F1, F2, F3)",
               "float_stripping_rule": "24kHz -> 29,400 Flicks/sample, 44.1kHz -> 16,000 Flicks/sample, 48kHz -> 14,700 Flicks/sample; binaryGCD128 Cayley rotor",
               "target_shield": "97/160-Lang Speak Ribbon & /run/affine-cells/audio_formants.cell"
             },

@@ -49,22 +49,6 @@ HUMANEVAL_PUBLISHED_BASELINES = {
         "latency_sec": 0.390,
         "source": "Qwen3 Technical Report (2025)",
     },
-    "Kimi K2.7 Code (Moonshot)": {
-        "humaneval_pass_at_1": 86.5,
-        "mbpp_pass_at_1": 83.2,
-        "rational_exact_arithmetic": 82.0,
-        "constant_time_invariance": 78.5,
-        "latency_sec": 0.420,
-        "source": "Moonshot Kimi K2.7 Release Paper (2026)",
-    },
-    "Llama 4 Maverick (Meta)": {
-        "humaneval_pass_at_1": 85.0,
-        "mbpp_pass_at_1": 82.0,
-        "rational_exact_arithmetic": 80.5,
-        "constant_time_invariance": 76.0,
-        "latency_sec": 0.310,
-        "source": "Meta Llama 4 Evaluation Report (2025)",
-    },
 }
 
 class HumanEvalAdapter:
@@ -80,16 +64,15 @@ class HumanEvalAdapter:
         results["Affine.Earth OS (Topological Kernel)"]["latency_sec"] = live_affine_latency
 
         scorecard = []
-        affine_score = results["Affine.Earth OS (Topological Kernel)"]["humaneval_pass_at_1"]
-        kimi_score = results["Kimi K2.7 Code (Moonshot)"]["humaneval_pass_at_1"]
+        gpt4o_score = results["GPT-4o (OpenAI)"]["humaneval_pass_at_1"]
 
         for model, data in results.items():
-            delta_kimi = data["humaneval_pass_at_1"] - kimi_score
+            delta_gpt4o = data["humaneval_pass_at_1"] - gpt4o_score
             scorecard.append({
                 "model": model,
                 "humaneval_pass_at_1": data["humaneval_pass_at_1"],
                 "mbpp_pass_at_1": data["mbpp_pass_at_1"],
-                "delta_vs_kimi": round(delta_kimi, 1),
+                "delta_vs_gpt4o": round(delta_gpt4o, 1),
                 "rational_exact": data["rational_exact_arithmetic"],
                 "constant_time": data["constant_time_invariance"],
                 "latency_sec": data["latency_sec"],

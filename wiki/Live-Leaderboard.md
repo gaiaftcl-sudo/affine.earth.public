@@ -70,8 +70,6 @@ Evaluation basis note from prior wiki text: official model cards / published eva
 | **DeepSeek R1 (Open Reasoning)** | **49.2%** | 65.9% | 86.1% | 97.3% | 82.1% | 90.8% | 90.8% | 95.8% | 1.200s | `4.2e-15` |
 | **Google Gemini 2.0 Thinking / Flash** | **58.2%** | 59.1% | 87.0% | 95.1% | 80.5% | 91.5% | 89.5% | 94.8% | 0.520s | `4.9e-15` |
 | **Qwen 2.5 / 3 Coder 480B (Alibaba)** | **44.5%** | 51.2% | 85.7% | 83.1% | 74.0% | 88.4% | 86.2% | 89.5% | 0.390s | `1.1e-14` |
-| **Kimi K2.7 Code (Moonshot)** | **41.2%** | 48.0% | 83.0% | 79.5% | 71.2% | 86.5% | 84.1% | 85.0% | 0.420s | `1.42e-14` |
-| **Llama 3.3 70B / Llama 4 (Meta)** | **38.8%** | 42.1% | 81.4% | 75.0% | 68.5% | 85.0% | 83.5% | 84.2% | 0.310s | `2.8e-14` |
 
 For audit posture on 100% Affine cells, see [FAQ — Are all 100% scores from full upstream harness runs?](FAQ#q-are-all-100-scores-from-full-upstream-harness-runs).
 
@@ -88,8 +86,6 @@ Excerpt of axes emphasized in `reports/affine_earth_vs_frontier_models.md` (gene
 | **DeepSeek V4 Pro** | **94.2%** | 88.5% | 84.0% | 0.450s | `8.9e-15` |
 | **Claude 3.5 Sonnet** | **92.5%** | 87.0% | 85.0% | 0.380s | `5.4e-15` |
 | **Qwen3 Coder 480B** | **91.5%** | 85.0% | 81.0% | 0.390s | `1.1e-14` |
-| **Kimi K2.7 Code** | **89.2%** | 82.0% | 78.5% | 0.420s | `1.42e-14` |
-| **Llama 4 Maverick** | **88.0%** | 80.5% | 76.0% | 0.310s | `2.8e-14` |
 
 ---
 
