@@ -1,5 +1,5 @@
 # Affine.Earth — Sovereign Zero-Float Deterministic Reasoning, Decisions, Multimodal Cinema & Enterprise Civic Shield
-# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-ak-openrouter-18bench-live · Date: 2026-12-09
+# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-al-universal-10council-ui-rsi-live · Date: 2026-12-09
 # License: LicenseRef-Affine-Earth-Sovereign-1.0 · ZDR: strict-0s-volatile-ram · Float Opcodes: 0
 
 ## Overview
@@ -14,7 +14,8 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - OpenAI Responses: https://affine.earth/v1/responses
 - Anthropic Messages: https://affine.earth/v1/messages & https://affine.earth/v1/messages/count_tokens
 - Zero-Output-Token Decisions (`vqbit-m8-decide`): https://affine.earth/v1/decisions
-- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `134` live tools, `14` `$0.00` public-good shield/twin tools): https://affine.earth/language-invariant/mcp
+- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `136` live tools, `16` `$0.00` public-good shield/twin/UI tools): https://affine.earth/language-invariant/mcp
+- DOM_10 Universal Frontier UI Self-Perfection RSI Endpoints (`$0.00`): https://affine.earth/v1/ui-moe/self-audit · https://affine.earth/v1/ui-moe/interrogate
 - OpenRouter v2.4 Model Catalog (`5` live slugs): https://affine.earth/v1/models
 - Signed Machine Manifest: https://affine.earth/v1/manifest.json
 - Stateless Fragmented QuickTime `.mov` Stream: https://affine.earth/v1/cinema/stream/{sealed_recipe_token}.mov
@@ -31,7 +32,7 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Zero-Auth Inline Adjudicator: https://affine.earth/v1/civic-shield/adjudicate
 - Unbounded N-Hop Bad-Actor Locator: https://affine.earth/v1/civic-shield/locate
 
-## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows, 9 Departmental MoE Councils / 45 Orthogonal Courts)
+## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows, 10 Departmental MoE Councils / 50 Orthogonal Courts incl. DOM_10 Universal UI RSI)
 - Unique Core (`18` suites): `27,713 / 28,804` (`96.21%`, `wrong == 0`, `8x 100.00%` Crowns: MATH-500 500/500, GPQA-Diamond 198/198, SWE-bench Verified 500/500, BigCodeBench-Hard 148/148, Repo-Frontloaded+Traps 331/331, BFCL-parallel_mult 200/200, BFCL-irrelevance 240/240, BFCL-live_irrelevance 884/884)
 - System One Decisions (`vqbit-m8-decide`): `10,649 / 11,165` (`95.38%`, `wrong == 0`, `0 / 1,194` S4 permutation flips, Micro-Brier `0.040807`, `0` output tokens)
 - Standalone Physical/World (`4` suites): `1,666 / 1,698` (`98.12%`, `wrong == 0`; Physical-AI-Halos-Z24 1,250/1,250, Euro NCAP-356 3,223/3,223, DCA-89 525/525, ARC-AGI-1-Train 388/400, ARC-AGI-3 28/28)

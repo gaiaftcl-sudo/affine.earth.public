@@ -2,7 +2,7 @@
   "schema": "affine.earth.agent_card.v1",
   "protocolVersion": "2026-07-28",
   "name": "Affine.Earth Sovereign Court",
-  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 9-Domain Universal Departmental MoE (45 orthogonal courts), 8 GiB 4K + 96 kHz UInt128 Cinema MoE streaming, Enterprise Civic Shield (0x0110) zero-day gates & downloadable bad-actor bping/chip-proof blacklists, and 134-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
+  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 10-Domain Universal Departmental MoE (50 orthogonal courts incl. DOM_10 Frontier UI Self-Perfection RSI), 8 GiB 4K + 96 kHz UInt128 Cinema MoE streaming, Enterprise Civic Shield (0x0110) zero-day gates & downloadable bad-actor bping/chip-proof blacklists, and 136-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
   "url": "https://affine.earth",
   "mcpEndpoint": "https://affine.earth/language-invariant/mcp",
   "openaiBaseUrl": "https://affine.earth/v1",
@@ -19,6 +19,8 @@
     "civicShieldBlacklistAzureNsg": "https://affine.earth/v1/civic-shield/blacklist-azure-nsg.json",
     "civicShieldForensicsCsv": "https://affine.earth/v1/civic-shield/bad-actors-forensics.csv",
     "civicShieldForensicsJsonl": "https://affine.earth/v1/civic-shield/bad-actors-forensics.jsonl",
+    "uiMoeSelfAudit": "https://affine.earth/v1/ui-moe/self-audit",
+    "uiMoeInterrogate": "https://affine.earth/v1/ui-moe/interrogate",
     "mcp": "https://affine.earth/language-invariant/mcp"
   },
   "regionalEndpoints": {
@@ -36,8 +38,8 @@
   "commercialUrl": "https://affine.earth/commercial",
   "licenseUrl": "https://affine.earth/license",
   "termsOfServiceUrl": "https://affine.earth/terms",
-  "version": "2.12.0",
-  "releaseTag": "wave-ak-openrouter-18bench-live",
+  "version": "2.13.0",
+  "releaseTag": "wave-al-universal-10council-ui-rsi-live",
   "provider": {
     "organization": "Affine.Earth LLC",
     "url": "https://affine.earth"

@@ -1,6 +1,6 @@
 {
   "schema": "m8_real_exam_scorecard_v2420",
-  "release_tag": "wave-ak-openrouter-18bench-live",
+  "release_tag": "wave-am-photorealistic-cinema-ui-rsi-live",
   "recorded_at_s": 1796786112,
   "total_tested": 41667,
   "total_dataset_rows": 41667,
@@ -1113,7 +1113,7 @@
   "linux_aarch64_compute_sha256": "654fe364a2e5887e2265500fa0386f6e22fdc09b828cadc8db6f10630c57eabd",
   "linux_aarch64_edge_sha256": "9a49458d2d33905e42069cd70d0b27cf1deae7e2086f9a2e4827f3b645060760",
   "wave_ai_all_shields_foundry_eval": {
-    "release_tag": "wave-ak-openrouter-18bench-live",
+    "release_tag": "wave-am-photorealistic-cinema-ui-rsi-live",
     "azure_region": "westus3",
     "azure_project": "rick-gillespie-2192",
     "eval_id": "eval_0d26e95da46348d08f611a95273d33ae",

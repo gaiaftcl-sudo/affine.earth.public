@@ -1,6 +1,6 @@
-# Affine.Earth — Sovereign Architecture, API, 9-Domain Departmental MoE, Enterprise Civic Shield (0x0110), MCP `2026-07-28` (`134` Tools) & Streamed Cinema Reference (`2026-12`)
+# Affine.Earth — Sovereign Architecture, API, 10-Domain Departmental MoE (50 Courts incl. DOM_10 UI RSI), Enterprise Civic Shield (0x0110), MCP `2026-07-28` (`136` Tools) & Streamed Cinema Reference (`2026-12`)
 
-> **Document ID:** `AE-ARCH-API-2026-12-R4` · **Release Tag:** `wave-ak-openrouter-18bench-live` (`wave-af-iter-7-live` Certified Scorecard · Foundry `eval_6a4e4ef2...` & `eval_0d26e95d...`) · **Date:** `2026-12-09`  
+> **Document ID:** `AE-ARCH-API-2026-12-R5` · **Release Tag:** `wave-al-universal-10council-ui-rsi-live` (`wave-af-iter-7-live` Certified Scorecard · Foundry `eval_6a4e4ef2...` & `eval_0d26e95d...`) · **Date:** `2026-12-09`  
 > **Substrate:** `100%` Pure Zero-Float Swift 6.4 (`UUM-8D` / $\mathcal{M}_8 = S^4 \times C^4$) · **Clock:** `705,600,000 Hz` Exact Integer Flicks  
 > **Verified Binary Invariants:** `OBJ_FLOAT_OPCODES == 0` · `ELF_FLOAT_OPCODES == 0` · `RAW_FNEG_COUNT == 0` · `SOFT_FLOAT_SYMBOLS == 0` · `WASM_FLOAT_OPCODES == 0` · `MUSL_REFS == 0` · `PYTHON_FILES == 0` · `NODE_NPM_NPX_REFS == 0` · `POISON_PILL_MODEL_REFS == 0` · `ZDR: strict-0s-volatile-ram`
 
@@ -42,13 +42,13 @@ M8CourtsMathCAS  M8CourtsSci-  M8CourtsLaw-  M8CourtsBFCL-  M8CourtsARC   M8Cour
 ### Core Fast-Paths & Deterministic Clocks
 - **`DIALECT_M8` Pre-Router Bitmask Fast-Path:** `O(1)` bitwise socket intersection over `UInt64` genus/archetype/dimension bitmasks eliminates unrelated domain courts prior to fixed-point lattice evaluation, routing algebraic, statutory, clinical, BFCL AST, ARC spatial, and multimodal inputs directly to their exact court shard.
 - **`705,600,000 Hz` Exact Integer Flicks Clock:** Every video frame (`24/25/30/48/60/120 fps`), audio sample (`44.1/48/96 kHz`), kinematic trajectory step (`2 Hz` = `352,800,000` Flicks/tick), and `X-Affine-MPhys` physical telemetry header divides `705,600,000` evenly (`0` sub-sample rounding drift across a 3-hour `259,200`-frame feature film = `7,620,480,000,000` Flicks exact).
-- **Tri-Platform Zero-Float Receipts (`wave-ak-openrouter-18bench-live`):**
+- **Tri-Platform Zero-Float Receipts (`wave-am-photorealistic-cinema-ui-rsi-live`):**
 
 | Artifact | Target Triple | Gate / Verification | SHA-256 Digest | Float Opcodes |
 | :--- | :--- | :--- | :--- | ---: |
-| `affine-compute-node` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · `18/18` Parity | `467d5295e313cf58a02712eb7dc78621f48924f4b9e2181d7861844c2a3ec547` | **`0`** |
-| `affine-edge-router` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` | `8c78f01487690828b6bbedda42b7ff5f74a5c95a81c07a104dee7cdd9b9519ad` | **`0`** |
-| `affine-admin` (Catalog & Cinema CLI) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` | `18bc6629ac7901842557353f0f0ccb78cf0c2692e0ca2b950390447de202cd03` | **`0`** |
+| `affine-compute-node` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · `18/18` Parity · `18/18` Cinema+UI (`216 ms`) | `38a403dc50388aabc7fd1536fa20d606b90b03e9b9a7764f576c1a98a3b2c686` | **`0`** |
+| `affine-edge-router` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · Chunked `.mov` + `X-Affine-MoE-Council` | `4e60fb8aeb629a0be06509fe280d173c74f50bf2c335d3a35518562f84ca9d6b` | **`0`** |
+| `affine-admin` (Catalog & Cinema CLI) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` | `c908ead82a41afeb6090732ae0ad16bf0652d40c9c9ef62c22c6f1ec0f5fe4a3` | **`0`** |
 | `affine_ui_agent.wasm` | `wasm32-unknown-none-wasm` (Embedded Swift) | `llvm-objdump` + `affine-isa-audit` + `wasmtime` | `bdb6f2c0a582d6344c01b800f9a2851607b0ea2b10fb493af1a39d27c28b70cc` | **`0`** |
 | `access_portal.wasm` | `wasm32-unknown-none-wasm` (Embedded Swift) | `llvm-objdump` + `affine-isa-audit` + `wasmtime` | `8efd005a55678d87f3b6b2e011badb279ff84f6fde02b9ed268faaed5a9ee949` | **`0`** |
 | `affine_uum8d_core.wasm` | `wasm32-unknown-none-wasm` (Embedded Swift) | `55/55` `wasmtime` live kernel checks | `11580605d4aa37f711ea0cfcb37bc48d130a66334ecd55269c51085919b61195` | `0` user code |

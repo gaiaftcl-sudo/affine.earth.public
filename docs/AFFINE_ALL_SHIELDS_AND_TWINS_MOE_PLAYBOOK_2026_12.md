@@ -1,7 +1,7 @@
 # Affine.Earth — Universal All-Shields, Digital Twins & Empirical Studies Departmental MoE Playbook (`Wave AI`)
 
 **Document ID:** `AE-PARTNER-ALL-SHIELDS-2026-12-R2`
-**Release Tag:** `wave-ak-openrouter-18bench-live`
+**Release Tag:** `wave-al-universal-10council-ui-rsi-live`
 **Date:** December 9, 2026
 **Live Endpoints:** `https://affine.earth` · `https://us.affine.earth` · `https://eu.affine.earth` · `https://affine.earth/civic-shield`
 **MCP Endpoint (`2026-07-28`, `134` Verified Tools):** `https://affine.earth/language-invariant/mcp` (`verifiedToolsSha256=484f7580b72ed67dad2f54d56618a55fed8e8e1cd72417e928e944c5d32f1e7a`)
@@ -34,8 +34,8 @@ Every shield executes on the pure-integer Swift 6.4 `M8 = S4 x C4` lattice ancho
 | **Exhaustive 5-Endpoint Wire Matrix (`M8AllShieldsAndStudies5EndpointMoETests`)** | Loopback `ComputeNodeServer` (`enforceBillingGate: true`) | **`500 / 500` PASSED** (`1:1:1` Chat==Responses==Messages, `0 / 144` `S_4` flips, `HTTP 400` MCP desync, `HTTP 402` paid isolation) | `XCTest` `0` failures (`23.9s`) |
 | **Sovereign Core Regression Certification** | `affine-replay-eval --suite all --fail-on-wrong` | **`17,375 / 17,375` run**, `15,668` solved + `1,012` `RefPrf`, **`wrong == 0`** | `ACCOUNTING_INVARIANTS ok=true` |
 | **Sovereign Decisions Surface Regression Certification** | `affine-replay-eval --surface decisions --fail-on-wrong` | **`10,649 / 11,165`**, **`wrong == 0`**, **`PERMUTATION_FLIPS == 0 / 1,194`**, **`FALSE_ACCEPTS == 0`** | `SHARD_48B_ZERO_COMPLETION=true` |
-| **11-Cattle US/EU Production Fleet Audit & E2E Smoke** | 4 US + 7 EU nodes (`wave-ak-openrouter-18bench-live`) | **`11 / 11` `ALL_10_PASS` (`110/110`)**, **`ALL 11 SERVERS CLEAN`** (`SWAP=0`, `TMP_SPILL=0`, `CADDY_LOG=0`) | `compute_sha256=467d5295e313cf58...` · `edge_sha256=8c78f01487690828...` |
-| **Azure API Center Registration** | `apic-affine-earth` (`rg-rick_gillespie-3385`) | `affine-earth-vqbit-mcp` (`134` tools, `v2-12-0`) & `affine-earth-civic-shield-open` (`v2-12-0`) | `lifecycleStage: production` |
+| **11-Cattle US/EU Production Fleet Audit & E2E Smoke** | 4 US + 7 EU nodes (`wave-am-photorealistic-cinema-ui-rsi-live`) | **`11 / 11` `ALL_10_PASS` (`110/110`)**, **`ALL 11 SERVERS CLEAN`** (`SWAP=0`, `TMP_SPILL=0`, `CADDY_LOG=0`) | `compute_sha256=38a403dc50388aab...` · `edge_sha256=4e60fb8aeb629a0b...` |
+| **Azure API Center Registration** | `apic-affine-earth` (`rg-rick_gillespie-3385`) | `affine-earth-vqbit-mcp` (`136` tools, `v2-13-0`) & `affine-earth-civic-shield-open` (`v2-13-0`) | `lifecycleStage: production` |
 
 **Official Microsoft Foundry Portal Report URL:**
 `https://ai.azure.com/nextgen/r/1LhypS1KSDCu4N-Th75cgw,rg-rick_gillespie-3385,,rick-gillespie-2192-resource,rick-gillespie-2192/build/evaluations/eval_0d26e95da46348d08f611a95273d33ae/run/evalrun_1fd44a1d768e42f3b04e8012cb43cb12`

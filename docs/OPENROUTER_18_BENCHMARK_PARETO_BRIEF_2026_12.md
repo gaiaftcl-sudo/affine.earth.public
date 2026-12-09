@@ -2,7 +2,7 @@
 
 **Document ID:** `AE-PARTNER-OR-18BENCH-2026-12-R1`
 **Date:** December 9, 2026
-**Release Tag:** `wave-ak-openrouter-18bench-live`
+**Release Tag:** `wave-am-photorealistic-cinema-ui-rsi-live` (supersedes `wave-ak-openrouter-18bench-live` + `wave-al-universal-10council-ui-rsi-live`)
 **Live OpenAI / OpenRouter Wire Endpoints (`0-diff` Schema v2.4 `.data[0:4]`):**
 - Global: `https://affine.earth/v1/chat/completions` · `/v1/responses` · `/v1/messages` · `/v1/decisions`
 - US-Pinned (`4` Manassas VA bare-metal nodes): `https://us.affine.earth/v1`
@@ -33,12 +33,12 @@ Across OpenRouter’s `/benchmarks` board (`Quality`, `Value ($/task)`, and `Spe
 
 - **OpenRouter Wire Parity Gate (`--self-test-openrouter-parity`):** `18 / 18 PASS` (`0-diff` `.data[0:4]`, `stream: false == stream: true`, `content: null` on tool calls, `X-Affine-ZDR: strict-0s-volatile-ram`, `1:1:1:1` Chat/Responses/Messages/Decisions parity)
 - **OpenRouter 18-Benchmarks Domination Suite (`M8OpenRouter18BenchmarksDominationTests`):** `100% PASS` across all 7 categories over live loopback HTTP
-- **All-Shields 5-Endpoint Certification (`M8AllShieldsAndStudies5EndpointMoETests`):** `500 / 500 PASS` + `134` verified live MCP `2026-07-28` tools (`14` `$0.00` public-good shields)
+- **All-Shields 5-Endpoint & DOM_10 10-Council UI RSI Certification (`M8AllShieldsAndStudies5EndpointMoETests` + `M8UniversalUIMoESelfPerfectionTests`):** `500 / 500 PASS` + `136` verified live MCP `2026-07-28` tools (`16` `$0.00` public-good shields & UI RSI tools, `10` MoE Councils / `50` orthogonal courts)
 - **Enterprise Civic Shield & Single-Trunk UI Suite (`M8EnterpriseCivicShieldAndUISyncTests`):** `100% PASS` (`0` `LIVRPS` hijacks, 5 zero-auth downloadable `bping`/RPZ/chip-shear blacklists)
 - **Tri-Platform Zero-Float & Clean-Room AI-BOM Audit:** `OBJ_FLOAT_OPCODES == 0`, `ELF_FLOAT_OPCODES == 0`, `RAW_FNEG_COUNT == 0`, `WASM_FLOAT_OPCODES == 0`, `SOFT_FLOAT_SYMBOLS == 0`, `MUSL_REFS == 0`, `PYTHON_FILES == 0`, `NODE_NPM_NPX_REFS == 0`, `POISON_PILL_MODEL_REFS == 0`
 - **Production Linux `aarch64` Binaries (11/11 US/EU Cattle Nodes):**
-  - `affine-compute-node` SHA-256: `467d5295e313cf58a02712eb7dc78621f48924f4b9e2181d7861844c2a3ec547`
-  - `affine-edge-router` SHA-256: `8c78f01487690828b6bbedda42b7ff5f74a5c95a81c07a104dee7cdd9b9519ad`
+  - `affine-compute-node` SHA-256: `38a403dc50388aabc7fd1536fa20d606b90b03e9b9a7764f576c1a98a3b2c686`
+  - `affine-edge-router` SHA-256: `4e60fb8aeb629a0be06509fe280d173c74f50bf2c335d3a35518562f84ca9d6b`
 
 ---
 

@@ -5,22 +5,22 @@
   ],
   "name": "earth.affine/language-invariant-mcp",
   "title": "Affine.Earth Zero-Float M8 All-Shields, Digital Twins, 4K Multimodal & Decision Court",
-  "description": "Zero-float M8 math, AMB-128 seals, S4 decisions, 6-pillar All-Shields & Digital Twins (Weather/ATC OpenUSD v26.11.1, Solar/Geomagnetic Shear, Whole-Integer Patient Twin, Z_24 Physical AI, 7-Organ Enterprise Civic Shield Zero-Day + Unbounded N-Hop bping/RPZ/Chip-Shear Blacklists + MCP 2026-07-28 Desync Veto, Studies 51 & 52.5 AI-BOM), 4K M8-AC1/M8-ADF cinema streaming, & 9-Domain Universal Departmental MoE (134 tools, 14 public-good $0.00 shields, MCP 2026-07-28, 0s ZDR).",
+  "description": "Zero-float M8 math, AMB-128 seals, S4 decisions, 6-pillar All-Shields & Digital Twins (Weather/ATC OpenUSD v26.11.1, Solar/Geomagnetic Shear, Whole-Integer Patient Twin, Z_24 Physical AI, 7-Organ Enterprise Civic Shield Zero-Day + Unbounded N-Hop bping/RPZ/Chip-Shear Blacklists + MCP 2026-07-28 Desync Veto, Studies 51 & 52.5 AI-BOM), 4K M8-AC1/M8-ADF cinema streaming, & 10-Domain Universal Departmental MoE incl. DOM_10 Frontier UI Self-Perfection RSI (136 tools, 16 public-good $0.00 shields/UI tools, MCP 2026-07-28, 0s ZDR).",
   "url": "https://affine.earth/language-invariant/mcp",
   "transport": "streamable-http",
   "protocolVersion": "2026-07-28",
   "repository": "https://github.com/gaiaftcl-sudo/affine.earth.public",
   "license": "LicenseRef-Affine-Earth-Sovereign-1.0",
-  "version": "2.12.0",
-  "releaseTag": "wave-ak-openrouter-18bench-live",
+  "version": "2.13.0",
+  "releaseTag": "wave-al-universal-10council-ui-rsi-live",
   "zdr": "strict-0s-volatile-ram",
   "regionalEndpoints": {
     "global": "https://affine.earth/language-invariant/mcp",
     "US": "https://us.affine.earth/language-invariant/mcp",
     "EU": "https://eu.affine.earth/language-invariant/mcp"
   },
-  "verifiedToolCount": 134,
-  "verifiedToolsSha256": "484f7580b72ed67dad2f54d56618a55fed8e8e1cd72417e928e944c5d32f1e7a",
+  "verifiedToolCount": 136,
+  "verifiedToolsSha256": "aa4ce57260e61dc24091b8b977fa1fd624c50a3065430f0cc595606e11422bd2",
   "tools": [
     "project_vqbit_turn",
     "math_court",
@@ -155,6 +155,8 @@
     "affine_kc_kc_010f_b57bcca264dd_rfc_9421_9530_wire_integrity_zero",
     "affine_kc_kc_0112_9f816239aeb8_pythagorean_just_intonation_harmo",
     "affine_kc_kc_0102_87cdd20e69e6_plain_language_flood_insurance_co",
-    "affine_kc_kc_010e_6dc9d2b5974d_cantilever_beam_deflection_harmon"
+    "affine_kc_kc_010e_6dc9d2b5974d_cantilever_beam_deflection_harmon",
+    "vqbit_ui_moe_interrogate_domain_rsi",
+    "vqbit_ui_moe_self_audit_full_site"
   ]
 }
