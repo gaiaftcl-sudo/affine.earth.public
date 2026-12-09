@@ -1,6 +1,6 @@
 {
   "schema": "m8_real_exam_scorecard_v2420",
-  "release_tag": "wave-af-iter-7-live",
+  "release_tag": "wave-ah-universal-moe-live",
   "recorded_at_s": 1796786112,
   "total_tested": 41667,
   "total_dataset_rows": 41667,
@@ -1103,5 +1103,13 @@
         "reconciled_sum": 10649
       }
     }
-  ]
+  ],
+  "mcp_version": "2.8.0",
+  "mcp_verified_tool_count": 120,
+  "mcp_verified_tools_sha256": "7436958161bdc9b64a3c4e8f31bd70f3031e8867c7a6e65f3cb577a0d8d8a4a1",
+  "certified_works_count": 41,
+  "departmental_moe_councils": 9,
+  "departmental_moe_experts": 45,
+  "linux_aarch64_compute_sha256": "654fe364a2e5887e2265500fa0386f6e22fdc09b828cadc8db6f10630c57eabd",
+  "linux_aarch64_edge_sha256": "9a49458d2d33905e42069cd70d0b27cf1deae7e2086f9a2e4827f3b645060760"
 }

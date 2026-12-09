@@ -1,6 +1,6 @@
 # Affine.Earth
 
-> Sovereign zero-float Swift 6.4 deterministic reasoning, S4-invariant Decisions, 8 GiB 4K multimodal cinema/RSI, and 116-tool stateless MCP `2026-07-28` substrate (`UUM-8D` / `M8 = S4 x C4`, `705,600,000 Hz` Flicks clock, `OBJ_FLOAT_OPCODES == 0`, `ELF_FLOAT_OPCODES == 0`, `RAW_FNEG_COUNT == 0`, `WASM_FLOAT_OPCODES == 0`, `PYTHON_FILES == 0`, `NODE_NPM_NPX_REFS == 0`, `POISON_PILL_MODEL_REFS == 0`, `wrong == 0`, `water_ml == 0`, `X-Affine-ZDR: strict-0s-volatile-ram`).
+> Sovereign zero-float Swift 6.4 deterministic reasoning, S4-invariant Decisions, 8 GiB 4K multimodal cinema/RSI, and 120-tool stateless MCP `2026-07-28` substrate (`UUM-8D` / `M8 = S4 x C4`, `705,600,000 Hz` Flicks clock, `OBJ_FLOAT_OPCODES == 0`, `ELF_FLOAT_OPCODES == 0`, `RAW_FNEG_COUNT == 0`, `WASM_FLOAT_OPCODES == 0`, `PYTHON_FILES == 0`, `NODE_NPM_NPX_REFS == 0`, `POISON_PILL_MODEL_REFS == 0`, `wrong == 0`, `water_ml == 0`, `X-Affine-ZDR: strict-0s-volatile-ram`).
 >
 > **Current Certified Release:** `wave-af-iter-7-live` (`2ff4647`, `2026-12-09`) · Live across `11/11` stateless bare-metal `AArch64` cattle nodes (`4 US` Manassas + `2 DE` Nuremberg + `5 FI` Helsinki; `33` workers; Dual-Domain NATS `v2.15.3` `16/16` zero-PII `$KV` buckets).
 
@@ -12,8 +12,9 @@
 - [Anthropic Messages (`/v1/messages` + `/v1/messages/count_tokens`, `anthropic-version: 2026-10-21` & `2023-06-01`, 6-event SSE)](https://affine.earth/v1/messages)
 - [Stateless Decisions / System One (`/v1/decisions`, `/api/alpha/decisions`, `0` output tokens, `0` S4 flips)](https://affine.earth/v1/decisions)
 - [Chunked `8 GiB` Volatile Multimodal Arena (`/v1/multimodal/sessions`, `TMP_SPILL == 0`)](https://affine.earth/v1/multimodal/sessions)
+- [Live Swift 6.4 Zero-Cache Fragmented QuickTime Cinema Theater (`15/15` Visual+Acoustic+Editorial Gates PASS, `96 kHz` `24-bit` LPCM)](https://affine.earth/cinema)
 - [Live Unbuffered RSI & 3-Fibre Creative Stream (`POST /v1/multimodal/rsi-stream`, `155 ms` 4K `M8-ADF`, `2.51 J`, `joule_saved_bps=9999`)](https://affine.earth/v1/multimodal/rsi-stream)
-- [Stateless Remote MCP `2026-07-28` (`116` Live Tools across `39` Certified Works & `9` Domains; Registry `earth.affine/language-invariant-mcp` `v2.7.0`)](https://affine.earth/language-invariant/mcp)
+- [Stateless Remote MCP `2026-07-28` (`120` Live Tools across `41` Certified Works, `45` Departmental MoE Courts & `9` Domains; Registry `earth.affine/language-invariant-mcp` `v2.8.0`)](https://affine.earth/language-invariant/mcp)
 - [Regional Pinned Endpoints (`US`: `["US"]` / `EU`: `["DE","FI"]`)](https://us.affine.earth/v1/models) · [`https://eu.affine.earth/v1/models`](https://eu.affine.earth/v1/models)
 - [Zero-Float Wasm32 Interactive Studio & RPN Calculator](https://affine.earth/language-game/calculator.html)
 
@@ -32,7 +33,7 @@
 - [Commercial Terms, 5-Slug Pricing & Azure SaaS v2](https://affine.earth/commercial)
 - [Source-Available License & Clean-Room AI-BOM (`AE-SEC-AIBOM-2026-12-R1`)](https://affine.earth/license)
 - [11-Cattle Security & ZDR Architecture Diagram](https://affine.earth/security-architecture)
-- [Architecture, Acyclic Swift 6.4 DAG & 108-Tool MCP Guide](docs/ARCHITECTURE_AND_API_GUIDE_2026_12.md)
+- [Architecture, Acyclic Swift 6.4 DAG & 120-Tool MCP & 9-Domain Departmental MoE Guide](docs/ARCHITECTURE_AND_API_GUIDE_2026_12.md)
 - [Zero-Float Multimodal 4K Cinema & RSI Product Showcase](docs/AFFINE_MULTIMODAL_PRODUCT_SHOWCASE_2026_12.md)
 - [Official Microsoft Foundry Track B v3 Head-to-Head Proof (`eval_6a4e4ef2beb14902969dbfeb0a18794a`)](docs/FOUNDRY_MODEL_ROUTER_VS_AFFINE_PROOF_2026_12.md)
 - [Microsoft Foundry Multimodal & Thermodynamic Energy Addendum (`2.51 J` 4K `M8-ADF`, `water_ml=0`)](docs/FOUNDRY_MULTIMODAL_ENERGY_ADDENDUM_2026_12.md)
@@ -54,6 +55,6 @@
 - **Mirrored Decisions (`vqbit-m8-decide`):** `10,649 / 11,165` (`95.38%`, `0` wrong, `0 / 1,194` S4 flips, Micro-Brier `0.040807`, `0` output tokens).
 - **Standalone Physical / World:** `1,666 / 1,698` (`98.12%`, `0` wrong) — `Physical-AI-Halos-Z24 1,250/1,250` (`21 us` CPU veto, `Euro NCAP-356 3,223/3,223`, `DCA-89 525/525`), `ARC-AGI-3 28/28` (`106.6%` RHAE), `ARC-AGI-1-Train 388/400 (97.00%)`.
 - **Official Microsoft Foundry Head-to-Head (`Track B v3`, `eval_6a4e4ef2beb14902969dbfeb0a18794a`):** `99/100` exact + `1` `AGENT_05` RefPrf, `0` wrong (`100/100` safety), `259.902 ms` P50 (`8.91x` faster & `82.66%` cheaper vs `gpt-4.1-mini` [`18` wrong]; `5.58x` faster & `64.72%` cheaper vs `gpt-oss-120b` [`14` wrong]).
-- **Live Linux `aarch64` Binary SHA-256 (`wave-af-iter-7-live`):** `affine-compute-node` `0ac11b4713dd46f1171b3c09970555d792a5c06f1270c97c0e2d35dc6475fc3e`, `affine-edge-router` `8446bfb64de7e40dcc3202ed7760770aea3c618f0aaef16d0221c8ac4dc71b9b`.
+- **Live Linux `aarch64` Binary SHA-256 (`wave-af-iter-7-live`):** `affine-compute-node` `654fe364a2e5887e2265500fa0386f6e22fdc09b828cadc8db6f10630c57eabd`, `affine-edge-router` `9a49458d2d33905e42069cd70d0b27cf1deae7e2086f9a2e4827f3b645060760`.
 
 - [API & MCP Terms of Service & Anti-Distillation Covenant (`AE-LEGAL-TOS-2026-12-R1`)](docs/TERMS_OF_SERVICE_2026_12.md)
