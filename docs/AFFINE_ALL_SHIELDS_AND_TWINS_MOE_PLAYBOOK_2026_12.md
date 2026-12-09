@@ -1,10 +1,10 @@
 # Affine.Earth — Universal All-Shields, Digital Twins & Empirical Studies Departmental MoE Playbook (`Wave AI`)
 
-**Document ID:** `AE-PARTNER-ALL-SHIELDS-2026-12-R1`
-**Release Tag:** `wave-ai-all-shields-moe-live` (`95f75d4`)
+**Document ID:** `AE-PARTNER-ALL-SHIELDS-2026-12-R2`
+**Release Tag:** `wave-ak-openrouter-18bench-live`
 **Date:** December 9, 2026
 **Live Endpoints:** `https://affine.earth` · `https://us.affine.earth` · `https://eu.affine.earth` · `https://affine.earth/civic-shield`
-**MCP Endpoint (`2026-07-28`, `132` Verified Tools):** `https://affine.earth/language-invariant/mcp` (`verifiedToolsSha256=52a5ce908732d09641631335a50396d80a291b5254ab01fbf12520e355d2ba8e`)
+**MCP Endpoint (`2026-07-28`, `134` Verified Tools):** `https://affine.earth/language-invariant/mcp` (`verifiedToolsSha256=484f7580b72ed67dad2f54d56618a55fed8e8e1cd72417e928e944c5d32f1e7a`)
 
 ---
 
@@ -16,7 +16,7 @@ Affine.Earth integrates all **6 operational safety, cybersecurity, digital-twin,
 2. `POST /v1/responses` (Stateless Responses API)
 3. `POST /v1/messages` (Native Anthropic Messages API)
 4. `POST /v1/decisions` (Zero-token adjudication, `usage.completion_tokens == 0`, `SHARD_48B_ZERO_COMPLETION=true`, `0` `S_4` option-order flips)
-5. `POST /language-invariant/mcp` (`MCP-Protocol-Version: 2026-07-28`, `132` verified tools including `12` `$0.00` public-good zero-auth shield tools, live `Mcp-Method`/`Mcp-Name` header-vs-body desync veto)
+5. `POST /language-invariant/mcp` (`MCP-Protocol-Version: 2026-07-28`, `134` verified tools including `14` `$0.00` public-good zero-auth shield tools + 5 downloadable blacklist/forensics feeds, live `Mcp-Method`/`Mcp-Name` header-vs-body desync veto)
 
 Every shield executes on the pure-integer Swift 6.4 `M8 = S4 x C4` lattice anchored to the **705,600,000 Hz Flicks clock**, guaranteeing:
 - **Zero Floating-Point Opcodes:** `OBJ_FLOAT_OPCODES == 0`, `ELF_FLOAT_OPCODES == 0`, `RAW_FNEG_COUNT == 0`, `WASM_FLOAT_OPCODES == 0`, `SOFT_FLOAT_SYMBOLS == 0`, `MUSL_REFS == 0`.
@@ -34,8 +34,8 @@ Every shield executes on the pure-integer Swift 6.4 `M8 = S4 x C4` lattice ancho
 | **Exhaustive 5-Endpoint Wire Matrix (`M8AllShieldsAndStudies5EndpointMoETests`)** | Loopback `ComputeNodeServer` (`enforceBillingGate: true`) | **`500 / 500` PASSED** (`1:1:1` Chat==Responses==Messages, `0 / 144` `S_4` flips, `HTTP 400` MCP desync, `HTTP 402` paid isolation) | `XCTest` `0` failures (`23.9s`) |
 | **Sovereign Core Regression Certification** | `affine-replay-eval --suite all --fail-on-wrong` | **`17,375 / 17,375` run**, `15,668` solved + `1,012` `RefPrf`, **`wrong == 0`** | `ACCOUNTING_INVARIANTS ok=true` |
 | **Sovereign Decisions Surface Regression Certification** | `affine-replay-eval --surface decisions --fail-on-wrong` | **`10,649 / 11,165`**, **`wrong == 0`**, **`PERMUTATION_FLIPS == 0 / 1,194`**, **`FALSE_ACCEPTS == 0`** | `SHARD_48B_ZERO_COMPLETION=true` |
-| **11-Cattle US/EU Production Fleet Audit & E2E Smoke** | 4 US + 7 EU nodes (`wave-ai-all-shields-moe-live`) | **`11 / 11` `ALL_10_PASS` (`110/110`)**, **`ALL 11 SERVERS CLEAN`** (`SWAP=0`, `TMP_SPILL=0`, `CADDY_LOG=0`) | `compute_sha256=97dc54ff8a6d3234...` · `edge_sha256=f3b6e80997380191...` |
-| **Azure API Center Registration** | `apic-affine-earth` (`rg-rick_gillespie-3385`) | `affine-earth-vqbit-mcp` (`132` tools, `v2-10-0`) & `affine-earth-civic-shield-open` (`v2-10-0`) | `lifecycleStage: production` |
+| **11-Cattle US/EU Production Fleet Audit & E2E Smoke** | 4 US + 7 EU nodes (`wave-ak-openrouter-18bench-live`) | **`11 / 11` `ALL_10_PASS` (`110/110`)**, **`ALL 11 SERVERS CLEAN`** (`SWAP=0`, `TMP_SPILL=0`, `CADDY_LOG=0`) | `compute_sha256=467d5295e313cf58...` · `edge_sha256=8c78f01487690828...` |
+| **Azure API Center Registration** | `apic-affine-earth` (`rg-rick_gillespie-3385`) | `affine-earth-vqbit-mcp` (`134` tools, `v2-12-0`) & `affine-earth-civic-shield-open` (`v2-12-0`) | `lifecycleStage: production` |
 
 **Official Microsoft Foundry Portal Report URL:**
 `https://ai.azure.com/nextgen/r/1LhypS1KSDCu4N-Th75cgw,rg-rick_gillespie-3385,,rick-gillespie-2192-resource,rick-gillespie-2192/build/evaluations/eval_0d26e95da46348d08f611a95273d33ae/run/evalrun_1fd44a1d768e42f3b04e8012cb43cb12`
@@ -57,5 +57,5 @@ Every shield executes on the pure-integer Swift 6.4 `M8 = S4 x C4` lattice ancho
 
 ## 4. Public-Good Zero-Auth Policy & Commercial Airlock
 
-- **Universal Free Public-Good Access (`$0.00`, No API Key):** All 6 shields execute unauthenticated on `affine/vqbit-m8-s4:free` (`/v1/chat/completions`, `/v1/responses`, `/v1/messages`), shield-classified `/v1/decisions` (`affine/vqbit-m8-decide`), all `12` public-good MCP tools on `/language-invariant/mcp`, and `https://affine.earth/civic-shield`, protected by a lock-free integer per-`/24` & `/48` token bucket (`600 RPM`, `64 KiB` body cap).
+- **Universal Free Public-Good Access (`$0.00`, No API Key):** All 6 shields execute unauthenticated on `affine/vqbit-m8-s4:free` (`/v1/chat/completions`, `/v1/responses`, `/v1/messages`), shield-classified `/v1/decisions` (`affine/vqbit-m8-decide`), all `14` public-good MCP tools on `/language-invariant/mcp`, all 5 downloadable blacklist/forensics feeds (`/v1/civic-shield/blacklist.{txt,nft}`, `blacklist-azure-nsg.json`, `bad-actors-forensics.{csv,jsonl}`), and `https://affine.earth/civic-shield`, protected by a lock-free integer per-`/24` & `/48` token bucket (`600 RPM`, `64 KiB` body cap).
 - **Enterprise & MSRC High-Throughput Burst Lane:** Authenticated callers via `Authorization: Bearer` / `ASID-1` (`RFC 9421` + `ML-DSA-65`) / MACC commercial keys bypass anonymous caps (`100,000+ RPM`) while preserving `strict-0s-volatile-ram` ZDR (`0` retained bytes).

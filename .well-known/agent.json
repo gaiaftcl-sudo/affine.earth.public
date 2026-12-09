@@ -2,7 +2,7 @@
   "schema": "affine.earth.agent_card.v1",
   "protocolVersion": "2026-07-28",
   "name": "Affine.Earth Sovereign Court",
-  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 8 GiB 4K + 96 kHz UInt128 Audiovisual Atelier (MFA x Audiophile), and 116-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
+  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 9-Domain Universal Departmental MoE (45 orthogonal courts), 8 GiB 4K + 96 kHz UInt128 Cinema MoE streaming, Enterprise Civic Shield (0x0110) zero-day gates & downloadable bad-actor bping/chip-proof blacklists, and 134-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
   "url": "https://affine.earth",
   "mcpEndpoint": "https://affine.earth/language-invariant/mcp",
   "openaiBaseUrl": "https://affine.earth/v1",
@@ -13,6 +13,12 @@
     "decisions": "https://affine.earth/v1/decisions",
     "multimodalSessions": "https://affine.earth/v1/multimodal/sessions",
     "multimodalRsiStream": "https://affine.earth/v1/multimodal/rsi-stream",
+    "cinemaStream": "https://affine.earth/v1/cinema/stream/{sealed_recipe_token}.mov",
+    "civicShieldBlacklistTxt": "https://affine.earth/v1/civic-shield/blacklist.txt",
+    "civicShieldBlacklistNft": "https://affine.earth/v1/civic-shield/blacklist.nft",
+    "civicShieldBlacklistAzureNsg": "https://affine.earth/v1/civic-shield/blacklist-azure-nsg.json",
+    "civicShieldForensicsCsv": "https://affine.earth/v1/civic-shield/bad-actors-forensics.csv",
+    "civicShieldForensicsJsonl": "https://affine.earth/v1/civic-shield/bad-actors-forensics.jsonl",
     "mcp": "https://affine.earth/language-invariant/mcp"
   },
   "regionalEndpoints": {
@@ -20,13 +26,18 @@
     "US": "https://us.affine.earth/v1",
     "EU": "https://eu.affine.earth/v1"
   },
+  "civicShieldUrl": "https://affine.earth/civic-shield",
+  "cinemaStudioUrl": "https://affine.earth/cinema",
+  "leaderboardUrl": "https://affine.earth/language-game/leaderboard.html",
+  "llmsTxtUrl": "https://affine.earth/llms.txt",
   "scorecardUrl": "https://affine.earth/language-game/feeds/leaderboard/live-status.json",
   "securityArchitectureUrl": "https://affine.earth/security-architecture",
   "privacyUrl": "https://affine.earth/privacy",
   "commercialUrl": "https://affine.earth/commercial",
   "licenseUrl": "https://affine.earth/license",
-  "version": "2026.12.09",
-  "releaseTag": "wave-ag-audiovisual-u128-live",
+  "termsOfServiceUrl": "https://affine.earth/terms",
+  "version": "2.12.0",
+  "releaseTag": "wave-ak-openrouter-18bench-live",
   "provider": {
     "organization": "Affine.Earth LLC",
     "url": "https://affine.earth"
@@ -35,6 +46,10 @@
     "mcp": {
       "required": false,
       "type": "optional-bearer"
+    },
+    "civic_shield_public_good": {
+      "required": false,
+      "type": "zero-auth-public-good"
     },
     "openai_v1": {
       "required": true,
@@ -59,13 +74,17 @@
     "image/png",
     "image/jpeg",
     "audio/wav",
+    "video/mp4",
     "application/pdf"
   ],
   "defaultOutputModes": [
     "application/json",
     "text/event-stream",
     "text/plain",
-    "image/png"
+    "text/csv",
+    "text/html",
+    "image/svg+xml",
+    "video/quicktime"
   ],
   "servedModels": [
     "affine-earth/vqbit-m8-pro",
@@ -83,63 +102,41 @@
     "gpu_watts": 0,
     "water_ml": 0,
     "flicks_hz": 705600000,
-    "mcp_tools_count": 116,
-    "mcp_tools_sha256": "879b2066f751a2db55498b66ebf1c0f10cb7df15803ce029cee5bafd62babfe8",
-    "certified_works": 39,
+    "mcp_tools_count": 134,
+    "public_good_shield_tools": 14,
+    "certified_works": 42,
     "domain_families": 9,
+    "departmental_moe_courts": 45,
     "unique_core_closed": "27713/28804 (96.21%, wrong=0)",
     "decisions_closed": "10649/11165 (95.38%, wrong=0, s4_flips=0/1194, brier=0.040807)",
-    "physical_world_closed": "1666/1698 (98.12%, wrong=0)"
+    "physical_world_closed": "1666/1698 (98.12%, wrong=0)",
+    "foundry_track_b_v3_eval": "eval_6a4e4ef2beb14902969dbfeb0a18794a (99/100 + 1 RefPrf, 0 wrong)",
+    "foundry_all_shields_eval": "eval_0d26e95da46348d08f611a95273d33ae (100/100, 0 wrong)"
   },
   "skills": [
+    {
+      "id": "civic_shield_enterprise",
+      "name": "Enterprise Civic Shield (0x0110) Zero-Day Gate & Bad-Actor Blacklists",
+      "description": "CVE-2026-145693 OWA XSS, CVE-2026-139934 Azure APIM replay, unbounded N-hop bping/RPZ/chip-shear attribution & 5 downloadable drop/forensics feeds ($0.00).",
+      "tags": ["security", "cve", "zero-day", "blacklist", "bping", "chirotope", "rpz"]
+    },
     {
       "id": "math_court",
       "name": "Exact Zero-Float Symbolic Math & CAS Court",
       "description": "MATH-500 500/500 (100%), MATH-Unseen 9,739/10,116 (96.27%), BigRat/radical/cyclotomic/Bareiss/Cayley closure.",
-      "tags": [
-        "math",
-        "cas",
-        "proof",
-        "rational",
-        "verification"
-      ]
+      "tags": ["math", "cas", "proof", "rational", "verification"]
     },
     {
       "id": "vqbit_decisions",
       "name": "S4-Invariant Zero-Output-Token Decisions Court",
       "description": "10,649/11,165 (95.38%, 0/1,194 S4 flips, Brier 0.040807) over /v1/decisions with 0 completion tokens.",
-      "tags": [
-        "decisions",
-        "s4",
-        "safety",
-        "calibration"
-      ]
-    },
-    {
-      "id": "bfcl_tool_calls",
-      "name": "Deterministic BFCL V4 Tool-Calling & Irrelevance Gate",
-      "description": "BFCL V4 All-11 3,449/3,475 (99.25%), 1,124/1,124 Irrelevance Crown, 200/200 parallel_mult Crown.",
-      "tags": [
-        "bfcl",
-        "function-calling",
-        "mcp",
-        "openai",
-        "anthropic"
-      ]
+      "tags": ["decisions", "s4", "safety", "calibration"]
     },
     {
       "id": "multimodal_4k_cinema_rsi",
-      "name": "Wave AG-8G / AG-Cinema / AG-RSI 4K Multimodal Engine",
-      "description": "8 GiB volatile arena, M8-AC1 6.805x 1,000-gen bijection, M8-ADF 155ms 4K (2.51 J, water_ml=0), Study 51 OpenUSD/OTIO/25-lang.",
-      "tags": [
-        "multimodal",
-        "4k",
-        "openusd",
-        "otio",
-        "rsi",
-        "zero-float"
-      ]
+      "name": "Wave AG/AH 5-Departmental Film Crew MoE & Stateless .mov Streaming",
+      "description": "8 GiB volatile arena, M8-AC1/M8-ADF 155ms 4K (2.51 J, water_ml=0), UInt128 MFAxAudiophile, Swift 6.4 RawSpan fragmented .mov streaming.",
+      "tags": ["multimodal", "4k", "openusd", "otio", "cinema", "zero-float"]
     }
-  ],
-  "termsOfServiceUrl": "https://affine.earth/commercial#anti-distillation"
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "earth.affine/language-invariant-mcp",
-  "title": "Affine.Earth Zero-Float M8 Math, 4K Multimodal, Seal & Decision Court",
-  "description": "Zero-float M8 math, AMB-128 seals, S4 decisions, 4K M8-AC1/M8-ADF cinema/RSI, Wave AG-Atelier & Wave AG-Audiophile UInt128 (MFA x Audiophile), ARC-2/3 & Physical AI Halos (116 tools, MCP 2026-07-28, 0s ZDR).",
-  "version": "2.7.0",
+  "title": "Affine.Earth Zero-Float M8 All-Shields, Digital Twins, 4K Multimodal & Decision Court",
+  "description": "Zero-float M8 math, AMB-128 seals, S4 decisions, 6-pillar All-Shields & Digital Twins (Weather/ATC OpenUSD v26.11.1, Solar/Geomagnetic Shear, Whole-Integer Patient Twin, Z_24 Physical AI, 7-Organ Enterprise Civic Shield Zero-Day + Unbounded N-Hop bping/RPZ/Chip-Shear Blacklists + MCP 2026-07-28 Desync Veto, Studies 51 & 52.5 AI-BOM), 4K M8-AC1/M8-ADF cinema streaming, & 9-Domain Universal Departmental MoE (134 tools, 14 public-good $0.00 shields, MCP 2026-07-28, 0s ZDR).",
+  "version": "2.12.0",
   "websiteUrl": "https://affine.earth",
   "repository": {
     "url": "https://github.com/gaiaftcl-sudo/affine.earth.public",
@@ -63,16 +63,19 @@
         "pythonFiles": 0,
         "nodeNpmNpxRefs": 0,
         "poisonPillModelRefs": 0,
-        "releaseTag": "wave-ag-audiovisual-u128-live",
-        "computeSha256": "0ac11b4713dd46f1171b3c09970555d792a5c06f1270c97c0e2d35dc6475fc3e",
-        "computeSha256Prefix": "0ac11b4713dd46f1",
-        "edgeSha256": "8446bfb64de7e40dcc3202ed7760770aea3c618f0aaef16d0221c8ac4dc71b9b",
-        "edgeSha256Prefix": "8446bfb64de7e40d",
-        "certifiedWorksCount": 39,
-        "domainFamiliesCount": 9
+        "releaseTag": "wave-ak-openrouter-18bench-live",
+        "computeSha256": "467d5295e313cf58a02712eb7dc78621f48924f4b9e2181d7861844c2a3ec547",
+        "computeSha256Prefix": "467d5295e313cf58",
+        "edgeSha256": "8c78f01487690828b6bbedda42b7ff5f74a5c95a81c07a104dee7cdd9b9519ad",
+        "edgeSha256Prefix": "8c78f01487690828",
+        "certifiedWorksCount": 42,
+        "domainFamiliesCount": 9,
+        "departmentalMoECouncils": 9,
+        "departmentalMoEExperts": 45,
+        "publicGoodShieldToolsCount": 14
       },
-      "verifiedToolCount": 116,
-      "verifiedToolsSha256": "879b2066f751a2db55498b66ebf1c0f10cb7df15803ce029cee5bafd62babfe8",
+      "verifiedToolCount": 134,
+      "verifiedToolsSha256": "484f7580b72ed67dad2f54d56618a55fed8e8e1cd72417e928e944c5d32f1e7a",
       "verifiedTools": [
         "project_vqbit_turn",
         "math_court",
@@ -128,6 +131,24 @@
         "vqbit_master_pcm_audiophile_cartridge",
         "vqbit_project_u128_audiovisual_atelier",
         "vqbit_extract_audiophile_voicing_signature",
+        "vqbit_direct_multishot_moe_sequence",
+        "vqbit_audit_editorial_continuity",
+        "vqbit_invoke_departmental_moe_council",
+        "vqbit_list_domain_moe_councils",
+        "vqbit_civic_shield_full_sweep",
+        "vqbit_civic_shield_locate_bad_actor",
+        "vqbit_civic_shield_live_threat_feed",
+        "vqbit_civic_shield_audit_impersonation",
+        "vqbit_civic_shield_verify_transfer_safeguard",
+        "vqbit_civic_shield_verify_apim_asid1_envelope",
+        "vqbit_civic_shield_prefilter_zeroday_payload",
+        "vqbit_civic_shield_triage_phish_scam_uri",
+        "vqbit_civic_shield_export_blacklist",
+        "vqbit_civic_shield_unmask_bping_chip_proof",
+        "vqbit_verify_patient_digital_twin_usd",
+        "vqbit_adjudicate_atc_weather_corridor",
+        "vqbit_audit_solar_ephemeris_shear",
+        "vqbit_verify_physical_z24_twin",
         "verify_quantum_bell_chsh",
         "verify_quantum_mermin_peres",
         "verify_quantum_clifford_t",
@@ -190,7 +211,10 @@
         "affine_kc_kc_0112_9f816239aeb8_pythagorean_just_intonation_harmo",
         "affine_kc_kc_0102_87cdd20e69e6_plain_language_flood_insurance_co",
         "affine_kc_kc_010e_6dc9d2b5974d_cantilever_beam_deflection_harmon"
-      ]
+      ],
+      "cinemaStudioUrl": "https://affine.earth/cinema",
+      "cinemaStreamTemplateUrl": "https://affine.earth/v1/cinema/stream/{recipe_token}.mov",
+      "civicShieldUrl": "https://affine.earth/civic-shield"
     }
   }
 }
