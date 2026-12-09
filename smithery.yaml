@@ -2,7 +2,7 @@
 # Zero local container or runtime install required (stateless MCP 2026-07-28).
 name: "earth.affine/language-invariant-mcp"
 version: "2.6.0"
-description: "Zero-float M8 math, AMB-128 seals, S4 decisions, 4K M8-AC1/M8-ADF cinema/RSI, ARC-2/3 & Physical AI Halos (108 tools, MCP 2026-07-28, 0s ZDR)."
+description: "Zero-float M8 math, AMB-128 seals, S4 decisions, 4K M8-AC1/M8-ADF cinema/RSI, ARC-2/3 & Physical AI Halos (116 tools, MCP 2026-07-28, 0s ZDR)."
 runtime: external
 startCommand:
   type: http

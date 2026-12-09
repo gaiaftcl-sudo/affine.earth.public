@@ -2,7 +2,7 @@
   "schema": "affine.earth.agent_card.v1",
   "protocolVersion": "2026-07-28",
   "name": "Affine.Earth Sovereign Court",
-  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 8 GiB 4K multimodal cinema/RSI, and 108-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
+  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 8 GiB 4K + 96 kHz UInt128 Audiovisual Atelier (MFA x Audiophile), and 116-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
   "url": "https://affine.earth",
   "mcpEndpoint": "https://affine.earth/language-invariant/mcp",
   "openaiBaseUrl": "https://affine.earth/v1",
@@ -26,7 +26,7 @@
   "commercialUrl": "https://affine.earth/commercial",
   "licenseUrl": "https://affine.earth/license",
   "version": "2026.12.09",
-  "releaseTag": "wave-af-iter-7-live",
+  "releaseTag": "wave-ag-audiovisual-u128-live",
   "provider": {
     "organization": "Affine.Earth LLC",
     "url": "https://affine.earth"
@@ -83,9 +83,9 @@
     "gpu_watts": 0,
     "water_ml": 0,
     "flicks_hz": 705600000,
-    "mcp_tools_count": 108,
-    "mcp_tools_sha256": "c9a3e1a95163211216f926efccbfa31c55916a9f82340a1e4012598d03e03352",
-    "certified_works": 37,
+    "mcp_tools_count": 116,
+    "mcp_tools_sha256": "879b2066f751a2db55498b66ebf1c0f10cb7df15803ce029cee5bafd62babfe8",
+    "certified_works": 39,
     "domain_families": 9,
     "unique_core_closed": "27713/28804 (96.21%, wrong=0)",
     "decisions_closed": "10649/11165 (95.38%, wrong=0, s4_flips=0/1194, brier=0.040807)",
@@ -140,5 +140,6 @@
         "zero-float"
       ]
     }
-  ]
+  ],
+  "termsOfServiceUrl": "https://affine.earth/commercial#anti-distillation"
 }
