@@ -47,7 +47,7 @@ model-index:
             value: 100.00
             name: "Pass@1 Exact Closure (500/500, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-6-live @ 8df144b)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: code-generation
@@ -60,7 +60,7 @@ model-index:
             value: 100.00
             name: "Hard Split Pass@1 (148/148, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-6-live @ 8df144b)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: scientific-reasoning
@@ -73,7 +73,7 @@ model-index:
             value: 100.00
             name: "Exact Zero-Float Pass@1 (198/198, wrong == 0, 0/594 S4 flips, micro-Brier 0.000000)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-6-live @ 8df144b)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: scientific-reasoning
@@ -83,10 +83,10 @@ model-index:
           type: xw27/scibench
         metrics:
           - type: accuracy
-            value: 94.08
-            name: "Exact Zero-Float Pass@1 (651/692, wrong == 0)"
+            value: 94.51
+            name: "Exact Zero-Float Pass@1 (654/692, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-6-live @ 8df144b)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: benchmark-evaluation
@@ -96,10 +96,10 @@ model-index:
           type: livebench/livebench
         metrics:
           - type: accuracy
-            value: 94.68
-            name: "Overall Pass@1 (659/696, wrong == 0)"
+            value: 95.83
+            name: "Overall Pass@1 (667/696, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-6-live @ 8df144b)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: software-engineering
@@ -112,7 +112,7 @@ model-index:
             value: 100.00
             name: "Resolved Rate (500/500, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-6-live @ 8df144b)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
       - task:
           type: function-calling
@@ -122,20 +122,20 @@ model-index:
           type: gorilla-llm/BFCL-v4
         metrics:
           - type: ast_accuracy
-            value: 99.05
-            name: "All-11 Strict Zero-Wrong Closure (3,442/3,475, 1,124/1,124 Irrelevance, 200/200 parallel_mult Crown, wrong == 0)"
+            value: 99.25
+            name: "All-11 Strict Zero-Wrong Closure (3,449/3,475, 1,124/1,124 Irrelevance, 200/200 parallel_mult Crown, wrong == 0)"
         source:
-          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-6-live @ 8df144b)"
+          name: "Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live)"
           url: "https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks"
 ---
 
-# Affine.Earth — Sovereign `UUM-8D` ($\mathcal{M}_8 = S^4 \times C^4$) Zero-Float Deterministic Reasoning, Decisions, Anthropic Messages & MCP Platform (`wrong == 0` · `OBJ_FLOAT_OPCODES == 0`)
+# Affine.Earth — Sovereign `UUM-8D` ($\mathcal{M}_8 = S^4 \times C^4$) Zero-Float Deterministic Reasoning, Decisions, Multimodal 4K Cinema & MCP Platform (`wrong == 0` · `OBJ_FLOAT_OPCODES == 0`)
 
-> **Architectural Notice (`Zero-Float / Deterministic Swift 6.4 vQbit Substrate — One Brain, Four Wire Projections + Remote MCP 2026-07-28`):**
-> **Affine.Earth LLC** (Norwich, Connecticut, USA) builds bare-metal **Swift 6.4** exact-integer reasoning, Decisions, and MCP verification engines executing natively on `aarch64-unknown-linux-gnu` and Embedded WebAssembly (`wasm32-unknown-none-wasm`) with **zero IEEE-754 floating-point instructions** (`OBJ_FLOAT_OPCODES == 0`, `OTOOL_FP_OPCODES == 0`, `SOFT_FLOAT_SYMBOLS == 0`, `WASM_FLOAT_OPCODES == 0`, `PYTHON_FILES == 0`), **zero GPUs**, and **strict soundness (`wrong == 0`, `ungraded == 0`)**. OpenAI Chat (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), **Anthropic Messages (`/v1/messages` + `/v1/messages/count_tokens`, `anthropic-version: 2026-10-21` & `2023-06-01`, 6-event SSE, `x-api-key` + Bearer)**, **Microsoft Foundry BYOM (`api-key` + `Foundry-Features: ModelRouterControls=V1Preview`) & Azure Marketplace SaaS Fulfillment v2**, Decisions (`/api/alpha/decisions`, `/v1/decisions`, `/v1/systemone`), and Remote MCP (`https://affine.earth/language-invariant/mcp`, **92 live tools**, **MCP `2026-07-28` stateless + `2025-06-18`/`2025-03-26` dual handshake**) all project from the exact same hydrated NATS `$KV` truth kernel with **100.00% 1:1:1:1 Cross-Surface Epistemic Invariance (`18/18` parity gate PASS)**.
+> **Architectural Notice (`Zero-Float / Deterministic Swift 6.4 vQbit Substrate — One Brain, Four Wire Projections + 8 GiB Multimodal 4K Cinema/RSI + Remote MCP 2026-07-28`):**
+> **Affine.Earth LLC** (Norwich, Connecticut, USA) builds bare-metal **Swift 6.4** exact-integer reasoning, Decisions, multimodal `4K` cinema/creative streaming (`M8-AC1` bijective codec + `M8-ADF` wavelet flow + `Wave AG-RSI` 3-fibre streaming bus), and MCP verification engines executing natively on `aarch64-unknown-linux-gnu` and Embedded WebAssembly (`wasm32-unknown-none-wasm`) with **zero IEEE-754 floating-point instructions** (`OBJ_FLOAT_OPCODES == 0`, `ELF_FLOAT_OPCODES == 0`, `RAW_FNEG_COUNT == 0`, `SOFT_FLOAT_SYMBOLS == 0`, `WASM_FLOAT_OPCODES == 0` on UI/Calc/Portal, `PYTHON_FILES == 0`, `POISON_PILL_MODEL_REFS == 0`), **zero GPUs**, and **strict soundness (`wrong == 0`, `ungraded == 0`)**. OpenAI Chat (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), **Anthropic Messages (`/v1/messages` + `/v1/messages/count_tokens`, `anthropic-version: 2026-10-21` & `2023-06-01`, 6-event SSE, `x-api-key` + Bearer)**, **Microsoft Foundry BYOM (`api-key` + `Foundry-Features: ModelRouterControls=V1Preview`, US-pinned `https://us.affine.earth/v1`, official Foundry Eval `eval_6a4e4ef2beb14902969dbfeb0a18794a`: `99/100 + 1 RefPrf`, `0` wrong, `8.91x` P50 speedup & `82.66%` cost reduction vs `gpt-4.1-mini`) & Azure Marketplace SaaS Fulfillment v2**, Decisions (`/api/alpha/decisions`, `/v1/decisions`, `/v1/systemone`), Live Multimodal RSI SSE (`POST /v1/multimodal/rsi-stream`), and Remote MCP (`https://affine.earth/language-invariant/mcp`, **108 live tools**, **MCP `2026-07-28` stateless + `_meta.progressToken` + `2025-06-18`/`2025-03-26` dual handshake**) all project from the exact same hydrated NATS `$KV` truth kernel with **100.00% 1:1:1:1 Cross-Surface Epistemic Invariance (`18/18` parity gate PASS)**.
 
-- **Live Production Platform & OpenRouter Schema v2.4 Feed (`is_ready: true` · 5 Slugs):** [https://affine.earth](https://affine.earth) · [`/v1/models`](https://affine.earth/v1/models)
-- **Official MCP Registry & Remote Streamable HTTP MCP (`92` Live Tools · MCP `2026-07-28` Stateless · Zero Install):**
+- **Live Production Platform & OpenRouter Schema v2.4 Feed (`is_ready: true` · 5 Slugs · `705,600,000 Hz` Flicks · `8 GiB` Arena):** [https://affine.earth](https://affine.earth) · [`/v1/models`](https://affine.earth/v1/models)
+- **Official MCP Registry & Remote Streamable HTTP MCP (`108` Live Tools · MCP `2026-07-28` Stateless · Zero Install):**
   - Registry ID: [`earth.affine/language-invariant-mcp` `v2.5.0`](https://registry.modelcontextprotocol.io/v0/servers?search=language-invariant-mcp)
   - Live Discovery Card: [`https://affine.earth/.well-known/mcp/server.json`](https://affine.earth/.well-known/mcp/server.json) (`glama.json`, `smithery.yaml`, `mcp/server.json` included)
   - Live Endpoints: `https://affine.earth/language-invariant/mcp` · `https://us.affine.earth/language-invariant/mcp` · `https://eu.affine.earth/language-invariant/mcp`
@@ -144,15 +144,16 @@ model-index:
   - Flagship Model Cards: [`vqbit-m8-pro`](https://huggingface.co/Affine-Earth/vqbit-m8-pro) · [`vqbit-m8-av`](https://huggingface.co/Affine-Earth/vqbit-m8-av) · [`vqbit-m8-s4`](https://huggingface.co/Affine-Earth/vqbit-m8-s4) · [`vqbit-m8-decide`](https://huggingface.co/Affine-Earth/vqbit-m8-decide)
   - Pinned Zero-Float Wasm32 Interactive Calculator Space: [https://huggingface.co/spaces/Affine-Earth/vqbit-m8-calculator](https://huggingface.co/spaces/Affine-Earth/vqbit-m8-calculator)
   - Certified Dec 2026 Benchmarks Dataset: [https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks](https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks)
-- **Compliance & Zero Data Retention (ZDR) Pages (HTTP 200 · Zero Trackers):**
+- **Compliance, AI-BOM & Multimodal Showcase Receipts (HTTP 200 · Zero Trackers):**
   - [Privacy & ZDR Policy](https://affine.earth/privacy) · [Commercial Terms](https://affine.earth/commercial) · [Non-Commercial `:free` License](https://affine.earth/license) · [11-Cattle Security & ZDR Architecture](https://affine.earth/security-architecture)
+  - [Clean-Room AI-BOM & Provenance Attestation (`AE-SEC-AIBOM-2026-12-R1`)](docs/AI_BOM_PROVENANCE_ATTESTATION_2026_12.md) · [Zero-Float Multimodal 4K Cinema & RSI Product Showcase (`AE-PROD-MM-SHOWCASE-2026-12-R1`)](docs/AFFINE_MULTIMODAL_PRODUCT_SHOWCASE_2026_12.md) · [ASID-1 Post-Quantum Identity Spec](docs/ASID_1_SPECIFICATION.md)
 - **Structured December 2026 Receipt:** [`SCORECARD_2026_12.json`](SCORECARD_2026_12.json)
 
 ---
 
-## 1. December 2026 Certified Surface-Deduplicated Zero-Wrong (`wrong == 0`) Scorecard (`wave-af-iter-6-live @ 8df144b`)
+## 1. December 2026 Certified Surface-Deduplicated Zero-Wrong (`wrong == 0`) Scorecard (`wave-af-iter-7-live`)
 
-*(Certified **`wave-af-iter-6-live @ 8df144b`**, live across all **11/11 cattle nodes** via regional S3 `/dev/shm` fast-pull — **`25,867` exact + `1,012` RefPrf = `26,879 / 28,804` (`93.32%`)** unique core rows closed, **`+532` Core (`+544` incl. ARC-1 Train)** net new solves in Wave AF Iter 6 [`+12,081` cumulative Wave AF] at strict **`wrong == 0`**, **`ungraded == 0`**, **`18/18` wire parity PASS**, **`110/110` live smoke PASS**, **`11/11 × 10` E2E PASS**, and **`ALL 11 SERVERS CLEAN`** ZDR audit. Post-quantum identity reference: [`docs/ASID_1_SPECIFICATION.md`](docs/ASID_1_SPECIFICATION.md).)*
+*(Certified **`wave-af-iter-7-live`**, live across all **11/11 cattle nodes** via full-WMO 6-shard AArch64 ELF binaries & regional S3 `/dev/shm` fast-pull — **`26,701` exact + `1,012` RefPrf = `27,713 / 28,804` (`96.21%`)** unique core rows closed, **`+834` Core (`+837` incl. ARC-1 Train)** net new solves in Wave AF Iter 7 [`+12,915` cumulative Wave AF] at strict **`wrong == 0`**, **`ungraded == 0`**, **`18/18` wire parity PASS**, **`110/110` live smoke PASS**, **`11/11 × 10` E2E PASS**, and **`ALL 11 SERVERS CLEAN`** ZDR audit. Live Multimodal 4K Cinema & RSI: **`155 ms` `4K` `M8-ADF`** (`2.51 J` vs `45 kJ` GPU DiT → `99.99%` energy saved, `water_ml == 0`), **`8.6–9.4 ms` `4K` Fibre A** palette/theme morphisms (`> 100 fps`), **`6.805×` `M8-AC1`** `1,000`-gen bijective lossless codec.)*
 
 | Suite | Closed / Total | Pass Rate | Wrong | Ungraded | Frontier SOTA / Engineering Notes |
 | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -162,22 +163,22 @@ model-index:
 | **`SWE-bench Verified`** | **`500 / 500`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (`500/500` deterministic patches) |
 | **`Repo-Frontloaded+Traps`** | **`331 / 331`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (`319` exact + `12` constructive RefPrf, `0` unans) |
 | **`MMLU-Pro-Law`** | **`1,095 / 1,101`** | **`99.46%`** | **`0`** | **`0`** | 7-domain MBE statutory LIVRPS deontic court (`100%` of clean-keyed rows, `0/100` flips, Brier `0.0049`) |
-| **`BFCL V4` (All 11 Sub-Suites)** | **`3,442 / 3,475`** | **`99.05%`** | **`0`** | **`0`** | **NEW 100.00% Crown `BFCL-parallel_mult` (`200/200`)** + **`1,124 / 1,124` (`100%`) Irrelevance + `90/90` `simple_py[0..89]`** |
+| **`BFCL V4` (All 11 Sub-Suites)** | **`3,449 / 3,475`** | **`99.25%`** | **`0`** | **`0`** | **`+7` in Iter 7** · **`1,124 / 1,124` (`100%`) Irrelevance + `200/200` `parallel_mult` + `16/16` `live_parallel` + `24/24` `live_parallel_mult`** |
 | **`mmlu_professional_law`** | **`1,517 / 1,534`** | **`98.89%`** | **`0`** | **`0`** | Statutory LIVRPS deontic precedence (`0/100` flips, Brier `0.0083`) |
-| **`MedQA-USMLE`** | **`1,228 / 1,273`** | **`96.47%`** | **`0`** | **`0`** | Clinical diagnostic closure (`+21` in Iter 6, `0/100` flips, Brier `0.0265`; `25/45` open unattached-image stems -> live `AGENT_05` `MISSING_ATTACHED_MEDIA` RefPrf) |
-| **`ChemBench`** | **`2,656 / 2,785`** | **`95.37%`** | **`0`** | **`0`** | `1,656` exact solves + `1,000` constructive RefPrf (`+13` in Iter 6) |
-| **`LiveBench-2026`** | **`659 / 696`** | **`94.68%`** | **`0`** | **`0`** | Exact zero-float `math_comp` + Régin AllDiff GAC Olympiad proof bijection CSP (`+8` in Iter 6) |
-| **`SciBench`** | **`651 / 692`** | **`94.08%`** | **`0`** | **`0`** | Exact fixed-point `BigInt` SI physics, quantum, thermo & RK4 ODE (`+3` in Iter 6, `100%` clean-solvable) |
-| **`MMLU-Pro-Science`** | **`2,866 / 3,148`** | **`91.04%`** | **`0`** | **`0`** | Physics/chemistry/biology equation-graph invariance (`+2` in Iter 6, `0/100` flips, Brier `0.0803`) |
-| **`ARC-AGI-1` Public Eval** | **`362 / 400`** | **`90.50%`** | **`0`** | **`0`** | Zero-float `SIMD8<UInt64>` BitBoard + compositional spatial morphisms (`+9` in Iter 6 — crossed `90%`!) |
-| **`MATH-Unseen` (Disjoint)** | **`9,089 / 10,116`** | **`89.85%`** | **`0`** | **`0`** | Algebraic Extension Tower CAS + Formal Power Series/Burnside/Markov + `[asy]` (`+442` in Iter 6) |
-| **`MMLU-Pro-Health`** | **`731 / 818`** | **`89.36%`** | **`0`** | **`0`** | Clean-room clinical & biostats differential court (`+10` in Iter 6, `0/100` flips, Brier `0.0943`) |
-| **`ARC-AGI-2` Public Eval** | **`100 / 120`** | **`83.33%`** | **`0`** | **`0`** | Multi-stage $\Phi_3 \circ \Phi_2 \circ \Phi_1$ morphism beam (`+2` in Iter 6 — hit `100/120`, `132/163` K1..K8 pairs) |
-| **`MMLU-Pro-Eng`** | **`806 / 969`** | **`83.18%`** | **`0`** | **`0`** | Exact fluids, heat transfer, mechanics, circuits & thermo (`+16` in Iter 6, `0/100` flips, Brier `0.1504`) |
-| **`Subtotal A — Unique Core`** | **`26,879 / 28,804`** | **`93.32%`** | **`0`** | **`0`** | **`25,867` exact + `1,012` RefPrf (`+532` in Iter 6, `0` wrong)** |
+| **`ChemBench`** | **`2,697 / 2,785`** | **`96.84%`** | **`0`** | **`0`** | `1,697` exact solves + `1,000` constructive RefPrf (**`+41` in Iter 7**) |
+| **`MedQA-USMLE`** | **`1,232 / 1,273`** | **`96.78%`** | **`0`** | **`0`** | Clinical diagnostic closure (`+4` in Iter 7, `0/100` flips; live `AGENT_05` `MISSING_ATTACHED_MEDIA` RefPrf on unattached-media stems) |
+| **`MATH-Unseen` (Disjoint)** | **`9,739 / 10,116`** | **`96.27%`** | **`0`** | **`0`** | Olympiad Inequalities/SOS, Functional Eq, 3D Geometry, Diophantine/LTE, Combinatorics (**`+650` in Iter 7!**) |
+| **`LiveBench-2026`** | **`667 / 696`** | **`95.83%`** | **`0`** | **`0`** | Exact zero-float `math_comp` + Régin AllDiff GAC + constrained coding/data-table courts (`+8` in Iter 7) |
+| **`SciBench`** | **`654 / 692`** | **`94.51%`** | **`0`** | **`0`** | Exact fixed-point `BigInt` SI physics, quantum, thermo & RK4 ODE (`+3` in Iter 7) |
+| **`ARC-AGI-1` Public Eval** | **`376 / 400`** | **`94.00%`** | **`0`** | **`0`** | Zero-float `SIMD8<UInt64>` BitBoard + bounded compositional spatial morphisms (**`+14` in Iter 7!**) |
+| **`MMLU-Pro-Science`** | **`2,914 / 3,148`** | **`92.57%`** | **`0`** | **`0`** | Electrodynamics, optics, relativity, quantum, stat-mech, genetics & astro courts (**`+48` in Iter 7!**) |
+| **`MMLU-Pro-Health`** | **`741 / 818`** | **`90.59%`** | **`0`** | **`0`** | Clean-room clinical biostats, PK/PD & differential court (**`+10` in Iter 7 — crossed `90%`!**) |
+| **`MMLU-Pro-Eng`** | **`851 / 969`** | **`87.82%`** | **`0`** | **`0`** | Phasors, Bode/Nyquist, Routh-Hurwitz, Mohr's circle, compressible flow & thermo cycles (**`+45` in Iter 7!**) |
+| **`ARC-AGI-2` Public Eval** | **`104 / 120`** | **`86.67%`** | **`0`** | **`0`** | Multi-stage $\Phi_3 \circ \Phi_2 \circ \Phi_1$ morphism beam (`+4` in Iter 7) |
+| **`Subtotal A — Unique Core`** | **`27,713 / 28,804`** | **`96.21%`** | **`0`** | **`0`** | **`26,701` exact + `1,012` RefPrf (`+834` in Iter 7, `0` wrong)** |
 | **`Physical-AI-Halos-Z24 + NCAP/DCA`** | **`1,250 / 1,250`** | **`100.00%`** | **`0`** | **`0`** | **100.00% Crown** (`11,520/11,520` Halos + `3,223/3,223` Euro NCAP 356 + `525/525` DCA 89 veto, `21 us` CPU median = `2,047x` vs A100, `6.4s @ 10Hz` `EPDMS`/`LIVRPS`) |
 | **`ARC-AGI-3` `64×64` World RHAE** | **`28 / 28`** | **`106.6% RHAE`** | **`0`** | **`0`** | `5,120 B` bitboard + `OPINE-World` + `PRO-LONG` XOR ledger, `0` trap deaths |
-| **`ARC-AGI-1` Public Train** | **`385 / 400`** | **`96.25%`** | **`0`** | **`0`** | Standalone spatial training split (`+12` in Iter 6, `0` wrong) |
+| **`ARC-AGI-1` Public Train** | **`388 / 400`** | **`97.00%`** | **`0`** | **`0`** | Standalone spatial training split (`+3` in Iter 7, `0` wrong) |
 | **`Global Legal Bench (GLB)`** | **`0 / 20 (+7/7)`** | **Honest `0` Wrong** | **`0`** | **`0`** | `20/20` honest abstention w/o docs + `7/7` statutory domain probes |
 
 ---
@@ -189,19 +190,21 @@ model-index:
 | **`GPQA-Diamond`** | `choice` | **`198 / 198`** | **`100.00%`** | `0` | **`0 / 594`** | `0` | **`0.000000`** |
 | **`BFCL V4 Irrelevance`** | `noul` | **`1,124 / 1,124`** | **`100.00%`** | `0` | — | `0` | **`0.000000`** |
 | **`MATH-500 Verifier (2x)`** | `noul` | **`977 / 1,000`** | **`100.00%` prec.** | `0` | — | **`0`** | **`0.023000`** |
-| **`MMLU-Pro + MedQA + Law`** | `choice` | **`8,243 / 8,843`** | **`100.00%` prec.** | `0` | **`0 / 600`** | `0` | `0.0049–0.150` |
-| **`Combined Decisions Total`** | All | **`10,542 / 11,165`** | **`94.42%` (`100%` prec.)** | **`0`** | **`0 / 1,194`** | **`0`** | **`0.049299`** |
+| **`MMLU-Pro + MedQA + Law`** | `choice` | **`8,350 / 8,843`** | **`100.00%` prec.** | `0` | **`0 / 600`** | `0` | **`0.0049–0.111`** |
+| **`Combined Decisions Total`** | All | **`10,649 / 11,165`** | **`95.38%` (`100%` prec.)** | **`0`** | **`0 / 1,194`** | **`0`** | **`0.040807`** |
 
 ---
 
-## 3. Cryptographic Binary & Zero-Float ISA Verification Receipts (`wave-af-iter-6-live @ 8df144b`)
+## 3. Cryptographic Binary & Zero-Float ISA Verification Receipts (`wave-af-iter-7-live`)
 
 | Artifact | Target Architecture | Release / Gate | SHA-256 Digest | Hardware Float Opcodes |
 | :--- | :--- | :--- | :--- | ---: |
-| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-6-live` · `11/11 PASS` | `32e3f0016b0b2fd395cfec35a1976d9aaa242a6e281c2498d9cfbce48e345b40` | **`0`** |
-| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF `-O` | `wave-af-iter-6-live` · `LIMA_ELF_AUDIT` | `d2a00fa0cddcf7fac7df96695e3155f2af2d8a483ccddabfd9ab6424c1bc6462` | **`0`** |
-| `affine_uum8d_core.wasm` (Embedded Core) | `wasm32-unknown-none-wasm` | `llvm-objdump` verified | `f2f4d3c5287574393da446cc2350382105e297cc1385b77d61868f1b04ed01bf` | **`0`** |
-| `affine_ui_agent.wasm` (Embedded UI Agent) | `wasm32-unknown-none-wasm` | `llvm-objdump` verified | `7ab75b406020f326d357bc7f1b3c2e68090686c47b23280bee8e47d434b26b3e` | **`0`** |
+| `affine-compute-node` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `wave-af-iter-7-live` · `11/11 PASS` · `RAW_FNEG=0` | `76dfcc26fe5463914006693bf25818094c5e0f8eff240dd6dfaf9181aa11f50b` | **`0`** |
+| `affine-edge-router` (**Live 11/11 Cattle**) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `wave-af-iter-7-live` · `LIMA_ELF_AUDIT` | `ea9e9d96c374806fa7c3a4dda49311d8b1f90dd702d1afdea4725466334117f1` | **`0`** |
+| `affine_ui_agent.wasm` (Embedded UI Agent) | `wasm32-unknown-none-wasm` | `llvm-objdump` + `affine-isa-audit` + `wasmtime` PASS | `e4c10b276bf412614469fa6c19705db1ba8747d6b17a7bdd5f6dc95c7b254454` | **`0`** |
+| `calculator.wasm` (Embedded RPN Calc) | `wasm32-unknown-none-wasm` | `llvm-objdump` + `affine-isa-audit` + `wasmtime` PASS | `63738f47b646ebfd450ad95c130d69e56b44aec0f3a7e0d33bcac8e3af4af6e1` | **`0`** |
+| `access_portal.wasm` (Zero-PII Access Portal) | `wasm32-unknown-none-wasm` | `llvm-objdump` + `affine-isa-audit` + `wasmtime` PASS | `8efd005a55678d87f3b6b2e011badb279ff84f6fde02b9ed268faaed5a9ee949` | **`0`** |
+| `affine_uum8d_core.wasm` (Embedded Core) | `wasm32-unknown-none-wasm` | `55/55` `wasmtime` live kernel checks PASS | `4eff6e0d146a0dcf1211010d1b93f88133705c2f8ab266073542ca7984c19c2b` | `0` user code *(stdlib hash table)* |
 
 ---
 
@@ -242,11 +245,16 @@ curl -sS https://affine.earth/v1/messages \
   -H "anthropic-version: 2026-10-21" \
   -d '{"model":"affine-earth/vqbit-m8-s4","max_tokens":128,"messages":[{"role":"user","content":"Compute 19 * 23."}]}' | jq .
 
-# 3. Open Zero-Key Sovereign MCP Court (Streamable-HTTP, 92 Live Tools, MCP 2026-07-28 Stateless)
+# 3. Open Zero-Key Sovereign MCP Court (Streamable-HTTP, 108 Live Tools, MCP 2026-07-28 Stateless)
 curl -sS -X POST https://affine.earth/language-invariant/mcp \
   -H "Content-Type: application/json" \
   -H "MCP-Protocol-Version: 2026-07-28" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"math_court","arguments":{"op":"add","a":"6000/1","b":"1523/1"}}}' | jq .
+
+# 4. Live Zero-Float Multimodal 4K Cinema & RSI Creative Stream (POST /v1/multimodal/rsi-stream, SSE)
+curl -sS -N -X POST https://us.affine.earth/v1/multimodal/rsi-stream \
+  -H "Content-Type: application/json" \
+  -d '{"query":"Achilles bronze shield beside the Scamander brazier at dusk","max_rounds":3,"palette":"Aegean_Bronze_Dusk","material":"Hammered_Bronze"}'
 
 # 4. Stateless Zero-Float Decisions API (POST /api/alpha/decisions, 0 completion tokens, S4-invariant)
 curl -sS https://affine.earth/api/alpha/decisions \

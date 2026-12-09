@@ -1,52 +1,47 @@
 {
   "schema": "m8_real_exam_scorecard_v2420",
-  "release_tag": "wave-af-iter-6-live",
-  "recorded_at_s": 1796692939,
+  "release_tag": "wave-af-iter-7-live",
+  "recorded_at_s": 1796786112,
   "total_tested": 41667,
   "total_dataset_rows": 41667,
-  "total_correct": 38072,
-  "total_unanswered": 2583,
+  "total_correct": 39016,
+  "total_unanswered": 1639,
   "total_wrong": 0,
   "total_ungraded": 0,
   "total_refused_with_proof": 1012,
   "constructive_refutations_total": 1012,
-  "total_agent_02_heals": 12274,
-  "total_agent_03_heals": 17400,
-  "total_agent_04_heals": 7784,
+  "total_agent_02_heals": 12927,
+  "total_agent_03_heals": 17652,
+  "total_agent_04_heals": 7822,
   "total_op_0xf_kcs_forged": 499,
   "surface_subtotals": {
     "unique_core": {
       "suite_count": 18,
       "tested": 28804,
       "dataset_rows": 28804,
-      "correct": 25867,
-      "unanswered": 1925,
+      "correct": 26701,
+      "unanswered": 1091,
       "wrong": 0,
       "ungraded": 0,
       "refused_with_proof": 1012,
-      "closed_total": 26879
+      "closed_total": 27713
     },
     "standalone_spatial_physical_world": {
       "suite_count": 4,
       "tested": 1698,
       "dataset_rows": 1698,
-      "correct": 1663,
-      "unanswered": 35,
+      "correct": 1666,
+      "unanswered": 32,
       "wrong": 0,
-      "ungraded": 0,
-      "refused_with_proof": 0,
-      "closed_total": 1663
+      "refused_with_proof": 0
     },
     "mirrored_decisions": {
       "suite_count": 1,
       "tested": 11165,
       "dataset_rows": 11165,
-      "correct": 10542,
-      "unanswered": 623,
-      "wrong": 0,
-      "ungraded": 0,
-      "refused_with_proof": 0,
-      "closed_total": 10542
+      "correct": 10649,
+      "unanswered": 516,
+      "wrong": 0
     }
   },
   "suite_q1_q6_counts": {
@@ -99,64 +94,64 @@
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
-      "Q4_GENUS_MISROUTING_COLLISION": 31,
+      "Q4_GENUS_MISROUTING_COLLISION": 23,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 3,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 37
+      "reconciled_sum": 29
     },
     "SciBench": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
-      "Q4_GENUS_MISROUTING_COLLISION": 41,
+      "Q4_GENUS_MISROUTING_COLLISION": 38,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 41
+      "reconciled_sum": 38
     },
     "ChemBench": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 129,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 88,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 129
+      "reconciled_sum": 88
     },
     "MMLU-Pro-Science": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 145,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 123,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 9,
-      "Q4_GENUS_MISROUTING_COLLISION": 128,
+      "Q4_GENUS_MISROUTING_COLLISION": 102,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 282
+      "reconciled_sum": 234
     },
     "MMLU-Pro-Health": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 68,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 62,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
-      "Q3_UNDERSPECIFIED_NULLITY": 15,
-      "Q4_GENUS_MISROUTING_COLLISION": 4,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
-      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 87
-    },
-    "MedQA-USMLE": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 26,
-      "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
-      "Q3_UNDERSPECIFIED_NULLITY": 15,
+      "Q3_UNDERSPECIFIED_NULLITY": 12,
       "Q4_GENUS_MISROUTING_COLLISION": 3,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 45
+      "reconciled_sum": 77
     },
-    "MMLU-Pro-Eng": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 58,
-      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
-      "Q3_UNDERSPECIFIED_NULLITY": 1,
-      "Q4_GENUS_MISROUTING_COLLISION": 104,
+    "MedQA-USMLE": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 24,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
+      "Q3_UNDERSPECIFIED_NULLITY": 13,
+      "Q4_GENUS_MISROUTING_COLLISION": 3,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 163
+      "reconciled_sum": 41
+    },
+    "MMLU-Pro-Eng": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 45,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 1,
+      "Q4_GENUS_MISROUTING_COLLISION": 72,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 118
     },
     "MMLU-Pro-Law": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
@@ -181,36 +176,36 @@
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 33,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 26,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 33
+      "reconciled_sum": 26
     },
     "MATH-Unseen": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 319,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 121,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
-      "Q4_GENUS_MISROUTING_COLLISION": 708,
+      "Q4_GENUS_MISROUTING_COLLISION": 256,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 1027
+      "reconciled_sum": 377
     },
     "ARC-AGI-1-Eval": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 38,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 24,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 38
+      "reconciled_sum": 24
     },
     "ARC-AGI-2-Eval": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 20,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 16,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 20
+      "reconciled_sum": 16
     },
     "Physical-AI-Halos-Z24": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
@@ -226,9 +221,9 @@
       "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
       "Q3_UNDERSPECIFIED_NULLITY": 0,
       "Q4_GENUS_MISROUTING_COLLISION": 0,
-      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 15,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 12,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 15
+      "reconciled_sum": 12
     },
     "ARC-AGI-3-RHAE": {
       "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
@@ -249,34 +244,34 @@
       "reconciled_sum": 20
     },
     "Decisions-11165": {
-      "Q1_LEXICAL_OR_FUNCTOR_GAP": 306,
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 263,
       "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
-      "Q3_UNDERSPECIFIED_NULLITY": 51,
-      "Q4_GENUS_MISROUTING_COLLISION": 262,
+      "Q3_UNDERSPECIFIED_NULLITY": 46,
+      "Q4_GENUS_MISROUTING_COLLISION": 203,
       "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
       "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-      "reconciled_sum": 623
+      "reconciled_sum": 516
     }
   },
   "q1_q6_totals": {
-    "Q1_LEXICAL_OR_FUNCTOR_GAP": 757,
+    "Q1_LEXICAL_OR_FUNCTOR_GAP": 475,
     "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
-    "Q3_UNDERSPECIFIED_NULLITY": 51,
-    "Q4_GENUS_MISROUTING_COLLISION": 1019,
-    "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 94,
+    "Q3_UNDERSPECIFIED_NULLITY": 46,
+    "Q4_GENUS_MISROUTING_COLLISION": 497,
+    "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 69,
     "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-    "reconciled_sum": 1925
+    "reconciled_sum": 1091
   },
   "agent_solve_counts": {
     "AGENT_01": 47,
-    "AGENT_02": 11078,
-    "AGENT_03": 9419,
-    "AGENT_04": 4873,
+    "AGENT_02": 11729,
+    "AGENT_03": 9566,
+    "AGENT_04": 4908,
     "AGENT_05": 1017,
     "AGENT_06": 21,
     "Op0xF_KCs": 411,
-    "DIALECT_M8_PreRouter": 13,
-    "reconciled_sum": 26879
+    "DIALECT_M8_PreRouter": 14,
+    "reconciled_sum": 27713
   },
   "accounting_invariants_ok": true,
   "suites": [
@@ -291,6 +286,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "200806fb17234213",
+      "agent_02_heals": 495,
+      "agent_03_heals": 0,
+      "agent_04_heals": 4,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
@@ -310,11 +309,7 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 500
-      },
-      "agent_02_heals": 495,
-      "agent_03_heals": 0,
-      "agent_04_heals": 4,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "GPQA-Diamond",
@@ -327,6 +322,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "1735d75e986af006",
+      "agent_02_heals": 2,
+      "agent_03_heals": 196,
+      "agent_04_heals": 0,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
@@ -346,11 +345,7 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 198
-      },
-      "agent_02_heals": 2,
-      "agent_03_heals": 196,
-      "agent_04_heals": 0,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "BigCodeBench-Hard",
@@ -363,6 +358,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "cee31f14f29927ca",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 148,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
@@ -382,11 +381,7 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 148
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 148,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "SWE-bench-Verified",
@@ -399,6 +394,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "89b030f000000500",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 500,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
@@ -418,11 +417,7 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 500
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 500,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "Repo-Frontloaded+Traps",
@@ -435,6 +430,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 12,
       "source_sha256": "44c7e3feab536b1e",
+      "agent_02_heals": 257,
+      "agent_03_heals": 28,
+      "agent_04_heals": 9,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
@@ -454,263 +453,259 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 331
-      },
-      "agent_02_heals": 257,
-      "agent_03_heals": 28,
-      "agent_04_heals": 9,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "LiveBench-2026",
       "surface_group": "core",
       "n_tested": 696,
       "dataset_total": 696,
-      "n_correct": 659,
-      "n_unanswered": 37,
+      "n_correct": 667,
+      "n_unanswered": 29,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "25b57a494a1b2ad9",
+      "agent_02_heals": 538,
+      "agent_03_heals": 0,
+      "agent_04_heals": 128,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
-        "Q4_GENUS_MISROUTING_COLLISION": 31,
+        "Q4_GENUS_MISROUTING_COLLISION": 23,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 3,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 37
+        "reconciled_sum": 29
       },
       "agent_solve_counts": {
         "AGENT_01": 1,
-        "AGENT_02": 530,
+        "AGENT_02": 538,
         "AGENT_03": 0,
         "AGENT_04": 128,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 659
-      },
-      "agent_02_heals": 530,
-      "agent_03_heals": 0,
-      "agent_04_heals": 128,
-      "op_0xf_kcs_forged": 0
+        "reconciled_sum": 667
+      }
     },
     {
       "suite_name": "SciBench",
       "surface_group": "core",
       "n_tested": 692,
       "dataset_total": 692,
-      "n_correct": 651,
-      "n_unanswered": 41,
+      "n_correct": 654,
+      "n_unanswered": 38,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "db822e966e619620",
+      "agent_02_heals": 504,
+      "agent_03_heals": 121,
+      "agent_04_heals": 3,
+      "op_0xf_kcs_forged": 25,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
-        "Q4_GENUS_MISROUTING_COLLISION": 41,
+        "Q4_GENUS_MISROUTING_COLLISION": 38,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 41
+        "reconciled_sum": 38
       },
       "agent_solve_counts": {
         "AGENT_01": 1,
-        "AGENT_02": 502,
-        "AGENT_03": 120,
+        "AGENT_02": 504,
+        "AGENT_03": 121,
         "AGENT_04": 3,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 25,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 651
-      },
-      "agent_02_heals": 502,
-      "agent_03_heals": 120,
-      "agent_04_heals": 3,
-      "op_0xf_kcs_forged": 25
+        "reconciled_sum": 654
+      }
     },
     {
       "suite_name": "ChemBench",
       "surface_group": "core",
       "n_tested": 2785,
       "dataset_total": 2785,
-      "n_correct": 1656,
-      "n_unanswered": 129,
+      "n_correct": 1697,
+      "n_unanswered": 88,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 1000,
       "source_sha256": "2bfc5308cf5c3a90",
+      "agent_02_heals": 56,
+      "agent_03_heals": 1331,
+      "agent_04_heals": 7,
+      "op_0xf_kcs_forged": 302,
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 129,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 88,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 129
+        "reconciled_sum": 88
       },
       "agent_solve_counts": {
         "AGENT_01": 1,
         "AGENT_02": 56,
-        "AGENT_03": 1290,
+        "AGENT_03": 1331,
         "AGENT_04": 7,
         "AGENT_05": 1000,
         "AGENT_06": 0,
         "Op0xF_KCs": 302,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 2656
-      },
-      "agent_02_heals": 56,
-      "agent_03_heals": 1290,
-      "agent_04_heals": 7,
-      "op_0xf_kcs_forged": 302
+        "reconciled_sum": 2697
+      }
     },
     {
       "suite_name": "MMLU-Pro-Science",
       "surface_group": "core",
       "n_tested": 3148,
       "dataset_total": 3148,
-      "n_correct": 2866,
-      "n_unanswered": 282,
+      "n_correct": 2914,
+      "n_unanswered": 234,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "dbdb674cdbb82c6e",
+      "agent_02_heals": 173,
+      "agent_03_heals": 2654,
+      "agent_04_heals": 16,
+      "op_0xf_kcs_forged": 64,
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 145,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 123,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 9,
-        "Q4_GENUS_MISROUTING_COLLISION": 128,
+        "Q4_GENUS_MISROUTING_COLLISION": 102,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 282
+        "reconciled_sum": 234
       },
       "agent_solve_counts": {
         "AGENT_01": 2,
-        "AGENT_02": 171,
-        "AGENT_03": 2608,
+        "AGENT_02": 173,
+        "AGENT_03": 2654,
         "AGENT_04": 16,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 64,
         "DIALECT_M8_PreRouter": 5,
-        "reconciled_sum": 2866
-      },
-      "agent_02_heals": 171,
-      "agent_03_heals": 2608,
-      "agent_04_heals": 16,
-      "op_0xf_kcs_forged": 64
+        "reconciled_sum": 2914
+      }
     },
     {
       "suite_name": "MMLU-Pro-Health",
       "surface_group": "core",
       "n_tested": 818,
       "dataset_total": 818,
-      "n_correct": 731,
-      "n_unanswered": 87,
+      "n_correct": 741,
+      "n_unanswered": 77,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "9a69a3f7d2336116",
+      "agent_02_heals": 7,
+      "agent_03_heals": 724,
+      "agent_04_heals": 7,
+      "op_0xf_kcs_forged": 2,
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 68,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 62,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
-        "Q3_UNDERSPECIFIED_NULLITY": 15,
-        "Q4_GENUS_MISROUTING_COLLISION": 4,
+        "Q3_UNDERSPECIFIED_NULLITY": 12,
+        "Q4_GENUS_MISROUTING_COLLISION": 3,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 87
+        "reconciled_sum": 77
       },
       "agent_solve_counts": {
         "AGENT_01": 1,
         "AGENT_02": 7,
-        "AGENT_03": 714,
+        "AGENT_03": 724,
         "AGENT_04": 7,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 2,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 731
-      },
-      "agent_02_heals": 7,
-      "agent_03_heals": 714,
-      "agent_04_heals": 7,
-      "op_0xf_kcs_forged": 2
+        "reconciled_sum": 741
+      }
     },
     {
       "suite_name": "MedQA-USMLE",
       "surface_group": "core",
       "n_tested": 1273,
       "dataset_total": 1273,
-      "n_correct": 1228,
-      "n_unanswered": 45,
+      "n_correct": 1232,
+      "n_unanswered": 41,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "43606a143198d9d8",
+      "agent_02_heals": 14,
+      "agent_03_heals": 1196,
+      "agent_04_heals": 20,
+      "op_0xf_kcs_forged": 2,
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 26,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 24,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
-        "Q3_UNDERSPECIFIED_NULLITY": 15,
+        "Q3_UNDERSPECIFIED_NULLITY": 13,
         "Q4_GENUS_MISROUTING_COLLISION": 3,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 45
+        "reconciled_sum": 41
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 14,
-        "AGENT_03": 1192,
+        "AGENT_03": 1196,
         "AGENT_04": 20,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 2,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 1228
-      },
-      "agent_02_heals": 14,
-      "agent_03_heals": 1192,
-      "agent_04_heals": 20,
-      "op_0xf_kcs_forged": 2
+        "reconciled_sum": 1232
+      }
     },
     {
       "suite_name": "MMLU-Pro-Eng",
       "surface_group": "core",
       "n_tested": 969,
       "dataset_total": 969,
-      "n_correct": 806,
-      "n_unanswered": 163,
+      "n_correct": 851,
+      "n_unanswered": 118,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "0434f4279e8e5ab5",
+      "agent_02_heals": 15,
+      "agent_03_heals": 828,
+      "agent_04_heals": 1,
+      "op_0xf_kcs_forged": 5,
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 58,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 45,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 1,
-        "Q4_GENUS_MISROUTING_COLLISION": 104,
+        "Q4_GENUS_MISROUTING_COLLISION": 72,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 163
+        "reconciled_sum": 118
       },
       "agent_solve_counts": {
         "AGENT_01": 1,
         "AGENT_02": 15,
-        "AGENT_03": 783,
+        "AGENT_03": 828,
         "AGENT_04": 1,
         "AGENT_05": 0,
         "AGENT_06": 1,
         "Op0xF_KCs": 5,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 806
-      },
-      "agent_02_heals": 15,
-      "agent_03_heals": 783,
-      "agent_04_heals": 1,
-      "op_0xf_kcs_forged": 5
+        "reconciled_sum": 851
+      }
     },
     {
       "suite_name": "MMLU-Pro-Law",
@@ -723,6 +718,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "ac1b08157a27cabc",
+      "agent_02_heals": 3,
+      "agent_03_heals": 1039,
+      "agent_04_heals": 32,
+      "op_0xf_kcs_forged": 8,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
@@ -742,11 +741,7 @@
         "Op0xF_KCs": 8,
         "DIALECT_M8_PreRouter": 5,
         "reconciled_sum": 1095
-      },
-      "agent_02_heals": 3,
-      "agent_03_heals": 1039,
-      "agent_04_heals": 32,
-      "op_0xf_kcs_forged": 8
+      }
     },
     {
       "suite_name": "mmlu_professional_law",
@@ -759,6 +754,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "5b0bf359e8594320",
+      "agent_02_heals": 7,
+      "agent_03_heals": 1449,
+      "agent_04_heals": 54,
+      "op_0xf_kcs_forged": 1,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 6,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 2,
@@ -778,155 +777,151 @@
         "Op0xF_KCs": 1,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 1517
-      },
-      "agent_02_heals": 7,
-      "agent_03_heals": 1449,
-      "agent_04_heals": 54,
-      "op_0xf_kcs_forged": 1
+      }
     },
     {
       "suite_name": "BFCL-V4-All11",
       "surface_group": "core",
       "n_tested": 3475,
       "dataset_total": 3475,
-      "n_correct": 3442,
-      "n_unanswered": 33,
+      "n_correct": 3449,
+      "n_unanswered": 26,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "82dd63ba502eb252",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 3449,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 33,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 26,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 33
+        "reconciled_sum": 26
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 3442,
+        "AGENT_04": 3449,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 3442
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 3442,
-      "op_0xf_kcs_forged": 0
+        "reconciled_sum": 3449
+      }
     },
     {
       "suite_name": "MATH-Unseen",
       "surface_group": "core",
       "n_tested": 10116,
       "dataset_total": 10116,
-      "n_correct": 9089,
-      "n_unanswered": 1027,
+      "n_correct": 9739,
+      "n_unanswered": 377,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "93330c54a3bf86d8",
+      "agent_02_heals": 9658,
+      "agent_03_heals": 0,
+      "agent_04_heals": 51,
+      "op_0xf_kcs_forged": 1,
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 319,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 121,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
-        "Q4_GENUS_MISROUTING_COLLISION": 708,
+        "Q4_GENUS_MISROUTING_COLLISION": 256,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 1027
+        "reconciled_sum": 377
       },
       "agent_solve_counts": {
         "AGENT_01": 25,
-        "AGENT_02": 9019,
+        "AGENT_02": 9658,
         "AGENT_03": 0,
-        "AGENT_04": 41,
+        "AGENT_04": 51,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 1,
-        "DIALECT_M8_PreRouter": 3,
-        "reconciled_sum": 9089
-      },
-      "agent_02_heals": 9019,
-      "agent_03_heals": 0,
-      "agent_04_heals": 41,
-      "op_0xf_kcs_forged": 1
+        "DIALECT_M8_PreRouter": 4,
+        "reconciled_sum": 9739
+      }
     },
     {
       "suite_name": "ARC-AGI-1-Eval",
       "surface_group": "core",
       "n_tested": 400,
       "dataset_total": 400,
-      "n_correct": 362,
-      "n_unanswered": 38,
+      "n_correct": 376,
+      "n_unanswered": 24,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "379928a1cdf49b50",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 375,
+      "op_0xf_kcs_forged": 1,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 38,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 24,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 38
+        "reconciled_sum": 24
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 361,
+        "AGENT_04": 375,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 1,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 362
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 361,
-      "op_0xf_kcs_forged": 1
+        "reconciled_sum": 376
+      }
     },
     {
       "suite_name": "ARC-AGI-2-Eval",
       "surface_group": "core",
       "n_tested": 120,
       "dataset_total": 120,
-      "n_correct": 100,
-      "n_unanswered": 20,
+      "n_correct": 104,
+      "n_unanswered": 16,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "4e4f76ad0ecc4efb",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 104,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 20,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 16,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 20
+        "reconciled_sum": 16
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 100,
+        "AGENT_04": 104,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 100
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 100,
-      "op_0xf_kcs_forged": 0
+        "reconciled_sum": 104
+      }
     },
     {
       "suite_name": "Physical-AI-Halos-Z24",
@@ -939,6 +934,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "a6d8b8c000001250",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 1250,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
@@ -958,47 +957,43 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 1250
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 1250,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "ARC-AGI-1-Train",
       "surface_group": "standalone",
       "n_tested": 400,
       "dataset_total": 400,
-      "n_correct": 385,
-      "n_unanswered": 15,
+      "n_correct": 388,
+      "n_unanswered": 12,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "732947d01fc1c464",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 382,
+      "op_0xf_kcs_forged": 6,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
         "Q3_UNDERSPECIFIED_NULLITY": 0,
         "Q4_GENUS_MISROUTING_COLLISION": 0,
-        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 15,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 12,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 15
+        "reconciled_sum": 12
       },
       "agent_solve_counts": {
         "AGENT_01": 0,
         "AGENT_02": 0,
         "AGENT_03": 0,
-        "AGENT_04": 379,
+        "AGENT_04": 382,
         "AGENT_05": 0,
         "AGENT_06": 0,
         "Op0xF_KCs": 6,
         "DIALECT_M8_PreRouter": 0,
-        "reconciled_sum": 385
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 379,
-      "op_0xf_kcs_forged": 6
+        "reconciled_sum": 388
+      }
     },
     {
       "suite_name": "ARC-AGI-3-RHAE",
@@ -1011,7 +1006,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "arc3rhae1066pm28",
-      "rhae_permille": 1066,
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 28,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
@@ -1031,11 +1029,7 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 28
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 28,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "Global-Legal-Bench",
@@ -1048,6 +1042,10 @@
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "85558fcbcf545b9c",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 0,
+      "op_0xf_kcs_forged": 0,
       "q1_q6_counts": {
         "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 20,
@@ -1067,57 +1065,43 @@
         "Op0xF_KCs": 0,
         "DIALECT_M8_PreRouter": 0,
         "reconciled_sum": 0
-      },
-      "agent_02_heals": 0,
-      "agent_03_heals": 0,
-      "agent_04_heals": 0,
-      "op_0xf_kcs_forged": 0
+      }
     },
     {
       "suite_name": "Decisions-11165",
       "surface_group": "decisions_mirror",
       "n_tested": 11165,
       "dataset_total": 11165,
-      "n_correct": 10542,
-      "n_unanswered": 623,
+      "n_correct": 10649,
+      "n_unanswered": 516,
       "n_wrong": 0,
       "n_ungraded": 0,
       "n_refused_with_proof": 0,
       "source_sha256": "89b030f000011165",
+      "agent_02_heals": 1198,
+      "agent_03_heals": 8086,
+      "agent_04_heals": 1254,
+      "op_0xf_kcs_forged": 82,
       "q1_q6_counts": {
-        "Q1_LEXICAL_OR_FUNCTOR_GAP": 306,
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 263,
         "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
-        "Q3_UNDERSPECIFIED_NULLITY": 51,
-        "Q4_GENUS_MISROUTING_COLLISION": 262,
+        "Q3_UNDERSPECIFIED_NULLITY": 46,
+        "Q4_GENUS_MISROUTING_COLLISION": 203,
         "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
         "Q6_CONTRADICTION_OR_C007_HOLD": 0,
-        "reconciled_sum": 623
+        "reconciled_sum": 516
       },
       "agent_solve_counts": {
         "AGENT_01": 18,
-        "AGENT_02": 1196,
-        "AGENT_03": 7981,
+        "AGENT_02": 1198,
+        "AGENT_03": 8086,
         "AGENT_04": 1254,
         "AGENT_05": 0,
         "AGENT_06": 1,
         "Op0xF_KCs": 82,
         "DIALECT_M8_PreRouter": 10,
-        "reconciled_sum": 10542
-      },
-      "agent_02_heals": 1196,
-      "agent_03_heals": 7981,
-      "agent_04_heals": 1254,
-      "op_0xf_kcs_forged": 82
+        "reconciled_sum": 10649
+      }
     }
-  ],
-  "linux_aarch64_compute_sha256": "32e3f0016b0b2fd395cfec35a1976d9aaa242a6e281c2498d9cfbce48e345b40",
-  "linux_aarch64_edge_sha256": "d2a00fa0cddcf7fac7df96695e3155f2af2d8a483ccddabfd9ab6424c1bc6462",
-  "wasm32_core_sha256": "f2f4d3c5287574393da446cc2350382105e297cc1385b77d61868f1b04ed01bf",
-  "wasm32_ui_agent_sha256": "7ab75b406020f326d357bc7f1b3c2e68090686c47b23280bee8e47d434b26b3e",
-  "decisions_mean_micro_brier": "0.049299",
-  "decisions_permutation_flips": 0,
-  "decisions_permutations_checked": 1194,
-  "mcp_protocol_version": "2026-07-28",
-  "mcp_live_tools": 92,
-  "commit_short": "8df144b"
+  ]
 }
