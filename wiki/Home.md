@@ -1,5 +1,7 @@
 # Affine.Earth OS
 
+> **Current Production State (`2026-12-09` · `wave-af-iter-7-live` @ `2ff4647`):** `100%` Zero-Float Swift 6.4 Acyclic Module DAG (`OBJ/ELF/WASM/RAW_FNEG == 0`, `POISON_PILL_MODEL_REFS == 0`, `11/11` US/EU bare-metal cattle nodes, `X-Affine-ZDR: strict-0s-volatile-ram`, `water_ml == 0`) · **Unique Core `96.21%` (`27,713/28,804`, `0` wrong)** · **Decisions `95.38%` (`10,649/11,165`, `0/1,194` $S_4$ flips, Brier `0.040807`)** · **Official Foundry Track B v3 `99/100 + 1 RefPrf` (`0` wrong, `8.91×` P50 speedup vs `gpt-4.1-mini`)** · **`8 GiB` `4K` Multimodal Cinema/RSI (`155 ms`, `2.51 J`)** · **`108` Live MCP `2026-07-28` Tools**. See root [`README.md`](../README.md), [`SCORECARD_2026_12.json`](../SCORECARD_2026_12.json), and [`docs/ARCHITECTURE_AND_API_GUIDE_2026_12.md`](../docs/ARCHITECTURE_AND_API_GUIDE_2026_12.md).
+
 ![Affine.Earth — language games on a sovereign wallet OS](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-language-game.png)
 
 **Affine.Earth OS** is a sovereign wallet operating surface with live language games — not a slide deck of benchmark percentages. You open an edge wallet, enter the app, and watch Franklin answer real Games suites in the UI.

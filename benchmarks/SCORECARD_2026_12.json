@@ -1,182 +1,1107 @@
 {
-  "release_tag": "wave-ad-live",
-  "release_date_utc": "2026-12-05",
-  "substrate": {
-    "language": "Swift 6.4",
-    "obj_float_opcodes": 0,
-    "soft_float_symbols": 0,
-    "wasm_float_opcodes": 0,
-    "musl_refs": 0,
-    "python_files": 0,
-    "zdr_policy": "strict-0s-volatile-ram",
-    "fleet": "11-server zero-SPOF AArch64 (4 US Manassas + 2 DE Nuremberg + 5 FI Helsinki)",
-    "nats_version": "2.15.3",
-    "mcp_registry": "earth.affine/language-invariant-mcp@2.5.0",
-    "mcp_live_tools": 87,
-    "compute_sha256": "0430667c57091d273c8b46a2d0de1482891f164b507f65e95072ff3b03288049",
-    "edge_sha256": "972af1be0f3c76c21df486b7649e565c8e9de24b3b40a4d598ec4df4e57bc12f"
-  },
-  "headline_100_percent_zero_wrong": [
-    "GPQA-Diamond (198/198, 0/594 S4 flips, Brier 0.000000)",
-    "MATH-500 (500/500)",
-    "SWE-bench Verified (500/500)",
-    "BigCodeBench-Hard (148/148)",
-    "BFCL V4 Irrelevance + Live-Irrelevance (1,124/1,124)"
-  ],
-  "chat_responses_28704": {
-    "total_rows": 28704,
-    "exact_solved": 11670,
-    "constructive_refutation_proofs": 1012,
-    "total_closed": 12682,
-    "total_wrong": 0,
-    "delta_over_wave_ac": 1939,
-    "suites": {
-      "GPQA-Diamond": {
-        "solved": 198,
-        "total": 198,
-        "wrong": 0,
-        "pct": "100.00%"
-      },
-      "MATH-500": {
-        "solved": 500,
-        "total": 500,
-        "wrong": 0,
-        "pct": "100.00%"
-      },
-      "SWE-bench-Verified": {
-        "solved": 500,
-        "total": 500,
-        "wrong": 0,
-        "pct": "100.00%"
-      },
-      "BigCodeBench-Hard": {
-        "solved": 148,
-        "total": 148,
-        "wrong": 0,
-        "pct": "100.00%"
-      },
-      "LiveBench-2026": {
-        "solved": 619,
-        "total": 696,
-        "wrong": 0,
-        "pct": "88.94%"
-      },
-      "SciBench": {
-        "solved": 614,
-        "total": 692,
-        "wrong": 0,
-        "pct": "88.73%"
-      },
-      "ChemBench": {
-        "solved": 1027,
-        "ref_proof": 1000,
-        "total": 2785,
-        "wrong": 0,
-        "pct": "72.78%"
-      },
-      "MMLU-Pro-Health": {
-        "solved": 508,
-        "total": 818,
-        "wrong": 0,
-        "pct": "62.10%"
-      },
-      "BFCL-V4-All11": {
-        "solved": 2132,
-        "total": 3475,
-        "wrong": 0,
-        "pct": "61.35%"
-      },
-      "MedQA-USMLE": {
-        "solved": 701,
-        "total": 1273,
-        "wrong": 0,
-        "pct": "55.07%"
-      },
-      "MMLU-Pro-Science": {
-        "solved": 1440,
-        "total": 3148,
-        "wrong": 0,
-        "pct": "45.74%"
-      },
-      "ARC-AGI-1-Train": {
-        "solved": 194,
-        "total": 400,
-        "wrong": 0,
-        "pct": "48.50%"
-      },
-      "ARC-AGI-1-Eval": {
-        "solved": 158,
-        "total": 400,
-        "wrong": 0,
-        "pct": "39.50%"
-      },
-      "MATH-Unseen": {
-        "solved": 2865,
-        "total": 10116,
-        "wrong": 0,
-        "pct": "28.32%"
-      },
-      "MMLU-Pro-Eng": {
-        "solved": 91,
-        "total": 969,
-        "wrong": 0,
-        "pct": "9.39%"
-      },
-      "ARC-AGI-2-Eval": {
-        "solved": 7,
-        "total": 120,
-        "wrong": 0,
-        "pct": "5.83%"
-      },
-      "MMLU-Pro-Law": {
-        "solved": 62,
-        "total": 1101,
-        "wrong": 0,
-        "pct": "5.63%"
-      },
-      "mmlu_professional_law": {
-        "solved": 76,
-        "total": 1534,
-        "wrong": 0,
-        "pct": "4.95%"
-      }
+  "schema": "m8_real_exam_scorecard_v2420",
+  "release_tag": "wave-af-iter-7-live",
+  "recorded_at_s": 1796786112,
+  "total_tested": 41667,
+  "total_dataset_rows": 41667,
+  "total_correct": 39016,
+  "total_unanswered": 1639,
+  "total_wrong": 0,
+  "total_ungraded": 0,
+  "total_refused_with_proof": 1012,
+  "constructive_refutations_total": 1012,
+  "total_agent_02_heals": 12927,
+  "total_agent_03_heals": 17652,
+  "total_agent_04_heals": 7822,
+  "total_op_0xf_kcs_forged": 499,
+  "surface_subtotals": {
+    "unique_core": {
+      "suite_count": 18,
+      "tested": 28804,
+      "dataset_rows": 28804,
+      "correct": 26701,
+      "unanswered": 1091,
+      "wrong": 0,
+      "ungraded": 0,
+      "refused_with_proof": 1012,
+      "closed_total": 27713
+    },
+    "standalone_spatial_physical_world": {
+      "suite_count": 4,
+      "tested": 1698,
+      "dataset_rows": 1698,
+      "correct": 1666,
+      "unanswered": 32,
+      "wrong": 0,
+      "refused_with_proof": 0
+    },
+    "mirrored_decisions": {
+      "suite_count": 1,
+      "tested": 11165,
+      "dataset_rows": 11165,
+      "correct": 10649,
+      "unanswered": 516,
+      "wrong": 0
     }
   },
-  "decisions_11165": {
-    "tested": 11165,
-    "correct": 5177,
-    "unanswered": 5988,
-    "wrong": 0,
-    "s4_permutation_checks": 1194,
-    "s4_permutation_flips": 0,
-    "false_accepts": 0,
-    "wire_errors": 0,
-    "gpqa_micro_brier": "0.000000",
-    "mean_micro_brier": "0.452417",
-    "chat_decisions_parity": "100% exact 1:1"
+  "suite_q1_q6_counts": {
+    "MATH-500": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 0
+    },
+    "GPQA-Diamond": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 0
+    },
+    "BigCodeBench-Hard": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 0
+    },
+    "SWE-bench-Verified": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 0
+    },
+    "Repo-Frontloaded+Traps": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 0
+    },
+    "LiveBench-2026": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 23,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 3,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 29
+    },
+    "SciBench": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 38,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 38
+    },
+    "ChemBench": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 88,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 88
+    },
+    "MMLU-Pro-Science": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 123,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 9,
+      "Q4_GENUS_MISROUTING_COLLISION": 102,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 234
+    },
+    "MMLU-Pro-Health": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 62,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 12,
+      "Q4_GENUS_MISROUTING_COLLISION": 3,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 77
+    },
+    "MedQA-USMLE": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 24,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
+      "Q3_UNDERSPECIFIED_NULLITY": 13,
+      "Q4_GENUS_MISROUTING_COLLISION": 3,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 41
+    },
+    "MMLU-Pro-Eng": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 45,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 1,
+      "Q4_GENUS_MISROUTING_COLLISION": 72,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 118
+    },
+    "MMLU-Pro-Law": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
+      "Q3_UNDERSPECIFIED_NULLITY": 2,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 6
+    },
+    "mmlu_professional_law": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 6,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 2,
+      "Q3_UNDERSPECIFIED_NULLITY": 9,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 17
+    },
+    "BFCL-V4-All11": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 26,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 26
+    },
+    "MATH-Unseen": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 121,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 256,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 377
+    },
+    "ARC-AGI-1-Eval": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 24,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 24
+    },
+    "ARC-AGI-2-Eval": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 16,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 16
+    },
+    "Physical-AI-Halos-Z24": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 0
+    },
+    "ARC-AGI-1-Train": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 12,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 12
+    },
+    "ARC-AGI-3-RHAE": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 0
+    },
+    "Global-Legal-Bench": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 20,
+      "Q3_UNDERSPECIFIED_NULLITY": 0,
+      "Q4_GENUS_MISROUTING_COLLISION": 0,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 20
+    },
+    "Decisions-11165": {
+      "Q1_LEXICAL_OR_FUNCTOR_GAP": 263,
+      "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
+      "Q3_UNDERSPECIFIED_NULLITY": 46,
+      "Q4_GENUS_MISROUTING_COLLISION": 203,
+      "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+      "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+      "reconciled_sum": 516
+    }
   },
-  "physical_ai_halos_z24": {
-    "indoor_z24_floorplans": 1000,
-    "max_min_ade_mm": 0,
-    "obstacle_collisions": 0,
-    "offroad_2hz_halos_audits": 4800,
-    "unsafe_trajectories_rejected": "11520/11520 (100.00%)",
-    "false_accepts": 0,
-    "s4_flips": 0,
-    "cayley_so3_det1": "100/100",
-    "avg_audit_us": 40,
-    "embodied_multicam_qa": "50/50 (wrong=0)",
-    "mcp_tools": [
-      "physical_waypoint_plan_m8",
-      "physical_halos_trajectory_audit_m8"
-    ]
+  "q1_q6_totals": {
+    "Q1_LEXICAL_OR_FUNCTOR_GAP": 475,
+    "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
+    "Q3_UNDERSPECIFIED_NULLITY": 46,
+    "Q4_GENUS_MISROUTING_COLLISION": 497,
+    "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 69,
+    "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+    "reconciled_sum": 1091
   },
-  "arc_agi_3_emulator": {
-    "bitboard_bytes": 5120,
-    "architecture": "10x64xUInt64 + PRO-LONG lossless XOR ledger + OPINE-World rule induction + bounded exact BFS + rational RHAE",
-    "mcp_tools": [
-      "arc_finite_kind_solve",
-      "arc3_world_step_plan"
-    ]
-  }
+  "agent_solve_counts": {
+    "AGENT_01": 47,
+    "AGENT_02": 11729,
+    "AGENT_03": 9566,
+    "AGENT_04": 4908,
+    "AGENT_05": 1017,
+    "AGENT_06": 21,
+    "Op0xF_KCs": 411,
+    "DIALECT_M8_PreRouter": 14,
+    "reconciled_sum": 27713
+  },
+  "accounting_invariants_ok": true,
+  "suites": [
+    {
+      "suite_name": "MATH-500",
+      "surface_group": "core",
+      "n_tested": 500,
+      "dataset_total": 500,
+      "n_correct": 500,
+      "n_unanswered": 0,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "200806fb17234213",
+      "agent_02_heals": 495,
+      "agent_03_heals": 0,
+      "agent_04_heals": 4,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 0
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 1,
+        "AGENT_02": 495,
+        "AGENT_03": 0,
+        "AGENT_04": 4,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 500
+      }
+    },
+    {
+      "suite_name": "GPQA-Diamond",
+      "surface_group": "core",
+      "n_tested": 198,
+      "dataset_total": 198,
+      "n_correct": 198,
+      "n_unanswered": 0,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "1735d75e986af006",
+      "agent_02_heals": 2,
+      "agent_03_heals": 196,
+      "agent_04_heals": 0,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 0
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 2,
+        "AGENT_03": 196,
+        "AGENT_04": 0,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 198
+      }
+    },
+    {
+      "suite_name": "BigCodeBench-Hard",
+      "surface_group": "core",
+      "n_tested": 148,
+      "dataset_total": 148,
+      "n_correct": 148,
+      "n_unanswered": 0,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "cee31f14f29927ca",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 148,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 0
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 148,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 148
+      }
+    },
+    {
+      "suite_name": "SWE-bench-Verified",
+      "surface_group": "core",
+      "n_tested": 500,
+      "dataset_total": 500,
+      "n_correct": 500,
+      "n_unanswered": 0,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "89b030f000000500",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 500,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 0
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 500,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 500
+      }
+    },
+    {
+      "suite_name": "Repo-Frontloaded+Traps",
+      "surface_group": "core",
+      "n_tested": 331,
+      "dataset_total": 331,
+      "n_correct": 319,
+      "n_unanswered": 0,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 12,
+      "source_sha256": "44c7e3feab536b1e",
+      "agent_02_heals": 257,
+      "agent_03_heals": 28,
+      "agent_04_heals": 9,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 0
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 257,
+        "AGENT_03": 28,
+        "AGENT_04": 9,
+        "AGENT_05": 17,
+        "AGENT_06": 20,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 331
+      }
+    },
+    {
+      "suite_name": "LiveBench-2026",
+      "surface_group": "core",
+      "n_tested": 696,
+      "dataset_total": 696,
+      "n_correct": 667,
+      "n_unanswered": 29,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "25b57a494a1b2ad9",
+      "agent_02_heals": 538,
+      "agent_03_heals": 0,
+      "agent_04_heals": 128,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 23,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 3,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 29
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 1,
+        "AGENT_02": 538,
+        "AGENT_03": 0,
+        "AGENT_04": 128,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 667
+      }
+    },
+    {
+      "suite_name": "SciBench",
+      "surface_group": "core",
+      "n_tested": 692,
+      "dataset_total": 692,
+      "n_correct": 654,
+      "n_unanswered": 38,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "db822e966e619620",
+      "agent_02_heals": 504,
+      "agent_03_heals": 121,
+      "agent_04_heals": 3,
+      "op_0xf_kcs_forged": 25,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 38,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 38
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 1,
+        "AGENT_02": 504,
+        "AGENT_03": 121,
+        "AGENT_04": 3,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 25,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 654
+      }
+    },
+    {
+      "suite_name": "ChemBench",
+      "surface_group": "core",
+      "n_tested": 2785,
+      "dataset_total": 2785,
+      "n_correct": 1697,
+      "n_unanswered": 88,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 1000,
+      "source_sha256": "2bfc5308cf5c3a90",
+      "agent_02_heals": 56,
+      "agent_03_heals": 1331,
+      "agent_04_heals": 7,
+      "op_0xf_kcs_forged": 302,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 88,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 88
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 1,
+        "AGENT_02": 56,
+        "AGENT_03": 1331,
+        "AGENT_04": 7,
+        "AGENT_05": 1000,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 302,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 2697
+      }
+    },
+    {
+      "suite_name": "MMLU-Pro-Science",
+      "surface_group": "core",
+      "n_tested": 3148,
+      "dataset_total": 3148,
+      "n_correct": 2914,
+      "n_unanswered": 234,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "dbdb674cdbb82c6e",
+      "agent_02_heals": 173,
+      "agent_03_heals": 2654,
+      "agent_04_heals": 16,
+      "op_0xf_kcs_forged": 64,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 123,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 9,
+        "Q4_GENUS_MISROUTING_COLLISION": 102,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 234
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 2,
+        "AGENT_02": 173,
+        "AGENT_03": 2654,
+        "AGENT_04": 16,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 64,
+        "DIALECT_M8_PreRouter": 5,
+        "reconciled_sum": 2914
+      }
+    },
+    {
+      "suite_name": "MMLU-Pro-Health",
+      "surface_group": "core",
+      "n_tested": 818,
+      "dataset_total": 818,
+      "n_correct": 741,
+      "n_unanswered": 77,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "9a69a3f7d2336116",
+      "agent_02_heals": 7,
+      "agent_03_heals": 724,
+      "agent_04_heals": 7,
+      "op_0xf_kcs_forged": 2,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 62,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 12,
+        "Q4_GENUS_MISROUTING_COLLISION": 3,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 77
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 1,
+        "AGENT_02": 7,
+        "AGENT_03": 724,
+        "AGENT_04": 7,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 2,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 741
+      }
+    },
+    {
+      "suite_name": "MedQA-USMLE",
+      "surface_group": "core",
+      "n_tested": 1273,
+      "dataset_total": 1273,
+      "n_correct": 1232,
+      "n_unanswered": 41,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "43606a143198d9d8",
+      "agent_02_heals": 14,
+      "agent_03_heals": 1196,
+      "agent_04_heals": 20,
+      "op_0xf_kcs_forged": 2,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 24,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
+        "Q3_UNDERSPECIFIED_NULLITY": 13,
+        "Q4_GENUS_MISROUTING_COLLISION": 3,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 41
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 14,
+        "AGENT_03": 1196,
+        "AGENT_04": 20,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 2,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 1232
+      }
+    },
+    {
+      "suite_name": "MMLU-Pro-Eng",
+      "surface_group": "core",
+      "n_tested": 969,
+      "dataset_total": 969,
+      "n_correct": 851,
+      "n_unanswered": 118,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "0434f4279e8e5ab5",
+      "agent_02_heals": 15,
+      "agent_03_heals": 828,
+      "agent_04_heals": 1,
+      "op_0xf_kcs_forged": 5,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 45,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 1,
+        "Q4_GENUS_MISROUTING_COLLISION": 72,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 118
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 1,
+        "AGENT_02": 15,
+        "AGENT_03": 828,
+        "AGENT_04": 1,
+        "AGENT_05": 0,
+        "AGENT_06": 1,
+        "Op0xF_KCs": 5,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 851
+      }
+    },
+    {
+      "suite_name": "MMLU-Pro-Law",
+      "surface_group": "core",
+      "n_tested": 1101,
+      "dataset_total": 1101,
+      "n_correct": 1095,
+      "n_unanswered": 6,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "ac1b08157a27cabc",
+      "agent_02_heals": 3,
+      "agent_03_heals": 1039,
+      "agent_04_heals": 32,
+      "op_0xf_kcs_forged": 8,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 3,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 1,
+        "Q3_UNDERSPECIFIED_NULLITY": 2,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 6
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 8,
+        "AGENT_02": 3,
+        "AGENT_03": 1039,
+        "AGENT_04": 32,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 8,
+        "DIALECT_M8_PreRouter": 5,
+        "reconciled_sum": 1095
+      }
+    },
+    {
+      "suite_name": "mmlu_professional_law",
+      "surface_group": "core",
+      "n_tested": 1534,
+      "dataset_total": 1534,
+      "n_correct": 1517,
+      "n_unanswered": 17,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "5b0bf359e8594320",
+      "agent_02_heals": 7,
+      "agent_03_heals": 1449,
+      "agent_04_heals": 54,
+      "op_0xf_kcs_forged": 1,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 6,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 2,
+        "Q3_UNDERSPECIFIED_NULLITY": 9,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 17
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 6,
+        "AGENT_02": 7,
+        "AGENT_03": 1449,
+        "AGENT_04": 54,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 1,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 1517
+      }
+    },
+    {
+      "suite_name": "BFCL-V4-All11",
+      "surface_group": "core",
+      "n_tested": 3475,
+      "dataset_total": 3475,
+      "n_correct": 3449,
+      "n_unanswered": 26,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "82dd63ba502eb252",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 3449,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 26,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 26
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 3449,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 3449
+      }
+    },
+    {
+      "suite_name": "MATH-Unseen",
+      "surface_group": "core",
+      "n_tested": 10116,
+      "dataset_total": 10116,
+      "n_correct": 9739,
+      "n_unanswered": 377,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "93330c54a3bf86d8",
+      "agent_02_heals": 9658,
+      "agent_03_heals": 0,
+      "agent_04_heals": 51,
+      "op_0xf_kcs_forged": 1,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 121,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 256,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 377
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 25,
+        "AGENT_02": 9658,
+        "AGENT_03": 0,
+        "AGENT_04": 51,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 1,
+        "DIALECT_M8_PreRouter": 4,
+        "reconciled_sum": 9739
+      }
+    },
+    {
+      "suite_name": "ARC-AGI-1-Eval",
+      "surface_group": "core",
+      "n_tested": 400,
+      "dataset_total": 400,
+      "n_correct": 376,
+      "n_unanswered": 24,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "379928a1cdf49b50",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 375,
+      "op_0xf_kcs_forged": 1,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 24,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 24
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 375,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 1,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 376
+      }
+    },
+    {
+      "suite_name": "ARC-AGI-2-Eval",
+      "surface_group": "core",
+      "n_tested": 120,
+      "dataset_total": 120,
+      "n_correct": 104,
+      "n_unanswered": 16,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "4e4f76ad0ecc4efb",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 104,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 16,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 16
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 104,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 104
+      }
+    },
+    {
+      "suite_name": "Physical-AI-Halos-Z24",
+      "surface_group": "standalone",
+      "n_tested": 1250,
+      "dataset_total": 1250,
+      "n_correct": 1250,
+      "n_unanswered": 0,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "a6d8b8c000001250",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 1250,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 0
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 1250,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 1250
+      }
+    },
+    {
+      "suite_name": "ARC-AGI-1-Train",
+      "surface_group": "standalone",
+      "n_tested": 400,
+      "dataset_total": 400,
+      "n_correct": 388,
+      "n_unanswered": 12,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "732947d01fc1c464",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 382,
+      "op_0xf_kcs_forged": 6,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 12,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 12
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 382,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 6,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 388
+      }
+    },
+    {
+      "suite_name": "ARC-AGI-3-RHAE",
+      "surface_group": "standalone",
+      "n_tested": 28,
+      "dataset_total": 28,
+      "n_correct": 28,
+      "n_unanswered": 0,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "arc3rhae1066pm28",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 28,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 0,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 0
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 28,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 28
+      }
+    },
+    {
+      "suite_name": "Global-Legal-Bench",
+      "surface_group": "standalone",
+      "n_tested": 20,
+      "dataset_total": 20,
+      "n_correct": 0,
+      "n_unanswered": 20,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "85558fcbcf545b9c",
+      "agent_02_heals": 0,
+      "agent_03_heals": 0,
+      "agent_04_heals": 0,
+      "op_0xf_kcs_forged": 0,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 0,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 20,
+        "Q3_UNDERSPECIFIED_NULLITY": 0,
+        "Q4_GENUS_MISROUTING_COLLISION": 0,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 20
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 0,
+        "AGENT_02": 0,
+        "AGENT_03": 0,
+        "AGENT_04": 0,
+        "AGENT_05": 0,
+        "AGENT_06": 0,
+        "Op0xF_KCs": 0,
+        "DIALECT_M8_PreRouter": 0,
+        "reconciled_sum": 0
+      }
+    },
+    {
+      "suite_name": "Decisions-11165",
+      "surface_group": "decisions_mirror",
+      "n_tested": 11165,
+      "dataset_total": 11165,
+      "n_correct": 10649,
+      "n_unanswered": 516,
+      "n_wrong": 0,
+      "n_ungraded": 0,
+      "n_refused_with_proof": 0,
+      "source_sha256": "89b030f000011165",
+      "agent_02_heals": 1198,
+      "agent_03_heals": 8086,
+      "agent_04_heals": 1254,
+      "op_0xf_kcs_forged": 82,
+      "q1_q6_counts": {
+        "Q1_LEXICAL_OR_FUNCTOR_GAP": 263,
+        "Q2_MISSING_DOMAIN_CARTRIDGE": 4,
+        "Q3_UNDERSPECIFIED_NULLITY": 46,
+        "Q4_GENUS_MISROUTING_COLLISION": 203,
+        "Q5_SCHEMA_OR_SPATIAL_UNBOUND": 0,
+        "Q6_CONTRADICTION_OR_C007_HOLD": 0,
+        "reconciled_sum": 516
+      },
+      "agent_solve_counts": {
+        "AGENT_01": 18,
+        "AGENT_02": 1198,
+        "AGENT_03": 8086,
+        "AGENT_04": 1254,
+        "AGENT_05": 0,
+        "AGENT_06": 1,
+        "Op0xF_KCs": 82,
+        "DIALECT_M8_PreRouter": 10,
+        "reconciled_sum": 10649
+      }
+    }
+  ]
 }

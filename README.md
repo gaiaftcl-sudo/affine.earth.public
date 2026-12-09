@@ -135,19 +135,19 @@ model-index:
 > **Affine.Earth LLC** (Norwich, Connecticut, USA) builds bare-metal **Swift 6.4** exact-integer reasoning, Decisions, multimodal `4K` cinema/creative streaming (`M8-AC1` bijective codec + `M8-ADF` wavelet flow + `Wave AG-RSI` 3-fibre streaming bus), and MCP verification engines executing natively on `aarch64-unknown-linux-gnu` and Embedded WebAssembly (`wasm32-unknown-none-wasm`) with **zero IEEE-754 floating-point instructions** (`OBJ_FLOAT_OPCODES == 0`, `ELF_FLOAT_OPCODES == 0`, `RAW_FNEG_COUNT == 0`, `SOFT_FLOAT_SYMBOLS == 0`, `WASM_FLOAT_OPCODES == 0` on UI/Calc/Portal, `PYTHON_FILES == 0`, `POISON_PILL_MODEL_REFS == 0`), **zero GPUs**, and **strict soundness (`wrong == 0`, `ungraded == 0`)**. OpenAI Chat (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), **Anthropic Messages (`/v1/messages` + `/v1/messages/count_tokens`, `anthropic-version: 2026-10-21` & `2023-06-01`, 6-event SSE, `x-api-key` + Bearer)**, **Microsoft Foundry BYOM (`api-key` + `Foundry-Features: ModelRouterControls=V1Preview`, US-pinned `https://us.affine.earth/v1`, official Foundry Eval `eval_6a4e4ef2beb14902969dbfeb0a18794a`: `99/100 + 1 RefPrf`, `0` wrong, `8.91x` P50 speedup & `82.66%` cost reduction vs `gpt-4.1-mini`) & Azure Marketplace SaaS Fulfillment v2**, Decisions (`/api/alpha/decisions`, `/v1/decisions`, `/v1/systemone`), Live Multimodal RSI SSE (`POST /v1/multimodal/rsi-stream`), and Remote MCP (`https://affine.earth/language-invariant/mcp`, **108 live tools**, **MCP `2026-07-28` stateless + `_meta.progressToken` + `2025-06-18`/`2025-03-26` dual handshake**) all project from the exact same hydrated NATS `$KV` truth kernel with **100.00% 1:1:1:1 Cross-Surface Epistemic Invariance (`18/18` parity gate PASS)**.
 
 - **Live Production Platform & OpenRouter Schema v2.4 Feed (`is_ready: true` · 5 Slugs · `705,600,000 Hz` Flicks · `8 GiB` Arena):** [https://affine.earth](https://affine.earth) · [`/v1/models`](https://affine.earth/v1/models)
-- **Official MCP Registry & Remote Streamable HTTP MCP (`108` Live Tools · MCP `2026-07-28` Stateless · Zero Install):**
-  - Registry ID: [`earth.affine/language-invariant-mcp` `v2.5.0`](https://registry.modelcontextprotocol.io/v0/servers?search=language-invariant-mcp)
-  - Live Discovery Card: [`https://affine.earth/.well-known/mcp/server.json`](https://affine.earth/.well-known/mcp/server.json) (`glama.json`, `smithery.yaml`, `mcp/server.json` included)
+- **Official MCP Registry & Remote Streamable HTTP MCP (`108` Live Tools across `37` Works & `9` Domains · MCP `2026-07-28` Stateless · Zero Install):**
+  - Registry ID: [`earth.affine/language-invariant-mcp` `v2.6.0`](https://registry.modelcontextprotocol.io/v0/servers?search=language-invariant-mcp)
+  - Live Discovery Card: [`https://affine.earth/.well-known/mcp/server.json`](https://affine.earth/.well-known/mcp/server.json) (`glama.json`, `smithery.yaml`, `mcp/server.json`, [`llms.txt`](llms.txt) included)
   - Live Endpoints: `https://affine.earth/language-invariant/mcp` · `https://us.affine.earth/language-invariant/mcp` · `https://eu.affine.earth/language-invariant/mcp`
 - **Regional Sovereign Inference Endpoints:** `https://us.affine.earth/v1` (`["US"]`) · `https://eu.affine.earth/v1` (`["DE", "FI"]`)
 - **Official Hugging Face Organization:** [https://huggingface.co/Affine-Earth](https://huggingface.co/Affine-Earth)
   - Flagship Model Cards: [`vqbit-m8-pro`](https://huggingface.co/Affine-Earth/vqbit-m8-pro) · [`vqbit-m8-av`](https://huggingface.co/Affine-Earth/vqbit-m8-av) · [`vqbit-m8-s4`](https://huggingface.co/Affine-Earth/vqbit-m8-s4) · [`vqbit-m8-decide`](https://huggingface.co/Affine-Earth/vqbit-m8-decide)
   - Pinned Zero-Float Wasm32 Interactive Calculator Space: [https://huggingface.co/spaces/Affine-Earth/vqbit-m8-calculator](https://huggingface.co/spaces/Affine-Earth/vqbit-m8-calculator)
   - Certified Dec 2026 Benchmarks Dataset: [https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks](https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks)
-- **Compliance, AI-BOM & Multimodal Showcase Receipts (HTTP 200 · Zero Trackers):**
-  - [Privacy & ZDR Policy](https://affine.earth/privacy) · [Commercial Terms](https://affine.earth/commercial) · [Non-Commercial `:free` License](https://affine.earth/license) · [11-Cattle Security & ZDR Architecture](https://affine.earth/security-architecture)
-  - [Clean-Room AI-BOM & Provenance Attestation (`AE-SEC-AIBOM-2026-12-R1`)](docs/AI_BOM_PROVENANCE_ATTESTATION_2026_12.md) · [Zero-Float Multimodal 4K Cinema & RSI Product Showcase (`AE-PROD-MM-SHOWCASE-2026-12-R1`)](docs/AFFINE_MULTIMODAL_PRODUCT_SHOWCASE_2026_12.md) · [ASID-1 Post-Quantum Identity Spec](docs/ASID_1_SPECIFICATION.md)
-- **Structured December 2026 Receipt:** [`SCORECARD_2026_12.json`](SCORECARD_2026_12.json)
+- **Architecture, Compliance, AI-BOM, Foundry Proof & Multimodal Receipts (HTTP 200 · Zero Trackers):**
+  - Live Compliance Pages: [Privacy & ZDR Policy](https://affine.earth/privacy) · [Commercial Terms](https://affine.earth/commercial) · [Non-Commercial `:free` License](https://affine.earth/license) · [11-Cattle Security & ZDR Architecture](https://affine.earth/security-architecture)
+  - Repository Docs: [Architecture, Swift 6.4 DAG & 108-Tool MCP Guide](docs/ARCHITECTURE_AND_API_GUIDE_2026_12.md) · [Zero-Float Multimodal 4K Cinema & RSI Showcase (`AE-PROD-MM-SHOWCASE-2026-12-R1`)](docs/AFFINE_MULTIMODAL_PRODUCT_SHOWCASE_2026_12.md) · [Official Microsoft Foundry Track B v3 Proof (`eval_6a4e4ef2...`)](docs/FOUNDRY_MODEL_ROUTER_VS_AFFINE_PROOF_2026_12.md) · [Foundry Multimodal & Energy Addendum (`2.51 J` 4K)](docs/FOUNDRY_MULTIMODAL_ENERGY_ADDENDUM_2026_12.md) · [11-Cattle ZDR Architecture (`AE-SEC-ZDR-2026-12-R3`)](docs/ZDR_SECURITY_ARCHITECTURE_AE_SEC_ZDR_2026_12_R3.md) · [Clean-Room AI-BOM (`AE-SEC-AIBOM-2026-12-R1`)](docs/AI_BOM_PROVENANCE_ATTESTATION_2026_12.md) · [ASID-1 Post-Quantum Identity Spec](docs/ASID_1_SPECIFICATION.md)
+- **Structured December 2026 Receipt:** [`SCORECARD_2026_12.json`](SCORECARD_2026_12.json) · [`benchmarks/SCORECARD_2026_12.json`](benchmarks/SCORECARD_2026_12.json) · [Live Feed](https://affine.earth/language-game/feeds/leaderboard/live-status.json)
 
 ---
 
@@ -256,13 +256,13 @@ curl -sS -N -X POST https://us.affine.earth/v1/multimodal/rsi-stream \
   -H "Content-Type: application/json" \
   -d '{"query":"Achilles bronze shield beside the Scamander brazier at dusk","max_rounds":3,"palette":"Aegean_Bronze_Dusk","material":"Hammered_Bronze"}'
 
-# 4. Stateless Zero-Float Decisions API (POST /api/alpha/decisions, 0 completion tokens, S4-invariant)
+# 5. Stateless Zero-Float Decisions API (POST /api/alpha/decisions, 0 completion tokens, S4-invariant)
 curl -sS https://affine.earth/api/alpha/decisions \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer $AFFINE_API_KEY" \
   -d '{"model":"affine-earth/vqbit-m8-decide","state":"What is |A_4|?","questions":{"q":{"type":"choice","instructions":"Select |A_4|.","criteria":{"6":"6","12":"12","24":"24","48":"48"}}}}' | jq .
 
-# 5. Stateless Zero-Float Responses API (POST /v1/responses, SSE + usage)
+# 6. Stateless Zero-Float Responses API (POST /v1/responses, SSE + usage)
 curl -N https://affine.earth/v1/responses \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer $AFFINE_API_KEY" \

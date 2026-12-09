@@ -1,6 +1,10 @@
 # Live Leaderboard & Comparative Scoreboard
 
-> **HISTORICAL RECEIPT (non-runnable archive)** — Comparative frontier columns (GPT-4o / Claude / Gemini / etc.) are **published baseline aggregates**, not Affine.Earth OS membrane recipes. Do **not** call Anthropic, OpenAI cloud, Gemini cloud, Groq, or Together. The only runnable membrane is **Affine.Earth OS** via `https://affine.earth/v1` (OpenAI-*compatible wire shape* → OS engine) and `https://affine.earth/language-invariant/mcp`.
+> **Current Certified Production Scorecard (`2026-12-09` · `wave-af-iter-7-live` @ `2ff4647`):**
+> - **Unique Core (`18` Suites):** **`27,713 / 28,804` (`96.21%`, `wrong == 0`, `ungraded == 0`)** · **Mirrored Decisions:** **`10,649 / 11,165` (`95.38%`, `0/1,194` $S_4$ flips, Micro-Brier `0.040807`, `0` output tokens)** · **Standalone Physical / World:** **`1,666 / 1,698` (`98.12%`)** · **Official Foundry Track B v3 (`eval_6a4e4ef2beb14902969dbfeb0a18794a`):** **`99/100 + 1 RefPrf`, `0` wrong**, `8.91×` faster P50 & `82.66%` cheaper vs `gpt-4.1-mini`.
+> - **Live Endpoints & Telemetry:** [`/v1/models`](https://affine.earth/v1/models) · [`live-status.json`](https://affine.earth/language-game/feeds/leaderboard/live-status.json) · [`SCORECARD_2026_12.json`](../SCORECARD_2026_12.json) · **`108` Live MCP `2026-07-28` Tools**.
+
+> **HISTORICAL RECEIPT (non-runnable archive below)** — Sections below preserve the July 2026 local verification snapshot and baseline aggregate archive for provenance continuity.
 
 
 **Canonical scores page:** [Results & Scores](Results-And-Scores) (AGI-executable suites front and center).  

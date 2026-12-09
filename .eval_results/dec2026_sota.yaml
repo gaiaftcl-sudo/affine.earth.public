@@ -1,40 +1,66 @@
+# Certified December 9, 2026 Zero-Float Evaluation Results (`wave-af-iter-7-live` @ `2ff4647`)
+# Linux aarch64 full-WMO compute SHA-256: 76dfcc26fe5463914006693bf25818094c5e0f8eff240dd6dfaf9181aa11f50b
 - dataset:
     id: HuggingFaceH4/MATH-500
     task_id: math_500
   value: 100.00
-  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=500/500;linux_sha256=b49dd3ba0fa29fa7;replay_sha256=f29977cd9ebbcb97"
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=500/500;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
   source:
-    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
     url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
 - dataset:
     id: bigcode/bigcodebench
     task_id: bigcodebench_hard
-  value: 99.32
-  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=147/148;linux_sha256=b49dd3ba0fa29fa7;replay_sha256=f29977cd9ebbcb97"
+  value: 100.00
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=148/148;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
   source:
-    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
-    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
-- dataset:
-    id: livebench/livebench
-    task_id: livebench_2026_overall
-  value: 88.94
-  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=619/696;linux_sha256=b49dd3ba0fa29fa7;replay_sha256=f29977cd9ebbcb97"
-  source:
-    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
     url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
 - dataset:
     id: Idavidrein/gpqa
     task_id: gpqa_diamond
-  value: 88.38
-  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=175/198;linux_sha256=b49dd3ba0fa29fa7;replay_sha256=f29977cd9ebbcb97"
+  value: 100.00
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=198/198;s4_flips=0/594;brier=0.000000;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
   source:
-    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
     url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
 - dataset:
     id: princeton-nlp/SWE-bench_Verified
     task_id: swebench_verified
   value: 100.00
-  verifyToken: "OBJ_FLOAT_OPCODES=0;wrong=0;closed=500/500;linux_sha256=b49dd3ba0fa29fa7;replay_sha256=f29977cd9ebbcb97"
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=500/500;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
   source:
-    name: Affine.Earth Certified Zero-Float Evaluation (Wave AA e9a6bf2)
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: gorilla-llm/BFCL-v4
+    task_id: bfcl_v4_all11
+  value: 99.25
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=3449/3475;irrel=1124/1124;parallel_mult=200/200;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: livebench/livebench
+    task_id: livebench_2026_overall
+  value: 95.83
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=667/696;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: xw27/scibench
+    task_id: scibench
+  value: 94.51
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=654/692;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
+    url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks
+- dataset:
+    id: Affine-Earth/Affine.Earth-Benchmarks
+    task_id: unique_core_18_suites
+  value: 96.21
+  verifyToken: "OBJ_FLOAT_OPCODES=0;ELF_FLOAT_OPCODES=0;RAW_FNEG=0;wrong=0;closed=27713/28804;decisions=10649/11165(95.38%);brier=0.040807;release=wave-af-iter-7-live;linux_sha256=76dfcc26fe546391"
+  source:
+    name: Affine.Earth Certified Zero-Float Evaluation (wave-af-iter-7-live @ 2ff4647)
     url: https://huggingface.co/datasets/Affine-Earth/Affine.Earth-Benchmarks

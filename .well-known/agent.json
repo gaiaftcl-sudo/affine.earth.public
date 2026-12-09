@@ -1,107 +1,143 @@
 {
   "schema": "affine.earth.agent_card.v1",
-  "protocolVersion": "1",
+  "protocolVersion": "2026-07-28",
   "name": "Affine.Earth Sovereign Court",
-  "description": "Observer-independent zero-float compute court over M8 = S4 x C4 (y - tau == Ax, Born residual 0, 34 Flicks = 21250/441 ns). Exposes 56 zero-key Streamable-HTTP MCP tools, A2A sealed task dispatch, and Bearer-authenticated OpenAI /v1/chat/completions.",
-  "url": "https://affine.earth/language-invariant/a2a",
-  "taskEndpoint": "https://affine.earth/language-invariant/a2a/task",
+  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 8 GiB 4K multimodal cinema/RSI, and 108-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
+  "url": "https://affine.earth",
   "mcpEndpoint": "https://affine.earth/language-invariant/mcp",
   "openaiBaseUrl": "https://affine.earth/v1",
-  "leaderboardUrl": "https://affine.earth/leaderboard",
-  "version": "2026.11.11",
+  "endpoints": {
+    "chatCompletions": "https://affine.earth/v1/chat/completions",
+    "responses": "https://affine.earth/v1/responses",
+    "anthropicMessages": "https://affine.earth/v1/messages",
+    "decisions": "https://affine.earth/v1/decisions",
+    "multimodalSessions": "https://affine.earth/v1/multimodal/sessions",
+    "multimodalRsiStream": "https://affine.earth/v1/multimodal/rsi-stream",
+    "mcp": "https://affine.earth/language-invariant/mcp"
+  },
+  "regionalEndpoints": {
+    "global": "https://affine.earth/v1",
+    "US": "https://us.affine.earth/v1",
+    "EU": "https://eu.affine.earth/v1"
+  },
+  "scorecardUrl": "https://affine.earth/language-game/feeds/leaderboard/live-status.json",
+  "securityArchitectureUrl": "https://affine.earth/security-architecture",
+  "privacyUrl": "https://affine.earth/privacy",
+  "commercialUrl": "https://affine.earth/commercial",
+  "licenseUrl": "https://affine.earth/license",
+  "version": "2026.12.09",
+  "releaseTag": "wave-af-iter-7-live",
   "provider": {
-    "organization": "Affine.Earth",
+    "organization": "Affine.Earth LLC",
     "url": "https://affine.earth"
   },
   "authentication": {
     "mcp": {
       "required": false,
-      "type": "none"
-    },
-    "a2a": {
-      "required": false,
-      "type": "none"
+      "type": "optional-bearer"
     },
     "openai_v1": {
       "required": true,
       "schemes": [
-        "Bearer"
+        "Bearer",
+        "api-key",
+        "x-api-key",
+        "x402-v2"
       ]
     }
   },
   "capabilities": {
     "streaming": true,
     "pushNotifications": false,
-    "stateTransitionHistory": true
+    "stateTransitionHistory": true,
+    "multimodalArenaMaxBytes": 8589934592,
+    "zeroDataRetention": "strict-0s-volatile-ram"
   },
   "defaultInputModes": [
     "application/json",
-    "text/plain"
+    "text/plain",
+    "image/png",
+    "image/jpeg",
+    "audio/wav",
+    "application/pdf"
   ],
   "defaultOutputModes": [
     "application/json",
     "text/event-stream",
-    "text/plain"
+    "text/plain",
+    "image/png"
   ],
   "servedModels": [
-    "affine-uum8d-s4",
-    "affine-vqbit",
-    "franklin-membrane",
-    "franklin-membrane-exam",
-    "affine-earth-os-mcp"
+    "affine-earth/vqbit-m8-pro",
+    "affine-earth/vqbit-m8-av",
+    "affine-earth/vqbit-m8-s4",
+    "affine-earth/vqbit-m8-s4:free",
+    "affine-earth/vqbit-m8-decide"
   ],
   "invariants": {
-    "generative": 0,
     "ieee754_floats": 0,
+    "raw_fneg_count": 0,
+    "wasm_float_opcodes": 0,
+    "python_files": 0,
+    "poison_pill_model_refs": 0,
     "gpu_watts": 0,
-    "execution_flicks": 34,
-    "execution_ns": "21250/441 ns",
-    "mcp_tools_count": 56,
-    "mcp_tools_sha256": "6a298d0dac191d59ee9bc47feee185eb537b9bcb1b6ec33b984cdd09d72762db",
-    "math_court_domains": 50
+    "water_ml": 0,
+    "flicks_hz": 705600000,
+    "mcp_tools_count": 108,
+    "mcp_tools_sha256": "c9a3e1a95163211216f926efccbfa31c55916a9f82340a1e4012598d03e03352",
+    "certified_works": 37,
+    "domain_families": 9,
+    "unique_core_closed": "27713/28804 (96.21%, wrong=0)",
+    "decisions_closed": "10649/11165 (95.38%, wrong=0, s4_flips=0/1194, brier=0.040807)",
+    "physical_world_closed": "1666/1698 (98.12%, wrong=0)"
   },
   "skills": [
     {
       "id": "math_court",
-      "name": "Exact Integer & Rational Math Court (50 Domains)",
-      "description": "Verifies algebraic, number-theoretic, combinatorial, geometric, and formal proof obligations over exact integers and reduced rationals.",
+      "name": "Exact Zero-Float Symbolic Math & CAS Court",
+      "description": "MATH-500 500/500 (100%), MATH-Unseen 9,739/10,116 (96.27%), BigRat/radical/cyclotomic/Bareiss/Cayley closure.",
       "tags": [
         "math",
+        "cas",
         "proof",
         "rational",
         "verification"
       ]
     },
     {
-      "id": "franklin_turn",
-      "name": "Affine Shear Conservation Court (y - tau == Ax)",
-      "description": "Evaluates exact affine conservation closure and seals CALORIE or CURE receipts in 34 Flicks (21250/441 ns).",
+      "id": "vqbit_decisions",
+      "name": "S4-Invariant Zero-Output-Token Decisions Court",
+      "description": "10,649/11,165 (95.38%, 0/1,194 S4 flips, Brier 0.040807) over /v1/decisions with 0 completion tokens.",
       "tags": [
-        "conservation",
-        "vqbit",
-        "invariant"
+        "decisions",
+        "s4",
+        "safety",
+        "calibration"
       ]
     },
     {
-      "id": "openai_tool_calls",
-      "name": "Deterministic OpenAI Function-Calling AST Dispatcher",
-      "description": "Synthesizes schema-typed OpenAI tool_calls ASTs and rejects irrelevant tools with zero float sampling drift.",
+      "id": "bfcl_tool_calls",
+      "name": "Deterministic BFCL V4 Tool-Calling & Irrelevance Gate",
+      "description": "BFCL V4 All-11 3,449/3,475 (99.25%), 1,124/1,124 Irrelevance Crown, 200/200 parallel_mult Crown.",
       "tags": [
         "bfcl",
         "function-calling",
         "mcp",
-        "openai"
+        "openai",
+        "anthropic"
       ]
     },
     {
-      "id": "code_ir_equiv",
-      "name": "Formal Code Equivalence & Artifact Crucible",
-      "description": "Verifies semantic equivalence and seals WebAssembly and source artifacts across polyglot software benchmarks.",
+      "id": "multimodal_4k_cinema_rsi",
+      "name": "Wave AG-8G / AG-Cinema / AG-RSI 4K Multimodal Engine",
+      "description": "8 GiB volatile arena, M8-AC1 6.805x 1,000-gen bijection, M8-ADF 155ms 4K (2.51 J, water_ml=0), Study 51 OpenUSD/OTIO/25-lang.",
       "tags": [
-        "code",
-        "wasm",
-        "swebench",
-        "verification"
+        "multimodal",
+        "4k",
+        "openusd",
+        "otio",
+        "rsi",
+        "zero-float"
       ]
     }
   ]
