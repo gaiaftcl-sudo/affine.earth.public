@@ -1,6 +1,6 @@
 {
   "schema": "m8_real_exam_scorecard_v2420",
-  "release_tag": "wave-am-photorealistic-cinema-ui-rsi-live",
+  "release_tag": "wave-an-ao-ap-unified-ui-wallet-and-mac-corp-moe-live",
   "recorded_at_s": 1796786112,
   "total_tested": 41667,
   "total_dataset_rows": 41667,
@@ -1133,5 +1133,26 @@
     "certified_works": 42,
     "verified_tools_sha256": "52a5ce908732d09641631335a50396d80a291b5254ab01fbf12520e355d2ba8e",
     "public_radar_url": "https://affine.earth/civic-shield"
+  },
+  "live_release_artifacts": {
+    "linux_aarch64_compute_sha256": "181f0e19ef5f0426d0adf5197d281676b3632e0b77c38fd059fc85da893aa7ef",
+    "linux_aarch64_edge_sha256": "23962da27b36725e310a2a03979cea23cf9f0a2a13a4942a0b2c454616a56232",
+    "access_portal_wasm_sha256": "92af3c6805fb9dd411981024f307063d35cd0680f8aa5ffe626837a7848a950e",
+    "ui_moe_director_wasm_sha256": "168cf3551f683da786522e70f74a3418ff0f5e84fb0a5337901f2b3a91e8aa91",
+    "elf_float_opcodes": 0,
+    "wasm_float_opcodes": 0,
+    "openrouter_wire_parity": "18/18 PASS",
+    "regulated_stablecoins": [
+      "Base USDC (6d)",
+      "Base EURC (6d)",
+      "Ethereum USDC (6d)",
+      "Ethereum FIDD (18d)",
+      "Ethereum EURC (6d)",
+      "Ethereum EURCV (18d)",
+      "Ethereum PYUSD (6d)",
+      "Ethereum RLUSD (18d)",
+      "Arbitrum USDC (6d)",
+      "Polygon USDC (6d)"
+    ]
   }
 }
