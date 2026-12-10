@@ -1,0 +1,508 @@
+/* Public/affine_liquid_glass.css
+ * SPDX-License-Identifier: LicenseRef-Affine-Earth-Sovereign-1.0
+ * Wave AU — December 2026 Liquid Glass + Linear Micro-Aurora + Institutional Web3 Design System
+ * Zero External Frameworks · Zero CDN · Strict 3-Layer Optical Hierarchy (NEVER Stack Glass on Glass)
+ */
+
+:root {
+  /* Z-0: Deep Obsidian Substrate + Context-Adaptive Micro-Aurora (shifts subtly per Language Game) */
+  --bg-canvas: #06080D;
+  --aurora-accent: 56, 189, 248; /* Default / Exact Math: Ice Cyan */
+
+  /* Z-1: Single-Layer Dark Inset Content Cards (Solid / High-Contrast >= 7:1 WCAG 2.2 AAA, NO glass-on-glass) */
+  --surface-inset: #0C1018;
+  --surface-elevated: #111722;
+  --surface-control: #1A2234;
+  --hairline: 0.5px solid rgba(255, 255, 255, 0.08);
+  --hairline-strong: 0.5px solid rgba(255, 255, 255, 0.15);
+
+  /* Z-2: True 2026 Liquid Glass (Reserved EXCLUSIVELY for Floating Top Capsule, Composer Pill & Sheets) */
+  --glass-fill: rgba(18, 24, 38, 0.56);
+  --glass-fill-sheet: rgba(14, 19, 31, 0.78);
+  --glass-blur: blur(22px) saturate(165%);
+  --glass-specular:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
+    inset 0 0 0 0.5px rgba(255, 255, 255, 0.11),
+    0 18px 42px -10px rgba(0, 0, 0, 0.72);
+
+  /* Concentric Hardware Curvature: R_inner = max(0, R_outer - inset) */
+  --r-shell: 24px;   /* Outer floating sheet / stage container */
+  --r-card: 16px;    /* 24px shell - 8px inset */
+  --r-control: 10px; /* 16px card - 6px inset */
+  --r-pill: 9999px;  /* Floating nav capsule & quantized pills */
+
+  /* Strictly 4 Quantized Control Heights (20 / 28 / 36 / 44 px) */
+  --h-xs: 20px;
+  --h-sm: 28px;
+  --h-md: 36px;
+  --h-lg: 44px;
+
+  /* Typographic Dualism (Sans for Human Prose/UI, Tabular Mono strictly for Code/Math/Seals/Balances) */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* High-Contrast Institutional Text & Restrained Semantic Accents */
+  --ink-primary: #F8FAFC;
+  --ink-body: #DCE4F0;
+  --ink-muted: #94A3B8;
+  --ink-dim: #64748B;
+  --accent-emerald: #10B981;
+  --accent-emerald-ink: #A7F3D0;
+  --accent-danger: #F87171;
+  --accent-amber: #FBBF24;
+}
+
+/* Context-Adaptive Z-0 Micro-Aurora Hues per MoE Language Game */
+html[data-language-game="math"]     { --aurora-accent: 56, 189, 248; }
+html[data-language-game="shield"]   { --aurora-accent: 16, 185, 129; }
+html[data-language-game="decide"]   { --aurora-accent: 251, 191, 36; }
+html[data-language-game="cinema"]   { --aurora-accent: 245, 158, 11; }
+html[data-language-game="pro"]      { --aurora-accent: 139, 92, 246; }
+html[data-language-game="standard"] { --aurora-accent: 56, 189, 248; }
+
+/* Hardware & Accessibility Fallbacks */
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass-fill: #121824;
+    --glass-fill-sheet: #111722;
+    --glass-blur: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Z-0 Micro-Aurora Background Utility */
+.lg-aurora-canvas {
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(ellipse 68% 42% at 50% -6%, rgba(var(--aurora-accent), 0.065), transparent 68%),
+    radial-gradient(ellipse 46% 32% at 85% 8%, rgba(var(--aurora-accent), 0.035), transparent 65%);
+}
+
+/* Z-1 Single-Layer Dark Inset Content Card (NEVER glass, NEVER nested double-borders) */
+.lg-inset-card {
+  background: var(--surface-inset);
+  border: var(--hairline);
+  border-radius: var(--r-card);
+  color: var(--ink-body);
+}
+
+.lg-inset-shell {
+  background: var(--surface-inset);
+  border: var(--hairline);
+  border-radius: var(--r-shell);
+  padding: 24px;
+  color: var(--ink-body);
+}
+
+/* Z-2 Liquid Glass Chrome Surfaces (Max <= 4 blur layers per viewport) */
+.lg-glass-capsule {
+  background: var(--glass-fill);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-specular);
+  border: 0;
+  border-radius: var(--r-pill);
+}
+
+.lg-glass-bar {
+  background: var(--glass-fill);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-specular);
+  border: 0;
+  border-radius: 22px;
+}
+
+.lg-glass-sheet {
+  background: var(--glass-fill-sheet);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-specular);
+  border: 0;
+  border-radius: var(--r-shell);
+  color: var(--ink-primary);
+}
+
+/* Solid Opaque High-Contrast Controls Inside Glass (NEVER thin neon outlines on glass!) */
+.lg-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: var(--h-md);
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--r-control);
+  background: #F8FAFC;
+  color: #06080D;
+  font: 600 0.84rem/1 var(--font-sans);
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 120ms ease, background 120ms ease;
+}
+.lg-btn-primary:hover { background: #FFFFFF; }
+.lg-btn-primary:active { transform: scale(0.985); }
+.lg-btn-primary.lg-h-lg { height: var(--h-lg); padding: 0 20px; border-radius: 12px; font-size: 0.88rem; }
+
+.lg-btn-emerald {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: var(--h-md);
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--r-control);
+  background: #10B981;
+  color: #03140D;
+  font: 600 0.84rem/1 var(--font-sans);
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms ease;
+}
+.lg-btn-emerald:hover { background: #34D399; }
+
+.lg-btn-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: var(--h-md);
+  padding: 0 13px;
+  border: 0;
+  border-radius: var(--r-control);
+  background: var(--surface-control);
+  color: var(--ink-primary);
+  font: 500 0.8125rem/1 var(--font-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background 120ms ease;
+}
+.lg-btn-solid:hover { background: #232D45; }
+.lg-btn-solid.lg-h-sm { height: var(--h-sm); padding: 0 11px; font-size: 0.77rem; border-radius: 8px; }
+
+.lg-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.lg-badge-xs {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: var(--h-xs);
+  padding: 0 8px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink-muted);
+  font: 500 0.71rem/1 var(--font-sans);
+  white-space: nowrap;
+}
+.lg-badge-xs.lg-verified {
+  background: rgba(16, 185, 129, 0.14);
+  color: var(--accent-emerald-ink);
+}
+
+/* Single Unified Floating Liquid Glass Topbar Shell (<= 56px total chrome height, zero glass-on-glass) */
+header.lg-nav-shell,
+.lg-nav-shell {
+  display: block !important;
+  position: relative !important;
+  z-index: 40;
+  width: 100% !important;
+  max-width: 100vw !important;
+  height: 56px !important;
+  min-height: 56px !important;
+  max-height: 56px !important;
+  padding: 8px clamp(12px, 2vw, 24px) 4px !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-sizing: border-box !important;
+}
+
+.lg-nav-capsule {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: var(--h-lg);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 8px 0 14px;
+  background: var(--glass-fill);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-specular);
+  border-radius: var(--r-pill);
+  overflow: hidden;
+  font-family: var(--font-sans);
+}
+
+.lg-nav-left,
+.lg-nav-center,
+.lg-nav-right {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.lg-nav-left { gap: 10px; flex: 0 1 auto; }
+.lg-nav-center { gap: 2px; flex: 0 1 auto; }
+.lg-nav-right { gap: 6px; flex: 0 0 auto; }
+
+.lg-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-primary);
+  text-decoration: none;
+  font: 600 0.9rem/1 var(--font-sans);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.lg-verified-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: var(--h-sm);
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink-body);
+  font: 500 0.75rem/1 var(--font-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms ease;
+}
+.lg-verified-trigger:hover { background: rgba(255, 255, 255, 0.11); }
+.lg-pulse-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+  flex-shrink: 0;
+}
+
+.lg-nav-center a {
+  display: inline-flex;
+  align-items: center;
+  height: var(--h-sm);
+  padding: 0 10px;
+  border-radius: var(--r-pill);
+  color: var(--ink-muted);
+  text-decoration: none;
+  font: 500 0.8125rem/1 var(--font-sans);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition: color 120ms ease, background 120ms ease;
+}
+.lg-nav-center a:hover { color: var(--ink-primary); background: rgba(255, 255, 255, 0.06); }
+.lg-nav-center a[aria-current="page"],
+.lg-nav-center a.active {
+  color: var(--ink-primary);
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.lg-cmd-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: var(--h-sm);
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink-muted);
+  font: 500 0.77rem/1 var(--font-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 120ms ease, background 120ms ease;
+}
+.lg-cmd-trigger:hover { color: var(--ink-primary); background: rgba(255, 255, 255, 0.12); }
+.lg-cmd-trigger kbd {
+  font: 600 0.7rem/1 var(--font-mono);
+  color: var(--ink-body);
+}
+
+.lg-credits-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: var(--h-sm);
+  padding: 0 12px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: #1A2234;
+  color: var(--ink-primary);
+  font: 600 0.78rem/1 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms ease;
+}
+.lg-credits-capsule:hover { background: #243049; }
+
+@media (max-width: 1080px) {
+  .lg-nav-center { display: none; }
+}
+@media (max-width: 540px) {
+  .lg-verified-text,
+  .lg-cmd-text { display: none; }
+}
+
+/* Liquid Glass Popover & Modal Sheets (Z-2 — Solid Controls Inside, Zero Glass-on-Glass) */
+#affine-account-popover {
+  margin: 0;
+  position: fixed;
+  top: 62px;
+  right: clamp(12px, 2vw, 24px);
+  width: min(392px, calc(100vw - 24px));
+  padding: 20px;
+  border: 0;
+  border-radius: var(--r-shell);
+  background: var(--glass-fill-sheet);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-specular);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+}
+#affine-account-popover::backdrop {
+  background: rgba(4, 6, 12, 0.36);
+}
+
+.lg-acct-block {
+  background: var(--surface-inset);
+  border: var(--hairline);
+  border-radius: var(--r-card);
+  padding: 14px;
+}
+
+/* Segmented Model Bar Inside Studio Composer */
+.lg-model-segmented {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.04);
+}
+.lg-model-seg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: var(--h-sm);
+  padding: 0 12px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--ink-muted);
+  font: 500 0.79rem/1 var(--font-sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 120ms ease, background 120ms ease;
+}
+.lg-model-seg-btn:hover { color: var(--ink-primary); }
+.lg-model-seg-btn[aria-selected="true"] {
+  background: #F8FAFC;
+  color: #06080D;
+  font-weight: 600;
+}
+
+/* Context-Adaptive Language-Game Artifact Stage (Z-1 Single Layer, >= 7:1 AAA Contrast) */
+.lg-studio-composer-shell {
+  border-radius: var(--r-shell);
+  padding: 20px;
+  background: var(--glass-fill);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-specular);
+}
+
+.lg-studio-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 92px;
+  padding: 14px 16px;
+  border: var(--hairline);
+  border-radius: var(--r-card);
+  background: var(--surface-inset);
+  color: var(--ink-primary);
+  font: 400 0.9375rem/1.55 var(--font-sans);
+  resize: vertical;
+  outline: none;
+}
+.lg-studio-textarea:focus {
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.lg-starter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.lg-starter-card {
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: var(--r-card);
+  border: var(--hairline);
+  background: var(--surface-inset);
+  color: var(--ink-body);
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+.lg-starter-card:hover {
+  background: var(--surface-elevated);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Collapsible Verified Zero-Float Receipt Disclosure Pill */
+.lg-receipt-details {
+  margin-top: 16px;
+  border-top: var(--hairline);
+  padding-top: 12px;
+}
+.lg-receipt-details > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--h-sm);
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--accent-emerald-ink);
+  font: 500 0.76rem/1 var(--font-sans);
+  cursor: pointer;
+  list-style: none;
+}
+.lg-receipt-details > summary::-webkit-details-marker { display: none; }
+.lg-receipt-meta {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: var(--r-control);
+  background: #070A10;
+  color: var(--ink-muted);
+  font: 400 0.76rem/1.55 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  word-break: break-word;
+}

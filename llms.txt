@@ -54,3 +54,5 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Terms of Service & Anti-Distillation (`AE-LEGAL-TOS-2026-12-R1`): https://affine.earth/terms
 - Software License & AI-BOM: https://affine.earth/license
 - Discovery Manifests: https://affine.earth/.well-known/glama.json · https://affine.earth/.well-known/mcp/server.json · https://affine.earth/.well-known/agent-card.json
+
+- **2026 Liquid Glass Design Tokens & Stylesheet (`0` External Frameworks, `0` Floats):** `GET https://affine.earth/tokens.json` · `GET https://affine.earth/affine_liquid_glass.css`
