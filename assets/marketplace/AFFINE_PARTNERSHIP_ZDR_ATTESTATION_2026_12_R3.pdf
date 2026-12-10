@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4081 >>
+stream
+BT
+/F2 16 Tf 42 748 Td (AFFINE.EARTH LLC - ARCHITECTURAL ZERO DATA RETENTION & AI-BOM ATTESTATION) Tj -42 -748 Td
+/F1 10 Tf 42 726 Td (Document ID: AE-SEC-ZDR-2026-12-R3 | Release: wave-an-wasm-ui-moe-5models-rsi-live | Date: 2026-12-10) Tj -42 -726 Td
+/F1 10 Tf 42 712 Td (Publisher: Affine.Earth LLC \(Norwich, CT, USA\) | MPN Global: 7213374 | Publisher Account: 7213379) Tj -42 -712 Td
+/F1 10 Tf 42 698 Td (Commercial Marketplace Publisher ID: affineearthllc1796900274749 | Seller IDs: 97963200 \(SaaS\) / 97963270 \(M365 MCP\)) Tj -42 -698 Td
+/F1 10 Tf 42 684 Td (Entra Tenant ID: 955c2a81-06f8-477d-b65f-49db50ffa75c | Entra App ID: 2a7f0431-4be8-4e67-9c0b-4f9089e1182b) Tj -42 -684 Td
+/F2 12 Tf 42 656 Td (1. ARCHITECTURAL STRICT-0S-VOLATILE-RAM ZERO DATA RETENTION \(ZDR\)) Tj -42 -656 Td
+/F1 10 Tf 42 638 Td (- All 11/11 bare-metal ARM64 US/EU servers enforce: SWAP=0 \(swapoff -a\), TMP_SPILL=0, CADDY_LOG=0, LimitCORE=0.) Tj -42 -638 Td
+/F1 10 Tf 42 624 Td (- Prompts, attachments, emails, headers, and responses exist strictly in volatile RAM during request execution.) Tj -42 -624 Td
+/F1 10 Tf 42 610 Td (- Zero prompt retention, zero model training on customer payloads, zero third-party AI subprocessors.) Tj -42 -610 Td
+/F1 10 Tf 42 596 Td (- Fixed-width zero-PII accounting records only: 64-byte KV_ACCOUNTS_M8 / KV_AZURE_SAAS_SUBS_M8 & 48-byte BILLING_ROLLUP_M8.) Tj -42 -596 Td
+/F1 10 Tf 42 582 Td (- Regional Residency Pinning: US-Only \(us.affine.earth - Manassas, VA\) and EU-Only \(eu.affine.earth - DE/FI\).) Tj -42 -582 Td
+/F2 12 Tf 42 554 Td (2. PURE ZERO-FLOAT DETERMINISM & CLEAN-ROOM AI-BOM \(AE-SEC-AIBOM-2026-12-R1\)) Tj -42 -554 Td
+/F1 10 Tf 42 536 Td (- Runtime Stack: 100% sovereign Swift 6.4 \(OBJ_FLOAT_OPCODES=0, ELF_FLOAT_OPCODES=0, RAW_FNEG_COUNT=0, WASM_FLOAT_OPCODES=0\).) Tj -42 -536 Td
+/F1 10 Tf 42 522 Td (- Zero Python \(PYTHON_FILES=0\), Zero Node/NPM \(NODE_NPM_NPX_REFS=0\), Zero external neural weights \(POISON_PILL_MODEL_REFS=0\).) Tj -42 -522 Td
+/F1 10 Tf 42 508 Td (- Water Consumption: 0 mL \(air-cooled bare-metal ARM64; signed X-Affine-MPhys energy/water telemetry on every response\).) Tj -42 -508 Td
+/F1 10 Tf 42 494 Td (- Live Linux aarch64 Compute SHA-256: 5f4be91db24d61994f8a43c959e3c6b1444ab6eb64bd3531e6d47992914ec23a) Tj -42 -494 Td
+/F1 10 Tf 42 480 Td (- Live Linux aarch64 Edge SHA-256:    a1d23b9aec08f41391783fc7951f01d30e20a2af85d50eacd843d8d5f510ae58) Tj -42 -480 Td
+/F1 10 Tf 42 466 Td (- Live Wasm32 UI Director SHA-256:    fd082c5caecb4fc5aafefd9922ddbcb8a87c73b516c93be3a4c1ed4a177db4ac \(28,037 B\)) Tj -42 -466 Td
+/F2 12 Tf 42 438 Td (3. CERTIFIED BENCHMARKS & OFFICIAL MICROSOFT FOUNDRY WESTUS3 EVALUATIONS) Tj -42 -438 Td
+/F1 10 Tf 42 420 Td (- Unique Core \(18 Suites\): 27,713 / 28,804 \(96.21%\), wrong=0, 8x 100.00% Crowns \(GPQA, MATH-500, SWE-bench, BFCL Irrelevance\).) Tj -42 -420 Td
+/F1 10 Tf 42 406 Td (- Decisions \(vqbit-m8-decide\): 10,649 / 11,165 \(95.38%\), wrong=0, 0/1,194 S4 permutation flips, 0 completion tokens.) Tj -42 -406 Td
+/F1 10 Tf 42 392 Td (- Foundry Track B v3 \(eval_6a4e4ef2beb14902969dbfeb0a18794a\): 99/100 exact + 1 AGENT_05 RefPrf, 0 wrong \(8.91x faster & 82.66% cheaper\).) Tj -42 -392 Td
+/F1 10 Tf 42 378 Td (- Foundry All-Shields MoE \(eval_0d26e95da46348d08f611a95273d33ae\): 100 / 100 \(100.00%, 0 wrong\) across all 5 wire surfaces.) Tj -42 -378 Td
+/F1 10 Tf 42 364 Td (- 10 Departmental MoE Councils \(50 orthogonal courts\) | 136 stateless MCP 2026-07-28 tools | 1280x720 PBR Cinema \(18/18 Gates\).) Tj -42 -364 Td
+/F2 12 Tf 42 336 Td (4. VERIFIED ENDPOINTS & SECURITY CONTACT) Tj -42 -336 Td
+/F1 10 Tf 42 318 Td (- SaaS Landing / Webhook: https://us.affine.earth/v1/partner/azure/landing | /v1/partner/azure/webhook) Tj -42 -318 Td
+/F1 10 Tf 42 304 Td (- Remote MCP 2026-07-28:  https://affine.earth/language-invariant/mcp | https://affine.earth/.well-known/mcp/server.json) Tj -42 -304 Td
+/F1 10 Tf 42 290 Td (- Security & Compliance:  https://affine.earth/security-architecture | https://affine.earth/privacy | security@affine.earth) Tj -42 -290 Td
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4528
+%%EOF
