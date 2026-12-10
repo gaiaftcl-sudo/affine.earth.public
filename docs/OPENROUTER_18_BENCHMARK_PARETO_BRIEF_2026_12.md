@@ -2,7 +2,7 @@
 
 **Document ID:** `AE-PARTNER-OR-18BENCH-2026-12-R1`
 **Date:** December 9, 2026
-**Release Tag:** `wave-am-photorealistic-cinema-ui-rsi-live` (supersedes `wave-ak-openrouter-18bench-live` + `wave-al-universal-10council-ui-rsi-live`)
+**Release Tag:** `wave-an-wasm-ui-moe-5models-rsi-live` (supersedes `wave-ak-openrouter-18bench-live` + `wave-al-universal-10council-ui-rsi-live` + `wave-am-photorealistic-cinema-ui-rsi-live`)
 **Live OpenAI / OpenRouter Wire Endpoints (`0-diff` Schema v2.4 `.data[0:4]`):**
 - Global: `https://affine.earth/v1/chat/completions` · `/v1/responses` · `/v1/messages` · `/v1/decisions`
 - US-Pinned (`4` Manassas VA bare-metal nodes): `https://us.affine.earth/v1`
@@ -37,8 +37,9 @@ Across OpenRouter’s `/benchmarks` board (`Quality`, `Value ($/task)`, and `Spe
 - **Enterprise Civic Shield & Single-Trunk UI Suite (`M8EnterpriseCivicShieldAndUISyncTests`):** `100% PASS` (`0` `LIVRPS` hijacks, 5 zero-auth downloadable `bping`/RPZ/chip-shear blacklists)
 - **Tri-Platform Zero-Float & Clean-Room AI-BOM Audit:** `OBJ_FLOAT_OPCODES == 0`, `ELF_FLOAT_OPCODES == 0`, `RAW_FNEG_COUNT == 0`, `WASM_FLOAT_OPCODES == 0`, `SOFT_FLOAT_SYMBOLS == 0`, `MUSL_REFS == 0`, `PYTHON_FILES == 0`, `NODE_NPM_NPX_REFS == 0`, `POISON_PILL_MODEL_REFS == 0`
 - **Production Linux `aarch64` Binaries (11/11 US/EU Cattle Nodes):**
-  - `affine-compute-node` SHA-256: `38a403dc50388aabc7fd1536fa20d606b90b03e9b9a7764f576c1a98a3b2c686`
-  - `affine-edge-router` SHA-256: `4e60fb8aeb629a0be06509fe280d173c74f50bf2c335d3a35518562f84ca9d6b`
+  - `affine-compute-node` SHA-256: `5f4be91db24d61994f8a43c959e3c6b1444ab6eb64bd3531e6d47992914ec23a`
+  - `affine-edge-router` SHA-256: `a1d23b9aec08f41391783fc7951f01d30e20a2af85d50eacd843d8d5f510ae58`
+  - `ui_moe_director.wasm` SHA-256: `fd082c5caecb4fc5aafefd9922ddbcb8a87c73b516c93be3a4c1ed4a177db4ac` (`28,037 B`, `0` float opcodes)
 
 ---
 

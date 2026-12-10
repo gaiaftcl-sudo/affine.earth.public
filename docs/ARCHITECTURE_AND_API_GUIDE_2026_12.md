@@ -42,13 +42,14 @@ M8CourtsMathCAS  M8CourtsSci-  M8CourtsLaw-  M8CourtsBFCL-  M8CourtsARC   M8Cour
 ### Core Fast-Paths & Deterministic Clocks
 - **`DIALECT_M8` Pre-Router Bitmask Fast-Path:** `O(1)` bitwise socket intersection over `UInt64` genus/archetype/dimension bitmasks eliminates unrelated domain courts prior to fixed-point lattice evaluation, routing algebraic, statutory, clinical, BFCL AST, ARC spatial, and multimodal inputs directly to their exact court shard.
 - **`705,600,000 Hz` Exact Integer Flicks Clock:** Every video frame (`24/25/30/48/60/120 fps`), audio sample (`44.1/48/96 kHz`), kinematic trajectory step (`2 Hz` = `352,800,000` Flicks/tick), and `X-Affine-MPhys` physical telemetry header divides `705,600,000` evenly (`0` sub-sample rounding drift across a 3-hour `259,200`-frame feature film = `7,620,480,000,000` Flicks exact).
-- **Tri-Platform Zero-Float Receipts (`wave-am-photorealistic-cinema-ui-rsi-live`):**
+- **Tri-Platform Zero-Float Receipts (`wave-an-wasm-ui-moe-5models-rsi-live`):**
 
 | Artifact | Target Triple | Gate / Verification | SHA-256 Digest | Float Opcodes |
 | :--- | :--- | :--- | :--- | ---: |
-| `affine-compute-node` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · `18/18` Parity · `18/18` Cinema+UI (`216 ms`) | `38a403dc50388aabc7fd1536fa20d606b90b03e9b9a7764f576c1a98a3b2c686` | **`0`** |
-| `affine-edge-router` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · Chunked `.mov` + `X-Affine-MoE-Council` | `4e60fb8aeb629a0be06509fe280d173c74f50bf2c335d3a35518562f84ca9d6b` | **`0`** |
-| `affine-admin` (Catalog & Cinema CLI) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` | `c908ead82a41afeb6090732ae0ad16bf0652d40c9c9ef62c22c6f1ec0f5fe4a3` | **`0`** |
+| `affine-compute-node` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · `18/18` Parity · `18/18` Cinema+UI · All 5 Models Live | `5f4be91db24d61994f8a43c959e3c6b1444ab6eb64bd3531e6d47992914ec23a` | **`0`** |
+| `affine-edge-router` (Live `11/11` Fleet) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · Chunked `.mov` + `X-Affine-Showcase-Cartridge` | `a1d23b9aec08f41391783fc7951f01d30e20a2af85d50eacd843d8d5f510ae58` | **`0`** |
+| `affine-admin` (Catalog & Cinema CLI) | `aarch64-unknown-linux-gnu` ELF full-WMO `-O` | `LIMA_ELF_AUDIT` · `RAW_FNEG_COUNT == 0` · `KV_AUDIT_PASS` | `a528df969a2135594221c093779c1c929e1a59dec36cf58b80c3c1d2c4d6e5be` | **`0`** |
+| `ui_moe_director.wasm` (Omnipresent UI Director) | `wasm32-unknown-none-wasm` (Embedded Swift 6.4) | `28,037 B` · `UI_MOE_DIRECTOR_WASM_FLOAT_OPCODES == 0` · `wasmtime` Self-Test `1` | `fd082c5caecb4fc5aafefd9922ddbcb8a87c73b516c93be3a4c1ed4a177db4ac` | **`0`** |
 | `affine_ui_agent.wasm` | `wasm32-unknown-none-wasm` (Embedded Swift) | `llvm-objdump` + `affine-isa-audit` + `wasmtime` | `bdb6f2c0a582d6344c01b800f9a2851607b0ea2b10fb493af1a39d27c28b70cc` | **`0`** |
 | `access_portal.wasm` | `wasm32-unknown-none-wasm` (Embedded Swift) | `llvm-objdump` + `affine-isa-audit` + `wasmtime` | `8efd005a55678d87f3b6b2e011badb279ff84f6fde02b9ed268faaed5a9ee949` | **`0`** |
 | `affine_uum8d_core.wasm` | `wasm32-unknown-none-wasm` (Embedded Swift) | `55/55` `wasmtime` live kernel checks | `11580605d4aa37f711ea0cfcb37bc48d130a66334ecd55269c51085919b61195` | `0` user code |
