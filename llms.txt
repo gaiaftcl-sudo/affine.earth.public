@@ -47,6 +47,7 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Live Sovereign Fleet Progress, Sealed Leaderboard & Multi-Domain Knowledge Cartridges Inventory (`AMB-128` sealed, `0` floats): https://affine.earth/v1/telemetry/progress · https://affine.earth/v1/telemetry/leaderboard · https://affine.earth/v1/cartridges · https://affine.earth/cartridges
 - Certified Benchmark Leaderboard & Live Wire Proof Court: https://affine.earth/language-game/leaderboard.html
 - Zero-Float RPN Quantum Calculator: https://affine.earth/language-game/calculator.html
+- **Real-World Domain Problem Workbenches & "Legacy Float Curve-Fitting vs. Affine vQbit State Closure" Split Stage (`Wave AW`):** `GET https://affine.earth/language-game/calculator.html` (6 bounded real-world domains: Quantum Unitarity, Airspace & Orbital Geometry, Financial 18-Dec Treasury, Clinical CrCl/Stoichiometry, CAD/OpenUSD Lattice, Custom RPN — zero museum clutter, single Liquid Glass header, real Swift 6.4 `calculator.wasm` + `/v1/*` verification)
 - Sovereign Zero-PII Billing, $25.00 Automatic Starter Gift (`Wasm32` 18-bit SHA-256 PoW), Ed25519 Gift Vouchers (`aff_gift_v1_...`), & 10 Regulated Stablecoin Rails (Base/ETH/ARB/POL `USDC`/`EURC`/`FIDD`/`EURCV`/`PYUSD`/`RLUSD`): https://affine.earth/access · https://affine.earth/v1/billing/assets · https://affine.earth/v1/billing/promo-policy
 - Security Architecture & ZDR Attestation: https://affine.earth/security-architecture
 - Privacy Policy: https://affine.earth/privacy
@@ -56,3 +57,4 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Discovery Manifests: https://affine.earth/.well-known/glama.json · https://affine.earth/.well-known/mcp/server.json · https://affine.earth/.well-known/agent-card.json
 
 - **2026 Liquid Glass Design Tokens & Stylesheet (`0` External Frameworks, `0` Floats):** `GET https://affine.earth/tokens.json` · `GET https://affine.earth/affine_liquid_glass.css`
+- **Xcode 27 Intelligence Provider, `.xcode-skills/` Bundle & `xcrun mcpbridge` Integration (`Wave AV`):** `GET https://affine.earth/xcode` · `GET https://affine.earth/xcode-skills-affine-zero-float-swift64.zip` · `Docs/integrations/XCODE_27_INTELLIGENCE_AND_MCP_GUIDE.md` (accepts both `x-api-key` and `Authorization: Bearer` identically across `/v1/models` and `/v1/chat/completions` with SSE `stream_options.include_usage` + tool calling + 136-tool MCP `2026-07-28`)
