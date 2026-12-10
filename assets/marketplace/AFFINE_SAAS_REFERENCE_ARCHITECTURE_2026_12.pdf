@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4770 >>
+stream
+q
+0.04 0.06 0.11 rg 0 0 612 792 re f
+0.06 0.72 0.50 rg 0 742 612 50 re f
+0.02 0.08 0.05 rg
+BT /F2 16 Tf 36 761 Td (AFFINE.EARTH LLC - SAAS REFERENCE ARCHITECTURE & ZDR SPEC) Tj ET
+0.90 0.94 0.98 rg
+BT /F1 9 Tf 36 720 Td (Offer: Affine.Earth Sovereign Zero-Float AI & 136-Tool MCP | Publisher ID: affineearthllc1796900274749 | MPN: 7213374) Tj ET
+BT /F1 9 Tf 36 706 Td (Commercial Seller ID: 97963200 | M365 & Copilot Seller ID: 97963270 | Entra Tenant: 955c2a81-06f8-477d-b65f-49db50ffa75c) Tj ET
+0.08 0.12 0.20 rg 36 584 540 104 re f
+0.22 0.74 0.97 RG 1.2 w 36 584 540 104 re S
+0.22 0.74 0.97 rg BT /F2 11 Tf 48 670 Td (1. MICROSOFT AZURE CONTROL PLANE & MARKETPLACE INTEGRATION) Tj ET
+0.88 0.92 0.96 rg
+BT /F1 9 Tf 48 652 Td (- Entra ID App 2a7f0431-4be8-4e67-9c0b-4f9089e1182b: SSO JWT validation & SaaS Fulfillment v2 2018-08-31) Tj ET
+BT /F1 9 Tf 48 638 Td (- Landing Page: https://us.affine.earth/v1/partner/azure/landing | Webhook: https://us.affine.earth/v1/partner/azure/webhook) Tj ET
+BT /F1 9 Tf 48 624 Td (- Azure API Center: apic-affine-earth | Microsoft Foundry Project: rick-gillespie-2192 (westus3)) Tj ET
+BT /F1 9 Tf 48 610 Td (- Custom Metering: 10 USD dimensions emitted via Marketplace Metering Service API (0 floats, integer micro-USD)) Tj ET
+BT /F1 9 Tf 48 596 Td (- Private Azure Blob Staging: staffinepartner3385 (westus3, public access disabled, TLS 1.2, 2h read-only SAS)) Tj ET
+0.08 0.12 0.20 rg 36 446 540 120 re f
+0.06 0.72 0.50 RG 1.2 w 36 446 540 120 re S
+0.43 0.91 0.72 rg BT /F2 11 Tf 48 548 Td (2. SOVEREIGN 11-NODE BARE-METAL ARM64 DATA PLANE (US & EU RESIDENCY)) Tj ET
+0.88 0.92 0.96 rg
+BT /F1 9 Tf 48 530 Td (- US Residency Plane (https://us.affine.earth/v1): 4 Bare-Metal ARM64 nodes in Manassas, Virginia (Netcup US)) Tj ET
+BT /F1 9 Tf 48 516 Td (- EU GDPR Plane (https://eu.affine.earth/v1): 7 Bare-Metal ARM64 nodes in Helsinki FI & Nuremberg DE) Tj ET
+BT /F1 9 Tf 48 502 Td (- Runtime: Pure Swift 6.4 Linux aarch64 ELF64 (0 IEEE-754 float opcodes, 0 Python, 0 Node/NPM, 0 GPU water usage)) Tj ET
+BT /F1 9 Tf 48 488 Td (- Engine: 10 Orthogonal Departmental MoE Councils (50 Courts) + 136 Stateless Read-Only MCP 2026-07-28 Tools) Tj ET
+BT /F1 9 Tf 48 474 Td (- Wire Surfaces: /v1/chat/completions, /v1/responses, /v1/messages, /v1/decisions (0 out tok), /language-invariant/mcp) Tj ET
+BT /F1 9 Tf 48 460 Td (- Direct First-Party 4-SAN Caddy TLS Termination (0 third-party CDNs, 0 proxy prompt buffering)) Tj ET
+0.08 0.12 0.20 rg 36 308 540 120 re f
+0.22 0.74 0.97 RG 1.2 w 36 308 540 120 re S
+0.22 0.74 0.97 rg BT /F2 11 Tf 48 410 Td (3. ARCHITECTURAL ZERO DATA RETENTION (STRICT-0S-VOLATILE-RAM) & SECURITY) Tj ET
+0.88 0.92 0.96 rg
+BT /F1 9 Tf 48 392 Td (- Swap disabled (swapoff -a, vm.swappiness=0) across all 11 nodes; zero /tmp disk spills; zero prompt/body Caddy logs) Tj ET
+BT /F1 9 Tf 48 378 Td (- Request buffers live exclusively in volatile RAM for inference duration (~50-250ms) and are zeroized immediately) Tj ET
+BT /F1 9 Tf 48 364 Td (- Credentials hashed via BLAKE2b-128; zero PII, zero cookies, zero third-party analytics trackers on API/Access planes) Tj ET
+BT /F1 9 Tf 48 350 Td (- Cryptographic Receipts: AMB-128 deterministic seals + ASID-1 Ed25519 / ML-DSA-65 verification headers) Tj ET
+BT /F1 9 Tf 48 336 Td (- Enterprise Civic Shield: CVE-2026-145693 (OWA) & CVE-2026-139934 (APIM) zero-execution pre-filters ($0.00 open)) Tj ET
+BT /F1 9 Tf 48 322 Td (- Verified Evals: Foundry eval_6a4e4ef2beb14902969dbfeb0a18794a (0 wrong) & eval_0d26e95da46348d08f611a95273d33ae (100/100)) Tj ET
+0.08 0.12 0.20 rg 36 170 540 120 re f
+0.06 0.72 0.50 RG 1.2 w 36 170 540 120 re S
+0.43 0.91 0.72 rg BT /F2 11 Tf 48 272 Td (4. CUSTOMER ONBOARDING & MICROSOFT REVIEWER VALIDATION FLOW) Tj ET
+0.88 0.92 0.96 rg
+BT /F1 9 Tf 48 254 Td (Step 1: Customer subscribes via Azure Marketplace -> Configure Account opens /v1/partner/azure/landing) Tj ET
+BT /F1 9 Tf 48 240 Td (Step 2: Landing page resolves Marketplace token against SaaS Fulfillment v2 -> provisions zero-PII API key) Tj ET
+BT /F1 9 Tf 48 226 Td (Step 3: Customer points Azure AI Foundry / OpenAI / Anthropic / MCP 2026-07-28 client to https://us.affine.earth/v1) Tj ET
+BT /F1 9 Tf 48 212 Td (Step 4: Public-good Civic Shield (16 MCP tools + affine/vqbit-m8-s4:free) verifiable unauthenticated at $0.00) Tj ET
+BT /F1 9 Tf 48 198 Td (Step 5: Metered plans (s4, pro, decide, av, sovereign-us, sovereign-eu, m8-enterprise) billed via 10 USD meters) Tj ET
+BT /F1 9 Tf 48 184 Td (Support & Security Contacts: rick_gillespie@affine.earth | security@affine.earth | https://affine.earth/security-architecture) Tj ET
+0.58 0.65 0.76 rg
+BT /F1 8 Tf 36 52 Td (Document ID: AE-ARCH-SAAS-2026-12-R1 | Affine.Earth LLC (Norwich, CT) | Generated in 100% Zero-Float Swift 6.4) Tj ET
+Q
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5218
+%%EOF
