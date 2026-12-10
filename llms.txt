@@ -1,5 +1,5 @@
 # Affine.Earth — Sovereign Zero-Float Deterministic Reasoning, Decisions, Multimodal Cinema & Enterprise Civic Shield
-# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-al-universal-10council-ui-rsi-live · Date: 2026-12-09
+# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-ar-starter-gift-live · Date: 2026-12-10
 # License: LicenseRef-Affine-Earth-Sovereign-1.0 · ZDR: strict-0s-volatile-ram · Float Opcodes: 0
 
 ## Overview
@@ -46,7 +46,7 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Zero-Float 5-Departmental Film Crew MoE Cinema Studio: https://affine.earth/cinema
 - Certified Benchmark Leaderboard: https://affine.earth/language-game/leaderboard.html
 - Zero-Float RPN Quantum Calculator: https://affine.earth/language-game/calculator.html
-- Sovereign Zero-PII Billing & Access Portal: https://affine.earth/access
+- Sovereign Zero-PII Billing, $25.00 Automatic Starter Gift (`Wasm32` 18-bit SHA-256 PoW), Ed25519 Gift Vouchers (`aff_gift_v1_...`), & 10 Regulated Stablecoin Rails (Base/ETH/ARB/POL `USDC`/`EURC`/`FIDD`/`EURCV`/`PYUSD`/`RLUSD`): https://affine.earth/access · https://affine.earth/v1/billing/assets · https://affine.earth/v1/billing/promo-policy
 - Security Architecture & ZDR Attestation: https://affine.earth/security-architecture
 - Privacy Policy: https://affine.earth/privacy
 - Commercial Licensing & Pricing: https://affine.earth/commercial
