@@ -1,5 +1,5 @@
 # Affine.Earth — Sovereign Zero-Float Deterministic Reasoning, Decisions, Multimodal Cinema & Enterprise Civic Shield
-# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-as-progress-leaderboard-cartridges-live · Date: 2026-12-10
+# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-ax-ay-az-unified-cinema-cas-voice-sieve-live · Date: 2026-12-10
 # License: LicenseRef-Affine-Earth-Sovereign-1.0 · ZDR: strict-0s-volatile-ram · Float Opcodes: 0
 
 ## Overview
@@ -14,7 +14,7 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - OpenAI Responses: https://affine.earth/v1/responses
 - Anthropic Messages: https://affine.earth/v1/messages & https://affine.earth/v1/messages/count_tokens
 - Zero-Output-Token Decisions (`vqbit-m8-decide`): https://affine.earth/v1/decisions
-- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `136` live tools, `16` `$0.00` public-good shield/twin/UI tools): https://affine.earth/language-invariant/mcp
+- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `137` live tools, `17` `$0.00` public-good shield/twin/voice-sieve/UI tools): https://affine.earth/language-invariant/mcp
 - DOM_10 Universal Frontier UI Self-Perfection RSI Endpoints (`$0.00`): https://affine.earth/v1/ui-moe/self-audit · https://affine.earth/v1/ui-moe/interrogate
 - OpenRouter v2.4 Model Catalog (`5` live slugs): https://affine.earth/v1/models
 - Signed Machine Manifest: https://affine.earth/v1/manifest.json
@@ -31,6 +31,7 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Live Unbuffered SSE Perimeter Ticker: https://affine.earth/v1/civic-shield/stream
 - Zero-Auth Inline Adjudicator: https://affine.earth/v1/civic-shield/adjudicate
 - Unbounded N-Hop Bad-Actor Locator: https://affine.earth/v1/civic-shield/locate
+- **Wave AZ Zero-Float 705.6 MHz Flicks SIP/RTP LLM Voice-Scam Sieve (`$0.00`, 0 Victim PII, `47 CFR § 64.1200(b)(1)` / `FCC 24-17` / `91 FR 67214` / `EU AI Act Art. 50`):** `POST https://affine.earth/v1/civic-shield/voice-sieve` · `GET https://affine.earth/v1/civic-shield/voice-sieve/swarm` · MCP `civic_shield_audit_sip_rtp_voice_stream`
 
 ## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows, 10 Departmental MoE Councils / 50 Orthogonal Courts incl. DOM_10 Universal UI RSI)
 - Unique Core (`18` suites): `27,713 / 28,804` (`96.21%`, `wrong == 0`, `8x 100.00%` Crowns: MATH-500 500/500, GPQA-Diamond 198/198, SWE-bench Verified 500/500, BigCodeBench-Hard 148/148, Repo-Frontloaded+Traps 331/331, BFCL-parallel_mult 200/200, BFCL-irrelevance 240/240, BFCL-live_irrelevance 884/884)
@@ -46,8 +47,8 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Zero-Float 5-Departmental Film Crew MoE Cinema Studio: https://affine.earth/cinema
 - Live Sovereign Fleet Progress, Sealed Leaderboard & Multi-Domain Knowledge Cartridges Inventory (`AMB-128` sealed, `0` floats): https://affine.earth/v1/telemetry/progress · https://affine.earth/v1/telemetry/leaderboard · https://affine.earth/v1/cartridges · https://affine.earth/cartridges
 - Certified Benchmark Leaderboard & Live Wire Proof Court: https://affine.earth/language-game/leaderboard.html
-- Zero-Float RPN Quantum Calculator: https://affine.earth/language-game/calculator.html
-- **Real-World Domain Problem Workbenches & "Legacy Float Curve-Fitting vs. Affine vQbit State Closure" Split Stage (`Wave AW`):** `GET https://affine.earth/language-game/calculator.html` (6 bounded real-world domains: Quantum Unitarity, Airspace & Orbital Geometry, Financial 18-Dec Treasury, Clinical CrCl/Stoichiometry, CAD/OpenUSD Lattice, Custom RPN — zero museum clutter, single Liquid Glass header, real Swift 6.4 `calculator.wasm` + `/v1/*` verification)
+- Zero-Float Symbolic CAS Lexer, Native MathML Workbench & 4D Digital Twins (`Wave AX` + `Wave AY`): https://affine.earth/language-game/calculator.html
+- **Unified UI/UX × Domain MoE Studio & Symbolic CAS Workbench (`Wave AW` + `Wave AX` + `Wave AY`):** `GET https://affine.earth/language-game/calculator.html` (Freestanding Embedded Swift 6.4 `calculator.wasm` zero-float symbolic lexer, Pratt AST parser over `Q`/`Q[i]`/`Q[x]`/Bareiss matrices, live W3C `<math>` MathML Core 2D typesetting, arbitrary-expression IEEE-754 Float64 shadow comparator, persistent `In[n]/Out[n]` session tape, plus interactive 4D Digital Twin SVG canvas, 705.6 MHz Flicks scrubber, 24-perm S4 `/v1/decisions` check & OpenUSD `.usda` export) · `GET https://affine.earth/cinema` (Cohesive Multi-Shot Cinema Production Suite with cycling 4-shot reels, scrubbable Flicks timeline, AOV toggles, QuickTime `ftypqt` `.mov` streaming & OpenUSD `v26.11.1` `.usda` export)
 - Sovereign Zero-PII Billing, $25.00 Automatic Starter Gift (`Wasm32` 18-bit SHA-256 PoW), Ed25519 Gift Vouchers (`aff_gift_v1_...`), & 10 Regulated Stablecoin Rails (Base/ETH/ARB/POL `USDC`/`EURC`/`FIDD`/`EURCV`/`PYUSD`/`RLUSD`): https://affine.earth/access · https://affine.earth/v1/billing/assets · https://affine.earth/v1/billing/promo-policy
 - Security Architecture & ZDR Attestation: https://affine.earth/security-architecture
 - Privacy Policy: https://affine.earth/privacy
@@ -57,4 +58,4 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Discovery Manifests: https://affine.earth/.well-known/glama.json · https://affine.earth/.well-known/mcp/server.json · https://affine.earth/.well-known/agent-card.json
 
 - **2026 Liquid Glass Design Tokens & Stylesheet (`0` External Frameworks, `0` Floats):** `GET https://affine.earth/tokens.json` · `GET https://affine.earth/affine_liquid_glass.css`
-- **Xcode 27 Intelligence Provider, `.xcode-skills/` Bundle & `xcrun mcpbridge` Integration (`Wave AV`):** `GET https://affine.earth/xcode` · `GET https://affine.earth/xcode-skills-affine-zero-float-swift64.zip` · `Docs/integrations/XCODE_27_INTELLIGENCE_AND_MCP_GUIDE.md` (accepts both `x-api-key` and `Authorization: Bearer` identically across `/v1/models` and `/v1/chat/completions` with SSE `stream_options.include_usage` + tool calling + 136-tool MCP `2026-07-28`)
+- **Xcode 27 Intelligence Provider, `.xcode-skills/` Bundle & `xcrun mcpbridge` Integration (`Wave AV`):** `GET https://affine.earth/xcode` · `GET https://affine.earth/xcode-skills-affine-zero-float-swift64.zip` · `Docs/integrations/XCODE_27_INTELLIGENCE_AND_MCP_GUIDE.md` (accepts both `x-api-key` and `Authorization: Bearer` identically across `/v1/models` and `/v1/chat/completions` with SSE `stream_options.include_usage` + tool calling + 137-tool MCP `2026-07-28`)
