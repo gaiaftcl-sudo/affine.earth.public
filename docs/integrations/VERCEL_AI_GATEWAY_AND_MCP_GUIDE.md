@@ -137,7 +137,7 @@ curl -sS https://affine.earth/language-invariant/mcp \
 |---|---|
 | **Zero Data Retention** | `strict-0s-volatile-ram`: payloads execute strictly in volatile memory with zero disk swap, zero temporary disk spills, and zero request logging |
 | **Zero-Float ISA Proof** | Zero floating-point opcodes across Apple Silicon, Linux ARM64, and Embedded Swift Wasm32 (`0` GPU water consumption) |
-| **Cryptographic Attestation** | Every response returns `X-Affine-Council-Signoff` + `X-Affine-Env-Honesty: ZDR-0FLOAT-VERIFIED` + `Ed25519` receipts (`GET /v1/attestation/environment`, `POST /v1/attestation/verify` with 1-byte tamper `HTTP 422` rejection) |
+| **Cryptographic Attestation** | Every response returns `X-Affine-Council-Signoff` + `X-Affine-Env-Honesty: ZDR-0FLOAT-VERIFIED` + `X-Affine-Guild-Game` + `Ed25519` receipts (`GET /v1/attestation/environment`, `POST /v1/attestation/verify` with 1-byte tamper `HTTP 422` rejection) |
 | **Fail-Closed Determinism** | `0` hallucinated wrong answers across `28,804` benchmark tasks and `0 / 1,194` option-order permutation flips |
 | **Self-Serve & Partner Billing** | `$25.00` instant developer starter grant at `https://affine.earth/access`, 10 regulated mainnet stablecoins (`USDC`, `EURC`, `FIDD`, `EURCV`, `PYUSD`, `RLUSD` across Base, Ethereum, Arbitrum & Polygon), and enterprise contract metering |
 | **Partner & Security Contacts** | `rick_gillespie@affine.earth` · `security@affine.earth` · `https://affine.earth/security-architecture` |
