@@ -33,7 +33,7 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Unbounded N-Hop Bad-Actor Locator: https://affine.earth/v1/civic-shield/locate
 - **Wave AZ Zero-Float 705.6 MHz Flicks SIP/RTP LLM Voice-Scam Sieve (`$0.00`, 0 Victim PII, `47 CFR § 64.1200(b)(1)` / `FCC 24-17` / `91 FR 67214` / `EU AI Act Art. 50`):** `POST https://affine.earth/v1/civic-shield/voice-sieve` · `GET https://affine.earth/v1/civic-shield/voice-sieve/swarm` · MCP `civic_shield_audit_sip_rtp_voice_stream`
 
-## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows, 10 Departmental MoE Councils / 50 Orthogonal Courts incl. DOM_10 Universal UI RSI)
+## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows, 10 Departmental MoE Councils / 70 Orthogonal Courts incl. Court 6 Perfectionist & Court 7 Tone/Comedic Holonomy)
 - Unique Core (`18` suites): `27,713 / 28,804` (`96.21%`, `wrong == 0`, `8x 100.00%` Crowns: MATH-500 500/500, GPQA-Diamond 198/198, SWE-bench Verified 500/500, BigCodeBench-Hard 148/148, Repo-Frontloaded+Traps 331/331, BFCL-parallel_mult 200/200, BFCL-irrelevance 240/240, BFCL-live_irrelevance 884/884)
 - System One Decisions (`vqbit-m8-decide`): `10,649 / 11,165` (`95.38%`, `wrong == 0`, `0 / 1,194` S4 permutation flips, Micro-Brier `0.040807`, `0` output tokens)
 - Standalone Physical/World (`4` suites): `1,666 / 1,698` (`98.12%`, `wrong == 0`; Physical-AI-Halos-Z24 1,250/1,250, Euro NCAP-356 3,223/3,223, DCA-89 525/525, ARC-AGI-1-Train 388/400, ARC-AGI-3 28/28)
