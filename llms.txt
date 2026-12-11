@@ -14,7 +14,8 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - OpenAI Responses: https://affine.earth/v1/responses
 - Anthropic Messages: https://affine.earth/v1/messages & https://affine.earth/v1/messages/count_tokens
 - Zero-Output-Token Decisions (`vqbit-m8-decide`): https://affine.earth/v1/decisions
-- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `137` live tools, `17` `$0.00` public-good shield/twin/voice-sieve/UI tools): https://affine.earth/language-invariant/mcp
+- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `138` live tools, `18` `$0.00` public-good shield/twin/voice-sieve/UI/Court-8 sign-off tools): https://affine.earth/language-invariant/mcp
+- Live Cryptographic Environment Honesty & Court-8 Sign-Off Attestation (`$0.00`): GET https://affine.earth/v1/attestation/environment · POST https://affine.earth/v1/attestation/verify
 - DOM_10 Universal Frontier UI Self-Perfection RSI Endpoints (`$0.00`): https://affine.earth/v1/ui-moe/self-audit · https://affine.earth/v1/ui-moe/interrogate
 - OpenRouter v2.4 Model Catalog (`5` live slugs): https://affine.earth/v1/models
 - Signed Machine Manifest: https://affine.earth/v1/manifest.json
@@ -33,7 +34,7 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Unbounded N-Hop Bad-Actor Locator: https://affine.earth/v1/civic-shield/locate
 - **Wave AZ Zero-Float 705.6 MHz Flicks SIP/RTP LLM Voice-Scam Sieve (`$0.00`, 0 Victim PII, `47 CFR § 64.1200(b)(1)` / `FCC 24-17` / `91 FR 67214` / `EU AI Act Art. 50`):** `POST https://affine.earth/v1/civic-shield/voice-sieve` · `GET https://affine.earth/v1/civic-shield/voice-sieve/swarm` · MCP `civic_shield_audit_sip_rtp_voice_stream`
 
-## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows, 10 Departmental MoE Councils / 70 Orthogonal Courts incl. Court 6 Perfectionist & Court 7 Tone/Comedic Holonomy)
+## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows, 10 Departmental MoE Councils / 80 Orthogonal Courts incl. Court 6 Perfectionist, Court 7 Tone/Comedic Holonomy & Court 8 Quantum Affine / Cryptographic Environment Sign-Off)
 - Unique Core (`18` suites): `27,713 / 28,804` (`96.21%`, `wrong == 0`, `8x 100.00%` Crowns: MATH-500 500/500, GPQA-Diamond 198/198, SWE-bench Verified 500/500, BigCodeBench-Hard 148/148, Repo-Frontloaded+Traps 331/331, BFCL-parallel_mult 200/200, BFCL-irrelevance 240/240, BFCL-live_irrelevance 884/884)
 - System One Decisions (`vqbit-m8-decide`): `10,649 / 11,165` (`95.38%`, `wrong == 0`, `0 / 1,194` S4 permutation flips, Micro-Brier `0.040807`, `0` output tokens)
 - Standalone Physical/World (`4` suites): `1,666 / 1,698` (`98.12%`, `wrong == 0`; Physical-AI-Halos-Z24 1,250/1,250, Euro NCAP-356 3,223/3,223, DCA-89 525/525, ARC-AGI-1-Train 388/400, ARC-AGI-3 28/28)
@@ -58,4 +59,4 @@ Affine.Earth operates a 100% zero-float Swift 6.4 deterministic verification, re
 - Discovery Manifests: https://affine.earth/.well-known/glama.json · https://affine.earth/.well-known/mcp/server.json · https://affine.earth/.well-known/agent-card.json
 
 - **2026 Liquid Glass Design Tokens & Stylesheet (`0` External Frameworks, `0` Floats):** `GET https://affine.earth/tokens.json` · `GET https://affine.earth/affine_liquid_glass.css`
-- **Xcode 27 Intelligence Provider, `.xcode-skills/` Bundle & `xcrun mcpbridge` Integration (`Wave AV`):** `GET https://affine.earth/xcode` · `GET https://affine.earth/xcode-skills-affine-zero-float-swift64.zip` · `Docs/integrations/XCODE_27_INTELLIGENCE_AND_MCP_GUIDE.md` (accepts both `x-api-key` and `Authorization: Bearer` identically across `/v1/models` and `/v1/chat/completions` with SSE `stream_options.include_usage` + tool calling + 137-tool MCP `2026-07-28`)
+- **Xcode 27 Intelligence Provider, `.xcode-skills/` Bundle & `xcrun mcpbridge` Integration (`Wave AV`):** `GET https://affine.earth/xcode` · `GET https://affine.earth/xcode-skills-affine-zero-float-swift64.zip` · `Docs/integrations/XCODE_27_INTELLIGENCE_AND_MCP_GUIDE.md` (accepts both `x-api-key` and `Authorization: Bearer` identically across `/v1/models` and `/v1/chat/completions` with SSE `stream_options.include_usage` + tool calling + 138-tool MCP `2026-07-28`)
