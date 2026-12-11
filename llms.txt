@@ -1,5 +1,5 @@
 # Affine.Earth — Sovereign Zero-Float Deterministic Reasoning, Decisions, Media & Enterprise Civic Shield
-# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-bi-unified-rsi-loop-live · Date: 2026-12-11
+# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-bj-bk-zero-cls-ink-57073-live · Date: 2026-12-11
 # License: LicenseRef-Affine-Earth-Sovereign-1.0 · ZDR: strict-0s-volatile-ram · Float Opcodes: 0
 
 ## Overview
@@ -45,7 +45,7 @@ curl -sS https://affine.earth/v1/chat/completions \
 - Zero-PII SIP/RTP AI Voice-Fraud Sieve (`$0.00`, aligned with `47 CFR § 64.1200(b)(1)`, `FCC 24-17`, `91 FR 67214`, `EU AI Act Art. 50`, `RFC 3550`): POST https://affine.earth/v1/civic-shield/voice-sieve · GET https://affine.earth/v1/civic-shield/voice-sieve/swarm · MCP `civic_shield_audit_sip_rtp_voice_stream`
 
 ## Certified Benchmarks (`wrong == 0`, `41,667` Evaluated Rows)
-- Unique Core (`18` suites): `27,713 / 28,804` (`96.21%`, `wrong == 0`, `8x 100.00%` Crowns: MATH-500 500/500, GPQA-Diamond 198/198, SWE-bench Verified 500/500, BigCodeBench-Hard 148/148, Repo-Frontloaded+Traps 331/331, BFCL-parallel_mult 200/200, BFCL-irrelevance 240/240, BFCL-live_irrelevance 884/884)
+- Unique Core (`18` suites): `27,730 / 28,804` (`96.27%`, `wrong == 0`, `8x 100.00%` Crowns: MATH-500 500/500, GPQA-Diamond 198/198, SWE-bench Verified 500/500, BigCodeBench-Hard 148/148, Repo-Frontloaded+Traps 331/331, BFCL-parallel_mult 200/200, BFCL-irrelevance 240/240, BFCL-live_irrelevance 884/884)
 - System One Decisions (`affine/vqbit-m8-decide`): `10,649 / 11,165` (`95.38%`, `wrong == 0`, `0 / 1,194` option-order permutation flips, `0` output tokens)
 - Standalone Physical & Spatial Suites: `1,666 / 1,698` (`98.12%`, `wrong == 0`; Physical-AI-Halos 1,250/1,250, Euro NCAP-356 3,223/3,223, DCA-89 525/525, ARC-AGI-1-Train 388/400, ARC-AGI-3 28/28)
 - Live Cloud Head-to-Head Evaluation: `0` wrong answers, `8.91x` faster median latency and `82.66%` lower cost vs baseline frontier cloud routers across 100-prompt head-to-head evaluations
@@ -56,7 +56,7 @@ curl -sS https://affine.earth/v1/chat/completions \
 - Multi-Shot Deterministic PBR Cinema & OpenUSD Studio: https://affine.earth/cinema
 - Symbolic CAS Workbench & 4D Digital Twins: https://affine.earth/language-game/calculator.html
 - Certified Benchmark Leaderboard & Domain Catalog: https://affine.earth/language-game/leaderboard.html · https://affine.earth/cartridges
-- Sovereign Zero-PII Prepaid API Credits (`$25.00` automatic starter credits, regulated 6-dec & 18-dec stablecoin rails `USDC`/`EURC`/`FIDD`/`EURCV`/`PYUSD`/`RLUSD`): https://affine.earth/access · https://affine.earth/v1/billing/assets
+- Sovereign Zero-PII Prepaid API Credits (`$25.00` automatic starter credits, `11` regulated 6-dec & 18-dec stablecoin rails across `5` EVM mainnets — Base, Ink `57073` Circle native `USDC` `0x2D270e6886d130D724215A266106e6832161EAEd`, Ethereum, Arbitrum, Polygon — `USDC`/`EURC`/`FIDD`/`EURCV`/`PYUSD`/`RLUSD`): https://affine.earth/access · https://affine.earth/v1/billing/assets
 - Xcode 27 Intelligence Provider, `.xcode-skills/` Bundle & `xcrun mcpbridge`: https://affine.earth/xcode · https://affine.earth/xcode-skills-affine-zero-float-swift64.zip · `Docs/integrations/XCODE_27_INTELLIGENCE_AND_MCP_GUIDE.md`
 - Vercel AI Gateway & Remote MCP Integration Guide: `Docs/integrations/VERCEL_AI_GATEWAY_AND_MCP_GUIDE.md`
 - Security Architecture, Privacy, Commercial Licensing & Code-Available License: https://affine.earth/security-architecture · https://affine.earth/privacy · https://affine.earth/commercial · https://affine.earth/terms · https://affine.earth/license
