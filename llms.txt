@@ -1,5 +1,5 @@
 # Affine.Earth — Sovereign Zero-Float Deterministic Reasoning, Decisions, Media & Enterprise Civic Shield
-# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-bg-practitioner-language-games-live · Date: 2026-12-11
+# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-bi-unified-rsi-loop-live · Date: 2026-12-11
 # License: LicenseRef-Affine-Earth-Sovereign-1.0 · ZDR: strict-0s-volatile-ram · Float Opcodes: 0
 
 ## Overview
@@ -28,6 +28,7 @@ curl -sS https://affine.earth/v1/chat/completions \
 - Zero-Output-Token Decisions (`affine/vqbit-m8-decide`): https://affine.earth/v1/decisions
 - Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `138` live tools, `18` permanent `$0.00` public-good security & attestation tools): https://affine.earth/language-invariant/mcp
 - Live Cryptographic Environment Attestation (`$0.00`, 1-byte tamper rejected `HTTP 422`): GET https://affine.earth/v1/attestation/environment · POST https://affine.earth/v1/attestation/verify
+- Live Unified Fail-Closed Self-Improvement Loop Status (`$0.00`, zero-PII, signed): GET https://affine.earth/v1/rsi/loop-status
 - OpenRouter v2.4 Model Catalog (`5` canonical slugs: `pro`, `av`, `s4`, `s4:free`, `decide`): https://affine.earth/v1/models
 - Signed Machine Manifest: https://affine.earth/v1/manifest.json
 - Stateless Fragmented QuickTime `.mov` Stream: https://affine.earth/v1/cinema/stream/{sealed_recipe_token}.mov
