@@ -1,12 +1,12 @@
 # Affine.Earth — Sovereign Zero-Float Deterministic Reasoning, Decisions, Media & Enterprise Civic Shield
-# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-bj-bk-zero-cls-ink-57073-live · Date: 2026-12-11
+# Canonical Machine-Readable AI Index (`llms.txt`) · Release: wave-bl-bm-bn-bo-swe-affy-8res-ios-live · Date: 2026-12-12
 # License: LicenseRef-Affine-Earth-Sovereign-1.0 · ZDR: strict-0s-volatile-ram · Float Opcodes: 0
 
 ## Overview
-Affine.Earth LLC (Norwich, CT) operates a 100% pure Swift 6.4 deterministic verification, reasoning, zero-flip decision, deterministic media/OpenUSD, and Enterprise Civic Shield platform on dedicated US and EU regional bare-metal ARM64 endpoints (`https://us.affine.earth/v1`, `https://eu.affine.earth/v1`, global `https://affine.earth/v1`).
+Affine.Earth LLC (Norwich, CT) operates a 100% pure Swift 6.4 deterministic verification, far-horizon SWE, zero-flip decision, deterministic media/OpenUSD, and Enterprise Civic Shield platform on dedicated US and EU regional bare-metal ARM64 endpoints (`https://us.affine.earth/v1`, `https://eu.affine.earth/v1`, global `https://affine.earth/v1`).
 - Zero third-party neural weights at runtime
-- Zero IEEE-754 floating-point opcodes across Apple Silicon Mach-O, Linux ARM64 ELF64, and `< 32 KiB` Embedded Swift `Wasm32`
-- Zero Python runtime, zero JavaScript package manager runtime, zero musl dependencies
+- Zero IEEE-754 floating-point opcodes across Apple Silicon Mach-O, Linux ARM64 ELF64, `arm64-apple-ios` (`AffyiOSCore`), and `< 32 KiB` Embedded Swift `Wasm32`
+- Zero Python runtime, zero JavaScript package manager runtime, zero third-party static libc dependencies
 - Architectural Zero Data Retention (`X-Affine-ZDR: strict-0s-volatile-ram`): volatile-RAM execution with immediate zeroization, zero disk persistence, zero prompt/auth logging, and zero victim PII retained
 - Universal Practitioner Language-Game Contracts (`X-Affine-Guild-Game: <domain_guild_slug>:<acceptability_permille>`): every domain specialist enforces authentic practitioner units, citations, exactness, and zero AI-cliché shibboleths alongside live cryptographic Ed25519 receipts (`X-Affine-Council-Signoff`, `X-Affine-Env-Honesty`)
 
@@ -26,7 +26,11 @@ curl -sS https://affine.earth/v1/chat/completions \
 - OpenAI Responses: https://affine.earth/v1/responses
 - Anthropic Messages: https://affine.earth/v1/messages & https://affine.earth/v1/messages/count_tokens
 - Zero-Output-Token Decisions (`affine/vqbit-m8-decide`): https://affine.earth/v1/decisions
-- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `138` live tools, `18` permanent `$0.00` public-good security & attestation tools): https://affine.earth/language-invariant/mcp
+- Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `150` live tools, `22` permanent `$0.00` public-good security, Affy safety, iOS CallKit, Co-Habitation kinematic veto & attestation tools): https://affine.earth/language-invariant/mcp
+- Zero-Float Robotic VIO & Human–Drone–FSD Co-Habitation Digital Twin (`Public/affy_spatial_vio.wasm < 24 KiB`, `CORELOCATION_SYMBOL_REFS == 0`, `OpenUSD v26.11.1` `UsdPhysics` + `REP-158` `Z-up`): `POST /v1/affy/twin/cohabitation-veto` (`$0.00`) & `POST /v1/affy/twin/localize-and-project`
+- Affy 8-Seat Studio, OpenUSD v26.11.1 & Far-Horizon SWE Sessions (`affine/affy-m8-studio`): https://affine.earth/affy · POST https://affine.earth/v1/affy/sessions · `$0.00` POST https://affine.earth/v1/affy/audit-artifact
+- Authenticated Universal All-6-Model Budget & Wallet Endpoints: GET https://affine.earth/v1/billing/budget-and-usage · POST https://affine.earth/v1/billing/budget-policy · GET https://affine.earth/v1/billing/wallet-state
+- Zero-PII Native iOS CallKit & Keyword PIR Civic Shield (`$0.00`): GET https://affine.earth/v1/civic-shield/ios-callkit-feed · POST https://affine.earth/v1/civic-shield/pir-lookup
 - Live Cryptographic Environment Attestation (`$0.00`, 1-byte tamper rejected `HTTP 422`): GET https://affine.earth/v1/attestation/environment · POST https://affine.earth/v1/attestation/verify
 - Live Unified Fail-Closed Self-Improvement Loop Status (`$0.00`, zero-PII, signed): GET https://affine.earth/v1/rsi/loop-status
 - OpenRouter v2.4 Model Catalog (`5` canonical slugs: `pro`, `av`, `s4`, `s4:free`, `decide`): https://affine.earth/v1/models
@@ -51,7 +55,11 @@ curl -sS https://affine.earth/v1/chat/completions \
 - Live Cloud Head-to-Head Evaluation: `0` wrong answers, `8.91x` faster median latency and `82.66%` lower cost vs baseline frontier cloud routers across 100-prompt head-to-head evaluations
 
 ## Interactive Surfaces, Developer Integrations & Governance
-- Sovereign Studio & Conversation UI: https://affine.earth/
+- Sovereign Studio, Affy & Conversation UI: https://affine.earth/ · https://affine.earth/affy
+- Affy Zero-Float Real-Time Conversational Voice (`705,600,000 Hz` Flicks, `1,981 B` `affy_voice_dsp.wasm`, `< 40 ms` epoch-fenced barge-in with 64-sample de-click ramp, 8-Seat multi-voice synthesis, `X-Affine-Audio-Rate-Hz` zero-resampling negotiation, `X-Affine-Voice-Mode: realtime-clause` custom LLM drop-in, deontic negation-trap guardrail `0/24` S4 flips): POST https://affine.earth/v1/affy/voice/turn · POST https://affine.earth/v1/affy/voice/stream · GET https://affine.earth/affy_voice_dsp.wasm
+- Unified Native Integer-Clock (`0x2A0E9A00`) QuickTime `.mov` + `OpenUSD v26.11.1` (`USDA 1.4`) `UsdSkel` 15-Viseme & `180°` `CAY4` Camera Choreography (`0`-drift A/V sync, Q15 binaural ITD+ILD stereo bed, `GfDuration` barge-in clip shift, `usdauthors` Ed25519 + post-quantum provenance): POST https://affine.earth/v1/affy/av/synced-mov · GET https://affine.earth/v1/affy/av/synced-preview.mov · GET https://affine.earth/v1/affy/av/synced-preview.usda
+- Zed IDE & Affy™ Far-Horizon SWE Integration Guide (`affine/vqbit-m8-pro` Default + `150` Remote MCP Tools + Zero-Float Voice/MOV/VIO): `Docs/integrations/ZED_AND_AFFY_FAR_HORIZON_SWE_GUIDE.md`
+- License & Copyright (`© 2026 Affine.Earth LLC · Affy™`): https://affine.earth/LICENSE.txt
 - Enterprise Civic Shield & Blacklist Hub: https://affine.earth/civic-shield
 - Multi-Shot Deterministic PBR Cinema & OpenUSD Studio: https://affine.earth/cinema
 - Symbolic CAS Workbench & 4D Digital Twins: https://affine.earth/language-game/calculator.html
