@@ -2,7 +2,7 @@
   "schema": "affine.earth.agent_card.v1",
   "protocolVersion": "2026-07-28",
   "name": "Affine.Earth Sovereign Court",
-  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 9-Domain Universal Departmental MoE (45 orthogonal courts), 8 GiB 4K + 96 kHz UInt128 Cinema MoE streaming, Enterprise Civic Shield (0x0110) zero-day gates & downloadable bad-actor bping/chip-proof blacklists, and 134-tool stateless MCP 2026-07-28 substrate over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
+  "description": "Zero-float Swift 6.4 deterministic reasoning, S4 Decisions, 10-Domain Universal Departmental MoE (80 orthogonal courts incl. Court 6 Perfectionist, Court 7 Practitioner Guild Grammar & Court 8 Quantum/Crypto Sign-Off), Affy Spatial & Far-Horizon SWE Studio (OpenUSD v26.11.1 + Study 51 26-language world engine incl. Study 52 silent-speech-m8 Cortical Substrate + Wave BX Scheimpflug Diorama/Matte-Box/UsdLux Cinema Optics), 8 GiB 4K + 96 kHz UInt128 Cinema MoE streaming, Enterprise Civic Shield (0x0110) zero-day gates, 705.6 MHz Flicks SIP/RTP Voice-Scam & iOS CallKit/Live-Voicemail Sieve, downloadable bad-actor bping/chip-proof blacklists, and 157-tool stateless MCP 2026-07-28 substrate (27 public-good $0.00) over M8 = S4 x C4 (705,600,000 Hz Flicks, OBJ/ELF/WASM/RAW_FNEG == 0, wrong == 0, strict-0s-volatile-ram ZDR).",
   "url": "https://affine.earth",
   "mcpEndpoint": "https://affine.earth/language-invariant/mcp",
   "openaiBaseUrl": "https://affine.earth/v1",
@@ -11,6 +11,10 @@
     "responses": "https://affine.earth/v1/responses",
     "anthropicMessages": "https://affine.earth/v1/messages",
     "decisions": "https://affine.earth/v1/decisions",
+    "affySessions": "https://affine.earth/v1/affy/sessions",
+    "affyAuditArtifact": "https://affine.earth/v1/affy/audit-artifact",
+    "billingBudgetAndUsage": "https://affine.earth/v1/billing/budget-and-usage",
+    "billingWalletState": "https://affine.earth/v1/billing/wallet-state",
     "multimodalSessions": "https://affine.earth/v1/multimodal/sessions",
     "multimodalRsiStream": "https://affine.earth/v1/multimodal/rsi-stream",
     "cinemaStream": "https://affine.earth/v1/cinema/stream/{sealed_recipe_token}.mov",
@@ -19,6 +23,10 @@
     "civicShieldBlacklistAzureNsg": "https://affine.earth/v1/civic-shield/blacklist-azure-nsg.json",
     "civicShieldForensicsCsv": "https://affine.earth/v1/civic-shield/bad-actors-forensics.csv",
     "civicShieldForensicsJsonl": "https://affine.earth/v1/civic-shield/bad-actors-forensics.jsonl",
+    "civicShieldIosCallKitFeed": "https://affine.earth/v1/civic-shield/ios-callkit-feed",
+    "civicShieldPirLookup": "https://affine.earth/v1/civic-shield/pir-lookup",
+    "uiMoeSelfAudit": "https://affine.earth/v1/ui-moe/self-audit",
+    "uiMoeInterrogate": "https://affine.earth/v1/ui-moe/interrogate",
     "mcp": "https://affine.earth/language-invariant/mcp"
   },
   "regionalEndpoints": {
@@ -36,8 +44,8 @@
   "commercialUrl": "https://affine.earth/commercial",
   "licenseUrl": "https://affine.earth/license",
   "termsOfServiceUrl": "https://affine.earth/terms",
-  "version": "2.12.0",
-  "releaseTag": "wave-ak-openrouter-18bench-live",
+  "version": "2.13.0",
+  "releaseTag": "wave-al-universal-10council-ui-rsi-live",
   "provider": {
     "organization": "Affine.Earth LLC",
     "url": "https://affine.earth"
