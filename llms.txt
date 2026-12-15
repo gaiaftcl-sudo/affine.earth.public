@@ -12,7 +12,7 @@ Affine.Earth LLC operates a 100% pure Swift 6.4 zero-float deterministic reasoni
 - OpenAI Responses API: https://affine.earth/v1/responses
 - Anthropic Messages API: https://affine.earth/v1/messages
 - Zero-Output-Token Decisions (`0 / 1,194` S4 flips): https://affine.earth/v1/decisions
-- Unified Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `261` tools, `87` Studies, `9` Shields, `io.modelcontextprotocol/tasks`, `dryRun` + undo receipts): https://affine.earth/v1/mcp · https://affine.earth/language-invariant/mcp (legacy `/sse` redirects cleanly to `/v1/mcp`)
+- Unified Stateless Remote MCP (`MCP-Protocol-Version: 2026-07-28`, `264` tools, `87` Studies, `9` Shields, `io.modelcontextprotocol/tasks`, `dryRun` + undo receipts): https://affine.earth/v1/mcp · https://affine.earth/language-invariant/mcp (legacy `/sse` redirects cleanly to `/v1/mcp`)
 - Full Machine Reference: https://affine.earth/llms-full.txt
 - 4-Surface Asset Parity Matrix: https://affine.earth/v1/assets/parity-matrix
 - Oxford All Souls Fellowship Proof (`500/500` vs. `142/500` Float Baseline): https://affine.earth/language-game/leaderboard.html · https://affine.earth/v1/allsouls/challenge
