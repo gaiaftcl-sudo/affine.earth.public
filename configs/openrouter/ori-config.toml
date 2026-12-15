@@ -1,0 +1,11 @@
+[provider.openrouter]
+base_url = "https://openrouter.ai/api/v1"
+default_model = "affine/vqbit-m8-s4:free"
+pro_model = "affine/vqbit-m8-pro"
+stream_include_usage = true
+
+[provider.openrouter.headers]
+"HTTP-Referer" = "https://affine.earth"
+"X-Title" = "Affine.Earth"
+"X-OpenRouter-Title" = "Affine.Earth"
+"X-OpenRouter-Categories" = "cli-agent,programming-app"

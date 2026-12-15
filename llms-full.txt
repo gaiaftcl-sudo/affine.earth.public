@@ -1,0 +1,65 @@
+# Affine.Earth — Sovereign Zero-Float Deterministic Reasoning, Personal Agent & Enterprise Civic Shield
+# Auto-Generated Canonical Full AI Index (`/llms-full.txt`) from M8TotalAssetParityRegistry · Date: 2026-12-14
+# License: LicenseRef-Affine-Earth-Sovereign-1.0 · ZDR: strict-0s-volatile-ram · Float Opcodes: 0
+
+## Complete 4-Surface Synchronized Asset Matrix (Web | AffyiOS | AffyStudioPro | MCP/Zed)
+1. **Natural Earth II HR Unified 3D Planetary Globe (Security Shield + Shield 5 ATC + Jurisdiction)** (`natural_earth_ii_hr_3d_globe`)
+   - Engine: `av_cyber_globe_3d.m8wasm + /assets/earth-world.jpg`
+   - Web: `/civic-shield + / Chat+ (orbital-canvas & Natural Earth II HR)`
+   - iOS: `AffyiOS Spaces -> Video & 3D (Earth Globe) + Chat+`
+   - macOS: `AffyStudioPro.app Live Globe & Security Panel`
+   - MCP/Zed: `POST /v1/mcp (civic_shield_highres_globe + shield5_airspace)`
+2. **Oxford All Souls Fellowship Proof (500/500 vs. 142/500 Float Baseline)** (`oxford_all_souls_500_arena`)
+   - Engine: `av_oxford_all_souls_challenge.m8wasm + M8OxfordAllSoulsChallengeEngine`
+   - Web: `/language-game/leaderboard.html + / Chat+ + POST /v1/allsouls/challenge`
+   - iOS: `AffyiOS Chat+ (One-Word & General Paper Fellowship Mode)`
+   - macOS: `AffyStudioPro.app & Zed All Souls Verification Bench`
+   - MCP/Zed: `POST /v1/mcp & GET /v1/allsouls/challenge (dryRun + receipt)`
+3. **Playable Q16.16 60fps Game & Story Studio (Study 51 EUMAEUS / Orbital / Logic)** (`playable_q16_game_forge`)
+   - Engine: `av_playable_game_forge.m8wasm + M8PlayableGameForgeEngine`
+   - Web: `/ Chat+ + POST /v1/games/q16-forge`
+   - iOS: `AffyiOS Spaces -> Interactive Game Space & Chat+`
+   - macOS: `AffyStudioPro.app Playable Q16.16 Stage`
+   - MCP/Zed: `POST /v1/mcp (q16_playable_game_forge)`
+4. **Anamorphic Cinema & WebCodecs/AVAssetWriter Video Director (24/35/40mm 2x/85mm, 705.6 MHz)** (`anamorphic_cinema_video_director`)
+   - Engine: `M8CinemaOpticsAndGafferEngine + M8PureIntegerQuickTimeMuxer`
+   - Web: `/ + /affy + /cinema + GET /v1/cinema/export-bundle?format=mp4`
+   - iOS: `AffyiOS Spaces -> Video & 3D (Anamorphic Lenses + Save .MP4)`
+   - macOS: `AffyStudioPro.app Cinema Optics & AVAssetWriter Exporter`
+   - MCP/Zed: `POST /v1/mcp (cinema_direct_shot_delta + cinema_export_mp4)`
+5. **Full 85 Studies & 9 Shields Parametric MCP 2026-07-28 + /v1/mcp + /sse Redirect** (`studies_85_and_9_shields_mcp`)
+   - Engine: `M8MCP2026ProtocolGate + 243 Stateless Tools (dryRun + undo)`
+   - Web: `/cartridges + /language-game/leaderboard.html + /llms.txt`
+   - iOS: `AffyiOS Chat+ & Quiet Protection (9 Shields active)`
+   - macOS: `AffyStudioPro.app & Local Plane B MCP Bridge`
+   - MCP/Zed: `POST /v1/mcp + /language-invariant/mcp + GET /sse -> /v1/mcp`
+6. **74,978-Stem M8 Lexicon & 55,329+ Hearth Cartridges in Infinite Human Dialogue** (`lexicon_74978_hearth_55329_dialogue`)
+   - Engine: `M8InfiniteDialogueClosureEngine + M8OxfordAllSoulsChallengeEngine`
+   - Web: `/ Chat+ (/v1/chat/completions + /v1/responses)`
+   - iOS: `AffyiOS Tab 1 Affy (400-turn verified consumer dialogue)`
+   - macOS: `AffyStudioPro.app Natural Dialogue & IDE Co-Pilot`
+   - MCP/Zed: `Zed / OpenAI-compatible /v1/chat/completions & /v1/responses`
+7. **Zero-Float W8A8 Integer Vision & Screenshot/Document Intake (@vision.w8a8_intake)** (`w8a8_integer_vision_intake`)
+   - Engine: `M8W8A8IntegerVisionIntakeEngine (Int8/Int32, 0s ZDR)`
+   - Web: `/ Chat+ Photo/PDF Drop + POST /v1/vision/w8a8-intake`
+   - iOS: `AffyiOS Camera Live Look + Screenshot Intake + AffyShareExtension`
+   - macOS: `AffyStudioPro.app ScreenCaptureKit IOSurface W8A8 Intake`
+   - MCP/Zed: `POST /v1/vision/w8a8-intake + MCP images:true`
+8. **4-Scale 3D Biology Twin (Whole Human -> Organ -> Living Cell -> Ion Channel)** (`biology_multiscale_3d_twin`)
+   - Engine: `av_biology_human_cell_3d.m8wasm + M8BiologyMultiScale3DEngine`
+   - Web: `/ Chat+ + GET /v1/science/bio-multiscale-3d`
+   - iOS: `AffyiOS Spaces -> Video & 3D (Living Cell) + Nutrition Space`
+   - macOS: `AffyStudioPro.app OpenUSD #usda 1.4 Biology Inspector`
+   - MCP/Zed: `GET /v1/science/bio-multiscale-3d + MCP bio twin`
+9. **3D Material Science: All 14 Bravais Lattices + Silicon (1 1 1) + .cif/.xyz/#usda** (`materials_14_bravais_crystals_3d`)
+   - Engine: `av_materials_molecules_3d.m8wasm + M8MaterialScienceAndCrystals3DEngine`
+   - Web: `/ Chat+ + GET /v1/science/materials-crystal-3d`
+   - iOS: `AffyiOS Spaces -> Video & 3D (Silicon Crystal)`
+   - macOS: `AffyStudioPro.app Crystal Supercell & CIF/XYZ/USDA Forge`
+   - MCP/Zed: `GET /v1/science/materials-crystal-3d + MCP materials crystal`
+10. **Sovereign Durable Personal Agent + iOS AskAffyIntent (Action Button) + Share Extension** (`sovereign_durable_pa_and_ios_hooks`)
+    - Engine: `M8SovereignPersonalAgentEngine + AskAffyIntent + AffyShareExtension`
+    - Web: `/ Chat+ + POST /v1/pa/tasks/launch + /v1/pa/workflows`
+    - iOS: `AffyiOS AskAffyIntent (Siri/Action Button) + Share Extension + Spaces`
+    - macOS: `AffyStudioPro.app Durable Mission Control`
+    - MCP/Zed: `Stateless MCP 2026-07-28 io.modelcontextprotocol/tasks (tasks/get, update, cancel)`

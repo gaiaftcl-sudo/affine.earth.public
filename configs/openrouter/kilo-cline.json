@@ -1,0 +1,12 @@
+{
+  "provider": "openrouter",
+  "baseUrl": "https://openrouter.ai/api/v1",
+  "model": "affine/vqbit-m8-pro",
+  "fallbackModel": "affine/vqbit-m8-s4:free",
+  "headers": {
+    "HTTP-Referer": "https://affine.earth",
+    "X-Title": "Affine.Earth",
+    "X-OpenRouter-Title": "Affine.Earth",
+    "X-OpenRouter-Categories": "cli-agent,programming-app"
+  }
+}

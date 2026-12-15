@@ -1,0 +1,42 @@
+{
+  "language_models": {
+    "openai_compatible": {
+      "Affine.Earth (OpenRouter)": {
+        "api_url": "https://openrouter.ai/api/v1",
+        "available_models": [
+          {
+            "name": "affine/vqbit-m8-s4:free",
+            "display_name": "Affine M8 S4 (Free · Zero-Float)",
+            "max_tokens": 131072
+          },
+          {
+            "name": "affine/vqbit-m8-pro",
+            "display_name": "Affine M8 Pro (8-Seat SWE & Math)",
+            "max_tokens": 131072
+          }
+        ],
+        "headers": {
+          "HTTP-Referer": "https://affine.earth",
+          "X-Title": "Affine.Earth",
+          "X-OpenRouter-Title": "Affine.Earth",
+          "X-OpenRouter-Categories": "cli-agent,programming-app"
+        }
+      },
+      "Affine.Earth (Direct Sovereign)": {
+        "api_url": "https://affine.earth/v1",
+        "available_models": [
+          {
+            "name": "affine/vqbit-m8-s4:free",
+            "display_name": "Affine M8 S4 Direct (Free)",
+            "max_tokens": 131072
+          },
+          {
+            "name": "affine/vqbit-m8-pro",
+            "display_name": "Affine M8 Pro Direct",
+            "max_tokens": 131072
+          }
+        ]
+      }
+    }
+  }
+}
