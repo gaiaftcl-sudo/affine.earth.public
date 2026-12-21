@@ -5,44 +5,46 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-light.svg">
     <img alt="Affine.Earth Zero-Float M8 = S4 x C4 Architecture" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-dark.svg" width="880">
   </picture>
-  <h3>Affine.Earth — Pure Zero-Float <code>M8 = S4 × C4</code> Sovereign Substrate (<code>FLOAT_OPCODES == 0</code>)</h3>
+  <h3>Affine.Earth — Zero-Float <code>M8 = S4 × C4</code> Substrate, <code>Affy PA</code> &amp; <code>Affy Studio</code> Cobots (<code>FLOAT_OPCODES == 0</code>)</h3>
   <p>
-    <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki"><b>📖 Enter Canonical Master Wiki Portal</b></a> ·
-    <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Release-Validation-Test-Suite"><b>✅ Release Validation Suite</b></a> ·
-    <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/SDK-And-SQL-Master-Reference"><b>🧩 10 SDKs &amp; 4 SQL Courts</b></a> ·
-    <a href="https://affine.earth/llms.txt"><b>🤖 llms.txt</b></a>
+    <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki"><b>📖 Canonical Master Wiki</b></a> ·
+    <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/What-Is-Affine-Earth"><b>🧭 What Is Affine.Earth</b></a> ·
+    <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Affy-PA-And-Affy-Studio-Cobots"><b>🤖 Affy PA &amp; Studio Cobots</b></a> ·
+    <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Proposed-Cobot-And-AGI-Safety-Standards"><b>🛡️ Proposed Safety Standards (ASC-1.0)</b></a> ·
+    <a href="https://affine.earth/llms.txt"><b>llms.txt</b></a>
   </p>
 </div>
 
 <table>
   <tr>
     <td width="25%" valign="top">
-      <b>1. Core &amp; Proofs</b><br/>
-      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/What-Is-Affine-Earth-OS">What Is Affine.Earth OS</a><br/>
-      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Architecture-Zero-Float-M8-Substrate">Zero-Float M8 Core</a><br/>
+      <b>1. Core &amp; Safety Standards</b><br/>
+      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/What-Is-Affine-Earth">What Is Affine.Earth</a><br/>
+      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Proposed-Cobot-And-AGI-Safety-Standards">ASC-1.0 &amp; GATE-SAGI-1.0</a><br/>
       <sub><code>168,987 B</code> frozen <code>.m8wasm</code> (<code>ca810c32314b...</code>)</sub>
     </td>
     <td width="25%" valign="top">
-      <b>2. 10 SDKs &amp; 4 SQL</b><br/>
-      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/SDK-And-SQL-Master-Reference">Polyglot Matrix</a><br/>
-      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Y2K-Float-Shear-Remediation-Playbook">Y2K Float Playbook</a><br/>
-      <sub>Py · R · Excel · JS/MCP · Rust · Go · Java · C# · SQL</sub>
+      <b>2. Affy PA &amp; Studio Cobots</b><br/>
+      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Affy-PA-And-Affy-Studio-Cobots">iPhone PA &amp; Mac/Linux Studio</a><br/>
+      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone">3-Root WebDAV &amp; iOS Files</a><br/>
+      <sub><code>64B</code> LLVM <code>IOSurface</code> · <code>&lt; 5 ms</code> <code>BG-02</code></sub>
     </td>
     <td width="25%" valign="top">
-      <b>3. Cobots &amp; vQbit Drive</b><br/>
-      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Cobot-4Locus-Autopoiesis-RISC-And-Minis">64B LLVM Cobots</a><br/>
-      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone">3-Root WebDAV &amp; iOS</a><br/>
-      <sub>Mac · iPhone <code>Files.app</code> · 11 ZDR Cells</sub>
+      <b>3. 10 SDKs, 4 SQL &amp; CAD</b><br/>
+      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/SDK-And-SQL-Master-Reference">Polyglot Matrix</a><br/>
+      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Sovereign-Zero-Float-CAD-STEP-AP242-And-GD-T-Engine">Zero-Float STEP AP242 CAD</a><br/>
+      <sub>Py · R · Excel · JS/MCP · Rust · Go · Java · C# · SQL</sub>
     </td>
     <td width="25%" valign="top">
       <b>4. Shield, Evals &amp; 4K</b><br/>
       <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Civic-Shield-ExploitBench17-And-ZeroDay-Defense">ExploitBench-17</a><br/>
-      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL">AA Stirrup · Vals · ECI</a><br/>
-      <sub>Study 135 (+319d) · 4K/12-Stem Cartridge</sub>
+      <a href="https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL">AA Stirrup · AECI · BenchCAD</a><br/>
+      <sub>Study 135 (+319d) · <code>17/17</code> Lazy Cartridge</sub>
     </td>
   </tr>
 </table>
 <!-- AFFINE-BENTO-WIKI-GATEWAY:END -->
+
 
 ---
 license: other
