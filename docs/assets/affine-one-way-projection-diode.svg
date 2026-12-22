@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-label="Affine.Earth One-Way State to Projection Diode Architecture">
+  <rect width="960" height="320" rx="14" fill="#07101f"/>
+  <text x="480" y="36" fill="#e2ecff" font-family="ui-monospace,Menlo,monospace" font-size="18" font-weight="700" text-anchor="middle">ONE-WAY PROJECTION DIODE (COURT #145) · AUTHORITATIVE M8 = S4 x C4 STATE -&gt; DISPLAY</text>
+  <rect x="30" y="68" width="270" height="196" rx="10" fill="#0d1e38" stroke="#2ce09b" stroke-width="2"/>
+  <text x="165" y="96" fill="#7ef7be" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle">AUTHORITATIVE CORE</text>
+  <text x="165" y="122" fill="#cde0ff" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">ARITH_FLOAT_OPCODES == 0</text>
+  <text x="165" y="144" fill="#cde0ff" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">NON_ARITH_BITCOPY == 0</text>
+  <text x="165" y="168" fill="#9ec0ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">16B S4xC4 Register Capsules</text>
+  <text x="165" y="190" fill="#9ec0ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">705,600,000 Hz Flicks Clock</text>
+  <text x="165" y="212" fill="#9ec0ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">Double-Entry .m8inv / .m8stage</text>
+  <text x="165" y="236" fill="#7ef7be" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">ARM64 == x86_64 == Wasm32</text>
+
+  <polygon points="335,148 415,148 415,130 455,166 415,202 415,184 335,184" fill="#38bdf8"/>
+  <text x="395" y="118" fill="#7dd3fc" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" text-anchor="middle">ONE-WAY DIODE</text>
+  <text x="395" y="226" fill="#ff9ca0" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">0 Float Backflow</text>
+
+  <rect x="490" y="68" width="440" height="88" rx="10" fill="#101f3d" stroke="#38bdf8" stroke-width="2"/>
+  <text x="710" y="96" fill="#7dd3fc" font-family="ui-monospace,Menlo,monospace" font-size="13.5" font-weight="700" text-anchor="middle">MODE A: ZERO-FLOAT 64-BIT GPR SWAR (.m8lf)</text>
+  <text x="710" y="120" fill="#dbe7ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">16x16 Dual-Pixel SWAR · O(1) RAM fMP4 Streamer</text>
+  <text x="710" y="140" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">Pure CPU IOSurface / DRM-KMS · Bit-Exact Audit Frames</text>
+
+  <rect x="490" y="176" width="440" height="88" rx="10" fill="#171638" stroke="#a78bfa" stroke-width="2"/>
+  <text x="710" y="204" fill="#c4b5fd" font-family="ui-monospace,Menlo,monospace" font-size="13.5" font-weight="700" text-anchor="middle">MODE B: EPHEMERAL HARDWARE PROJECTION</text>
+  <text x="710" y="228" fill="#dbe7ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">iPhone Metal 120Hz · Android Vulkan/GLES · Browser WebGPU</text>
+  <text x="710" y="248" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">Pure Downstream Shadow · Zero Mutation to S4 State</text>
+
+  <text x="480" y="298" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">Verify live in 60s: curl -fsSL https://affine.earth/verify-60sec.sh | sh  ·  Play live: https://affine.earth/play/</text>
+</svg>

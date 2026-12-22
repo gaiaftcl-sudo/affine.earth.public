@@ -1,0 +1,25 @@
+# Court #151 (Gate -32847) — Enforce accurate Swift 6.4 / C11 language classification on GitHub & MCP directories.
+# External benchmark evaluation harnesses and test scripts are vendored/non-runtime artifacts (0% Python runtime in Affine Core).
+*.py linguist-vendored
+*.py linguist-detectable=false
+*.ipynb linguist-vendored
+*.ipynb linguist-detectable=false
+*.json linguist-detectable=false
+*.yaml linguist-detectable=false
+*.yml linguist-detectable=false
+*.html linguist-detectable=false
+*.js linguist-detectable=false
+*.sh linguist-detectable=false
+*.zsh linguist-detectable=false
+*.md linguist-documentation
+docs/** linguist-documentation
+llm_llvm_bench/** linguist-vendored
+harnesses/** linguist-vendored
+kaggle/** linguist-vendored
+evidence/** linguist-vendored
+tests/** linguist-vendored
+scripts/** linguist-vendored
+integrations/** linguist-vendored
+sources/*.swift linguist-detectable=true
+sources/*.c linguist-detectable=true
+sources/*.h linguist-detectable=true

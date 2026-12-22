@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-label="Zero-Hold Packv2 Streaming and 64 KiB NATS Wire Pipeline">
+  <rect width="960" height="320" rx="14" fill="#07101f"/>
+  <text x="480" y="36" fill="#e2ecff" font-family="ui-monospace,Menlo,monospace" font-size="18" font-weight="700" text-anchor="middle">ZERO-HOLD STREAMING &amp; PLANETARY TURN PIPELINE (COURTS #131, #135, #136, #141)</text>
+
+  <rect x="30" y="74" width="205" height="175" rx="10" fill="#0f1e38" stroke="#38bdf8" stroke-width="2"/>
+  <text x="132" y="104" fill="#7dd3fc" font-family="ui-monospace,Menlo,monospace" font-size="13" font-weight="700" text-anchor="middle">1. SALIENT TURNS</text>
+  <text x="132" y="132" fill="#dbe7ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">32 B / Salient Turn</text>
+  <text x="132" y="156" fill="#9ec0ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">2,047 Turns = 64 KiB</text>
+  <text x="132" y="180" fill="#7ef7be" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" text-anchor="middle">70.2M turns/sec</text>
+  <text x="132" y="206" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">Zero-Fork Packv2</text>
+
+  <rect x="262" y="74" width="205" height="175" rx="10" fill="#0f1e38" stroke="#2ce09b" stroke-width="2"/>
+  <text x="364" y="104" fill="#7ef7be" font-family="ui-monospace,Menlo,monospace" font-size="13" font-weight="700" text-anchor="middle">2. NATS 64 KiB BUS</text>
+  <text x="364" y="132" fill="#dbe7ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">1:1 Disk-to-Wire Frame</text>
+  <text x="364" y="156" fill="#9ec0ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">0 JSON Serialization</text>
+  <text x="364" y="180" fill="#7ef7be" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" text-anchor="middle">112.2M turns/sec</text>
+  <text x="364" y="206" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">11/11 Edge Cells Synced</text>
+
+  <rect x="494" y="74" width="205" height="175" rx="10" fill="#0f1e38" stroke="#fbbf24" stroke-width="2"/>
+  <text x="596" y="104" fill="#fde68a" font-family="ui-monospace,Menlo,monospace" font-size="13" font-weight="700" text-anchor="middle">3. ZERO-HOLD DAX</text>
+  <text x="596" y="132" fill="#dbe7ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">16 KiB Page Window</text>
+  <text x="596" y="156" fill="#9ec0ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">MADV_DONTNEED Evict</text>
+  <text x="596" y="180" fill="#fde68a" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" text-anchor="middle">0 B Held At Rest</text>
+  <text x="596" y="206" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">Gate -32777 Enforced</text>
+
+  <rect x="726" y="74" width="205" height="175" rx="10" fill="#0f1e38" stroke="#a78bfa" stroke-width="2"/>
+  <text x="828" y="104" fill="#c4b5fd" font-family="ui-monospace,Menlo,monospace" font-size="13" font-weight="700" text-anchor="middle">4. VFS OCI + PLAY</text>
+  <text x="828" y="132" fill="#dbe7ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">HTTP 206 Byte-Range</text>
+  <text x="828" y="156" fill="#9ec0ff" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">/v2/ Docker &amp; Helm</text>
+  <text x="828" y="180" fill="#c4b5fd" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" text-anchor="middle">3-Surface Player</text>
+  <text x="828" y="206" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11" text-anchor="middle">Lima + iOS + Android</text>
+
+  <text x="480" y="294" fill="#8fa9d9" font-family="ui-monospace,Menlo,monospace" font-size="11.5" text-anchor="middle">11/11 European Prod Cells Monitored Live by 1,024 B STM affy fleet watch (Court #138 · 0 Leaked FDs)</text>
+</svg>

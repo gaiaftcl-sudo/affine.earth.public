@@ -1,0 +1,32 @@
+# Master Study & Court Ledger (`151` Architectural Courts · `132` Empirical Studies)
+
+This archive organizes all 151 deterministic verification courts and 132 empirical studies without cluttering the executive front door.
+
+## Latest Release Wave (`v1.0.3` — Courts `#137–#151` & Study `132`)
+* [Universal K8s, VFS OCI, .m8lf Worlds & 3-Surface Stage Player (Courts #137–#150)](./Universal-K8s-OCI-Multimodal-Worlds-And-Triad-Players-Courts-137-150.md)
+* **Court `#151` (`M8MarketingWikiImpactCourt.swift`, `-32845..-32848`):** Above-the-fold `verify-60sec.sh` & `/play/` funnel, SEO `docs/` mirror, zero-Python GitHub Linguist `.gitattributes` enforcement, and `HTTP 200` link/visual verification.
+
+## Core Substrate, Ontologies, Clinical, Materials & Security Pillars (`Courts #01–#136`)
+* [1. Zero-Float vQbit & M8 Substrate](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Architecture-Zero-Float-M8-Substrate)
+* [2. 10-SDK, MCP & 4-SQL Matrix](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/SDK-And-SQL-Master-Reference)
+* [3. 4-Locus Autopoiesis, RISC & Minis](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Cobot-4Locus-Autopoiesis-RISC-And-Minis)
+* [4. vQbit 3-Root WebDAV & iOS Drive](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Sovereign-vQbit-WebDAV-And-Live-Recovery)
+* [5. Sovereign STEP AP242 CAD & GD&T](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Sovereign-Zero-Float-CAD-STEP-AP242-And-GD-T-Engine)
+* [6. Civic Shield & ExploitBench-17](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Civic-Shield-ExploitBench17-And-ZeroDay-Defense)
+* [7. Study 135: OpenAI ATG Autopsy](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Study-135-OpenAI-ATG-vs-Affine-UUM8D)
+* [8. Y2K Float-Shear Playbook](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Y2K-Float-Shear-Remediation-Playbook)
+* [9. Global Evaluators (AA / Vals / AECI)](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL)
+* [10. 4K Video, 12-Stem & 3D Studio](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Zero-Float-4K-Video-12Stem-Loxi-And-3D-Studio)
+* [11. Industry Repo Forks: Before & After](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Industry-Fork-Benchmarks-Before-And-After)
+* [12. Universal Embodied Cobots](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Universal-Embodied-Cobots-Vehicles-Drones-Robotics-And-Humanoids)
+* [13. Unified affy CLI & Zed ACP v1](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix)
+* [14. ISO/IEC 21838-2 BFO, CCO & ODK Ontologies](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Ontology-Architecture-ISO21838-BFO-CCO-And-ODK-Standard)
+* [15. FDA 21 CFR Part 11 & eCTD Clinical Architecture](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/FDA-21CFR-Part11-eTMF-And-eCTD-Clinical-Trial-Architecture)
+* [16. Constructive Math Proofs vs. Lean Slop](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop)
+* [17. DOM_01..DOM_10 BFO/CCO Ontology & 100+ Studies](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/DOM-01-To-DOM-10-Zero-Loss-Ontology-And-100-Studies)
+* [18. Nine Sovereign Shields & Spindle Covenant](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Nine-Sovereign-Shields-Spindle-Covenant-And-LLVM-RedTeam)
+* [19. Universal Drop-to-Answer Oracle (Court #92)](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Universal-Drop-To-Answer-Validated-Reasoning-Oracle)
+* [20. Zero-Float Navier-Stokes CFD & B-Rep CAD (Court #93)](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Navier-Stokes-Zero-Float-CFD-And-BRep-CAD-Studio)
+* [21. Synchronous WebDAV Drop-to-Finish (Court #94)](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/WebDAV-Drop-To-Finish-Synchronous-Completion-Engine)
+* [22. Seed Linux OS for Drones, Robotics & Shared VMs (Court #100)](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Affine-Seed-Linux-OS-For-Drones-Robotics-SBCs-And-Shared-VM-Stacks)
+* [23. Corporate MoE Commercial SKUs & SOTP Valuation](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki/Corporate-MoE-Commercial-Markets-SKUs-And-Unit-Economics)
