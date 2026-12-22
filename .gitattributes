@@ -20,6 +20,6 @@ evidence/** linguist-vendored
 tests/** linguist-vendored
 scripts/** linguist-vendored
 integrations/** linguist-vendored
-sources/*.swift linguist-detectable=true
-sources/*.c linguist-detectable=true
-sources/*.h linguist-detectable=true
+Sources/*.swift linguist-detectable=true
+Sources/*.c linguist-detectable=true
+Sources/*.h linguist-detectable=true

@@ -72,7 +72,7 @@ helm install affine-fabric oci://affine.earth/charts/affine-k8s-fabric --version
 ```sh
 curl -fsS https://affine.earth/v1/chat/completions \
   -H "Content-Type: application/json" \
-  -d '{"model":"affine-earth/vqbit-m8-pro","messages":[{"role":"user","content":"Verify exact S4 rotor conservation."}]}'
+  -d '{"model":"affine-earth/vqbit-m8-s4:free","messages":[{"role":"user","content":"Verify exact S4 rotor conservation."}]}'
 ```
 * **Remote MCP Mathematical Verification Court:** `https://affine.earth/language-invariant/mcp`
 * **Universal Kubernetes Compatibility:** Works out of the box with `kubectl`, `helm`, `k9s`, `Lens Desktop`, `Rancher`, `Argo CD`, and `Azure Arc` / `AKS` (`RuntimeClass: affine-vcontainer` & `affine-vvm`).
