@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "affine-earth-domain-courts": {
+      "type": "http",
+      "url": "https://affine.earth/language-invariant/mcp"
+    }
+  }
+}

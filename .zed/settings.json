@@ -1,0 +1,19 @@
+{
+  "language_models": {
+    "openai": {
+      "api_url": "https://affine.earth/v1",
+      "available_models": [
+        {
+          "name": "affine-earth/vqbit-m8-s4:free",
+          "display_name": "Affine.Earth Free Zero-Float Commons (M8)",
+          "max_tokens": 32768
+        }
+      ]
+    }
+  },
+  "context_servers": {
+    "affine-earth-courts": {
+      "url": "https://affine.earth/language-invariant/mcp"
+    }
+  }
+}
