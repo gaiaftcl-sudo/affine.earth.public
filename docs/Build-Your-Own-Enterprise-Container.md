@@ -33,4 +33,15 @@ kubectl apply -f examples/01-actuarial-claims-reserve/deploy/k8s-deployment.yaml
 | [`examples/03-tactical-swap-sensor-fusion`](https://github.com/gaiaftcl-sudo/affine.earth.public/tree/main/examples/03-tactical-swap-sensor-fusion) | Defense Primes & Unmanned Systems | `705.6 MHz` Flicks `$S^4$` Cayley attitude/guidance fusion (`Residual == 0`, boots on `8.7 MiB` Cattle ISO) |
 | [`examples/04-sovereign-mcp-ledger-gateway`](https://github.com/gaiaftcl-sudo/affine.earth.public/tree/main/examples/04-sovereign-mcp-ledger-gateway) | Banks, Law Firms & Enterprise AI Teams | Double-entry accounting verifier (`sum(debits) == sum(credits)`) gating agent tool calls before DB commit |
 
-*Related:* [Home](./Home.md) · [Universal Kubernetes & OCI Fabric](./Universal-Kubernetes-And-OCI-Fabric.md) · [Actuarial & Clinical Auditability](./Actuarial-And-Clinical-Auditability.md)
+*Related:* [[Home|Home]] · [[Universal Kubernetes & OCI Fabric|Universal-Kubernetes-And-OCI-Fabric]] · [[Actuarial & Clinical Auditability|Actuarial-And-Clinical-Auditability]]
+
+## Zero-Install Cold-Laptop Verification (`< 10 Seconds`, `Court #156`)
+
+Even on a brand-new laptop with nothing installed except `git` and `cc`/`clang`:
+
+```sh
+git clone --depth 1 https://github.com/gaiaftcl-sudo/affine.earth.public.git
+cd affine.earth.public/examples/01-actuarial-claims-reserve && ./build-and-verify.sh
+```
+
+Every starter template compiles with `-mgeneral-regs-only` (or `-mno-sse -mno-mmx -mno-x87`), disassembles its own `.o` file to verify **`0` IEEE-754 floating-point opcodes**, and prints a **256-bit FIPS 180-4 `SHA256Exact` chained audit receipt** (`Court #155`). Optional SDK CLI installer: `curl -fsSL https://affine.earth/install-sdk.sh | sh`.
