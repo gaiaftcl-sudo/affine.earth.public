@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "a2a-2026.1",
+  "name": "affine-dom02-clinical-cobot",
+  "description": "Zero-float (ARITH_FLOAT_OPCODES=0) FDA 21 CFR Part 11 / GAMP 5 Renal Dosing Guard. Callable via A2A/MCP/AG-UI/OpenAI OR playable live as a 60Hz 3D Domain Game.",
+  "url": "https://affine.earth/domains/dom02-clinical/a2a",
+  "did": "did:web:affine.earth:domains:dom02-clinical",
+  "version": "1.0.3",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": true,
+    "stateTransitionHistory": true,
+    "statelessMcpEndpoint": "https://affine.earth/language-invariant/mcp",
+    "agUiEventStream": "https://affine.earth/domains/dom02-clinical/ag-ui/events",
+    "interactive3dDomainGame": "https://affine.earth/play/?cartridge=cobotfab"
+  },
+  "authentication": {
+    "schemes": [
+      "Bearer",
+      "Basic",
+      "DID-Auth"
+    ],
+    "scopedDelegationRequired": true
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain",
+    "audio/pcm;rate=48000;bits=16"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "application/vnd.affine.s4-receipt+json"
+  ]
+}

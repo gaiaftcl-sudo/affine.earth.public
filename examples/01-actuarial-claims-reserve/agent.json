@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "a2a-2026.1",
+  "name": "affine-dom01-actuarial-cobot",
+  "description": "Zero-float (ARITH_FLOAT_OPCODES=0) Actuarial Storm-Surge & Catastrophe Reserve Specialist. Callable via A2A/MCP/AG-UI/OpenAI OR playable live as a 60Hz 3D Domain Game.",
+  "url": "https://affine.earth/domains/dom01-actuarial/a2a",
+  "did": "did:web:affine.earth:domains:dom01-actuarial",
+  "version": "1.0.3",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": true,
+    "stateTransitionHistory": true,
+    "statelessMcpEndpoint": "https://affine.earth/language-invariant/mcp",
+    "agUiEventStream": "https://affine.earth/domains/dom01-actuarial/ag-ui/events",
+    "interactive3dDomainGame": "https://affine.earth/play/?cartridge=thames"
+  },
+  "authentication": {
+    "schemes": [
+      "Bearer",
+      "Basic",
+      "DID-Auth"
+    ],
+    "scopedDelegationRequired": true
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain",
+    "audio/pcm;rate=48000;bits=16"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "application/vnd.affine.s4-receipt+json"
+  ]
+}
