@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tactical-swap-fusion-cell
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: tactical-swap-fusion-cell
+  template:
+    metadata:
+      labels:
+        app: tactical-swap-fusion-cell
+    spec:
+      runtimeClassName: affine-vvm
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65534
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: cell
+          image: affine.earth/samples/tactical-swap:1.0.0
+          ports:
+            - containerPort: 8101
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            limits:
+              memory: "8Mi"
+              cpu: "250m"

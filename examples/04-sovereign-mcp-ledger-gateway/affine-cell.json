@@ -1,0 +1,33 @@
+{
+  "schema": "affine.sdk.container.v1",
+  "name": "sovereign-mcp-ledger-cell",
+  "version": "1.0.0",
+  "ociRepository": "affine.earth/samples/mcp-ledger",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "baseImage": "FROM_SCRATCH_ZERO_SHELL",
+  "compilerPolicy": {
+    "language": "c11-swift64-zerofloat",
+    "cFlags": [
+      "-std=c11",
+      "-O3",
+      "-mgeneral-regs-only"
+    ],
+    "verifyZeroFloatOpcodes": true,
+    "verifyZeroFoundation": true
+  },
+  "runtime": {
+    "kubernetesRuntimeClass": "affine-vcontainer",
+    "listenPort": 8102,
+    "healthzPath": "/healthz",
+    "memoryLimitMiB": 8,
+    "vrfRoutingTableId": 1045,
+    "privateGitAuditVault": {
+      "enabled": true,
+      "cipher": "VQZ2ENC1",
+      "coalesceTurnsPerPack": 2047
+    }
+  }
+}

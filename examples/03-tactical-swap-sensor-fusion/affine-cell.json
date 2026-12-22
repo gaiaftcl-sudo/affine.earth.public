@@ -1,0 +1,33 @@
+{
+  "schema": "affine.sdk.container.v1",
+  "name": "tactical-swap-fusion-cell",
+  "version": "1.0.0",
+  "ociRepository": "affine.earth/samples/tactical-swap",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "baseImage": "FROM_SCRATCH_ZERO_SHELL",
+  "compilerPolicy": {
+    "language": "c11-swift64-zerofloat",
+    "cFlags": [
+      "-std=c11",
+      "-O3",
+      "-mgeneral-regs-only"
+    ],
+    "verifyZeroFloatOpcodes": true,
+    "verifyZeroFoundation": true
+  },
+  "runtime": {
+    "kubernetesRuntimeClass": "affine-vvm",
+    "listenPort": 8101,
+    "healthzPath": "/healthz",
+    "memoryLimitMiB": 8,
+    "vrfRoutingTableId": 1044,
+    "privateGitAuditVault": {
+      "enabled": true,
+      "cipher": "VQZ2ENC1",
+      "coalesceTurnsPerPack": 2047
+    }
+  }
+}

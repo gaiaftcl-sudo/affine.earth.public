@@ -1,0 +1,5 @@
+{
+  "schema": "affine.m8inv.v1",
+  "table": "double-entry-mcp-v1",
+  "toleranceMinorUnits": 0
+}

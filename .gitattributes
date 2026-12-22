@@ -23,3 +23,6 @@ integrations/** linguist-vendored
 Sources/*.swift linguist-detectable=true
 Sources/*.c linguist-detectable=true
 Sources/*.h linguist-detectable=true
+
+examples/**/*.c linguist-detectable=true
+examples/**/*.swift linguist-detectable=true

@@ -1,0 +1,33 @@
+{
+  "schema": "affine.sdk.container.v1",
+  "name": "clinical-gamp5-dosing-cell",
+  "version": "1.0.0",
+  "ociRepository": "affine.earth/samples/clinical-gamp5",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "baseImage": "FROM_SCRATCH_ZERO_SHELL",
+  "compilerPolicy": {
+    "language": "c11-swift64-zerofloat",
+    "cFlags": [
+      "-std=c11",
+      "-O3",
+      "-mgeneral-regs-only"
+    ],
+    "verifyZeroFloatOpcodes": true,
+    "verifyZeroFoundation": true
+  },
+  "runtime": {
+    "kubernetesRuntimeClass": "affine-vvm",
+    "listenPort": 8100,
+    "healthzPath": "/healthz",
+    "memoryLimitMiB": 8,
+    "vrfRoutingTableId": 1043,
+    "privateGitAuditVault": {
+      "enabled": true,
+      "cipher": "VQZ2ENC1",
+      "coalesceTurnsPerPack": 2047
+    }
+  }
+}

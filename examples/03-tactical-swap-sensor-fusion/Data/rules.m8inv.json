@@ -1,0 +1,6 @@
+{
+  "schema": "affine.m8inv.v1",
+  "table": "s4-cayley-attitude-v1",
+  "flicksHz": 705600000,
+  "normResidualCap": 0
+}

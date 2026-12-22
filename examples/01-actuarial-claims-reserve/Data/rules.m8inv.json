@@ -1,0 +1,6 @@
+{
+  "schema": "affine.m8inv.v1",
+  "table": "naic-cat-hazard-v1",
+  "surgeBpsPerCm": 12,
+  "escalationBps": 7500
+}

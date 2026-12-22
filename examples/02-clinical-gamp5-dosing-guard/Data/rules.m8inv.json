@@ -1,0 +1,6 @@
+{
+  "schema": "affine.m8inv.v1",
+  "table": "fda-gamp5-renal-v1",
+  "hardStopEgfr": 15,
+  "fullDoseEgfr": 60
+}
