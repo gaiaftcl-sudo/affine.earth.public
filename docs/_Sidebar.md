@@ -2,6 +2,7 @@
 * **[[Home & 60-Sec Audit|Home]]**
 * **[Play World-0 Live](https://affine.earth/play/)**
 * **[[K8s Flick-Frame Team Weaver & Gotcha Guards (Courts #178–#186)|K8s-Flick-Frame-Team-Weaver-And-Gotcha-Guards]]**
+* **[[Ring-0 OS-AV, Clinical Trials & Production Apps (Courts #187–#189)|Ring0-OS-AV-Clinical-Trials-And-Production-Apps]]**
 * **[[Affine Workstation OS v1.1.0 ISO|Affine-Workstation-OS-Download-And-Install]]**
 * **[[Live Mac / Win11 / Cobot Wayland Skins (Court #172)|Permissive-Wayland-Wlroots-HarfBuzz-And-Live-Mac-Win11-Skinning]]**
 * **[[100 kHz Fusion MHD & Hard-RT OS (Court #171)|Fusion-And-Hard-Realtime-Control-OS]]**
@@ -24,7 +25,7 @@
 * [[Courts #137–#150 & Study 132 Summary|Universal-K8s-OCI-Multimodal-Worlds-And-Triad-Players-Courts-137-150]]
 * [[Global Evaluators & Leaderboards|Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL]]
 * [[How We Tested|How-We-Tested]]
-* [[Master Study & Court Ledger (186 Courts)|Master-Study-And-Court-Ledger]]
+* [[Master Study & Court Ledger (189 Courts)|Master-Study-And-Court-Ledger]]
 
 ### Drop-In Integration
 * **[[Build Your Own Container in 5 Min|Build-Your-Own-Enterprise-Container]]**
