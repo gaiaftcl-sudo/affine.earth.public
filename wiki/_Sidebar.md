@@ -1,44 +1,30 @@
-## Affine.Earth OS
+### Start Here
+* **[[Home & 60-Sec Audit|Home]]**
+* **[Play World-0 Live](https://affine.earth/play/)**
+* **[Watch LLVM TED Keynote (1080p60)](https://affine.earth/play/ted-keynote.html)**
+* **[[Affine Workstation OS v1.1.0 ISO|Affine-Workstation-OS-Download-And-Install]]**
+* **[[Category Thesis & 6-Market TAM|Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]]**
+* **[[File Managers & Visual Workflows|Complete-Visual-Workflows-And-File-Managers-Showcase]]**
 
-### Story
-- [**Home**](Home)
-- [**What is Affine.Earth OS**](What-Is-Affine-Earth-OS)
-- [**How we tested**](How-We-Tested)
-- [**In action**](In-Action)
-- [**Results & Scores**](Results-And-Scores)
-- [**Humanity’s Last Exam**](Humanitys-Last-Exam-Live)
-  - Local drills **3/3** · `official_hle_accuracy=null` · `HF_TOKEN` absent · `hle_local_20260721T104720Z`
-- [**ARC Prize Kaggle Live**](ARC-Prize-Kaggle-Live)
-  - Local suite **WIN** · probe **0.12** · next = **notebook** after **23:57Z UTC** · `airgap-notebooks/arc-agi-3`
-- [**ARC Prize ARC-AGI-2 Live**](ARC-Prize-AGI-2-Kaggle-Live)
-  - Local eval **172/172** · probe **0.00** · next = **notebook** after **23:57Z UTC** · `airgap-notebooks/arc-agi-2`
-- [**Kaggle ARC top-score formats**](Kaggle-ARC-Top-Score-Formats)
-- [**Kaggle ARC notebook submit**](Kaggle-ARC-Notebook-Submit)
-  - Notebooks-only · wait ≈ **23:57Z UTC** · lock kept
-- [**Exam language-game invariants**](Language-Games-Exam-Invariants)
-  - [Exam miss → reinject → closure](Exam-Miss-Reinjection-Loop)
-  - [ARC-AGI-2 language game](Language-Games-ARC-AGI-2)
-  - [ARC UI audit orchestrator](ARC-UI-Audit-Orchestrator)
-  - [ARC-AGI-3 language game](Language-Games-ARC-AGI-3)
-  - [HLE language game](Language-Games-HLE)
-- [**AGI agent execution**](AGI-Agent-Execution)
-- [**Create account (once)**](Create-Account-Signup)
+### Industry Solutions
+* [[Defense & Tactical SWaP|Defense-And-Tactical-SWaP-Overview]]
+* [[Actuarial, Finance & GAMP 5|Actuarial-And-Clinical-Auditability]]
+* [[Kubernetes, AKS & OCI Fabric|Universal-Kubernetes-And-OCI-Fabric]]
+* [[Multimodal LLVM & Cobot Worlds|Multimodal-LLVM-And-Cobot-Worlds]]
+* **[[Universal 8-Domain LLVM MoE & Red-Team|Universal-8-Domain-LLVM-MoE-And-RedTeam-Architecture]]**
 
-### Reference
-- [Hardest Tests](Hardest-Tests)
-- [Getting Started](Getting-Started)
-- [FAQ](FAQ)
-- [Reports & Artifacts](Reports-And-Artifacts)
-- [Human Test Bank](Human-Verifiable-Test-Bank-and-Answers)
-- [Live Leaderboard](Live-Leaderboard) *(baseline demoted)*
-- [Upstream frameworks](Upstream-Frameworks)
+### Verified Benchmark Receipts
+* **[[Study 134: R/Python/SAS & Softmax-Free AI (Courts #168–#170)|Study-134-Recompiling-R-Python-SAS-And-Replacing-AI-Softmax-Without-Floats]]**
+* **[[Study 133: Self-Hosting LLVM MoE Coding Agent (Court #167)|Study-133-Long-Horizon-LLVM-MoE-Coding-Agent-Building-Affine-Workstation-OS]]**
+* [[Courts #137–#150 & Study 132 Summary|Universal-K8s-OCI-Multimodal-Worlds-And-Triad-Players-Courts-137-150]]
+* [[Global Evaluators & Leaderboards|Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL]]
+* [[How We Tested|How-We-Tested]]
+* [[Master Study & Court Ledger (170 Courts)|Master-Study-And-Court-Ledger]]
 
-### ATC / OpenUSD
-- [**ATC live map (FR24-class)**](ATC-OpenUSD-Airport-App)
-  - Dark map · yellow heading sprites · live ADS-B · KJFK/EGLL zoom
-
-### Deprecated / slim
-- [Capabilities → OS page](Capabilities)
-- [Open AGI Frameworks → Agents](Open-AGI-Frameworks)
-- [Examples Cookbook](Examples-Cookbook)
-- [Third-Party Harness Reproduction](Third-Party-Harness-Reproduction)
+### Drop-In Integration
+* **[[Build Your Own Container in 5 Min|Build-Your-Own-Enterprise-Container]]**
+* [[Mount Live WebDAV Drive|HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone]]
+* [[10-SDK, MCP & 4-SQL Matrix|SDK-And-SQL-Master-Reference]]
+* [[Unified affy CLI & Zed ACP|Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix]]
+* [[Proposed Safety Standards (ASC-1.0)|Proposed-Cobot-And-AGI-Safety-Standards]]
+* [[Fault Gate Troubleshooting|Fault-Gate-Troubleshooting]]
