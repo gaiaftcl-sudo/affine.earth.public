@@ -3,6 +3,7 @@
 * **[Play World-0 Live](https://affine.earth/play/)**
 * **[Watch LLVM TED Keynote (1080p60)](https://affine.earth/play/ted-keynote.html)**
 * **[[Affine Workstation OS v1.1.0 ISO|Affine-Workstation-OS-Download-And-Install]]**
+* **[[Live Mac / Win11 / Cobot Wayland Skins (Court #172)|Permissive-Wayland-Wlroots-HarfBuzz-And-Live-Mac-Win11-Skinning]]**
 * **[[Category Thesis & 6-Market TAM|Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]]**
 * **[[File Managers & Visual Workflows|Complete-Visual-Workflows-And-File-Managers-Showcase]]**
 
