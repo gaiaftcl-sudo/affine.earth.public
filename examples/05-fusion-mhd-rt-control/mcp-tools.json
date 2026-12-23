@@ -1,0 +1,17 @@
+{
+  "mcpProtocolVersion": "2026-07-28",
+  "court": 171,
+  "server": "affine-fusion-mhd-rt-control",
+  "tools": [
+    {
+      "name": "fusion_verify_zero_div_b_lattice",
+      "description": "Verify exact discrete exterior-calculus magnetic flux conservation (sum div(B) === 0 uWb) across an N x N poloidal lattice.",
+      "traps": [-32911]
+    },
+    {
+      "name": "fusion_step_100khz_control_quantum",
+      "description": "Execute one 7,056-Flick (10.0 us) zero-float PF coil control quantum with Slot-7 VDE, q95 >= 2.0, Greenwald < 95%, and coil dI/dt slew verification.",
+      "traps": [-32912, -32913, -32914]
+    }
+  ]
+}

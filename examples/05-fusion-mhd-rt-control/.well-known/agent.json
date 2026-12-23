@@ -1,0 +1,21 @@
+{
+  "name": "affine-fusion-mhd-rt-control",
+  "version": "1.1.2",
+  "protocol": "A2A-2026-v1",
+  "court": 171,
+  "description": "Zero-Float 100 kHz (7,056-Flick) Fusion MHD Equilibrium & Superconducting PF Coil Controller with Slot-7 Shattered-Pellet Quench Safety Gate.",
+  "url": "https://affine.earth/v1/mcp",
+  "capabilities": {
+    "zeroFloatHardwareEnforced": true,
+    "tickPeriodFlicks": 7056,
+    "tickFrequencyHz": 100000,
+    "divBZeroMonopoleLaw": true,
+    "s4RotationalTransformWitness": true,
+    "slot7DeterministicPelletQuench": true
+  },
+  "skills": [
+    { "id": "fusion.verify_zero_div_b", "name": "Verify Discrete div(B) === 0 Lattice" },
+    { "id": "fusion.step_100khz_quantum", "name": "Step 10.0 us PF Coil Control Quantum" },
+    { "id": "fusion.audit_vde_quench", "name": "Verify Slot-7 VDE Wall-Clearance & Pellet Quench" }
+  ]
+}

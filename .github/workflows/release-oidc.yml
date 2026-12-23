@@ -138,7 +138,7 @@ jobs:
         id: nuget-oidc
         uses: NuGet/login@v1
         with:
-          user: gaiaftcl-sudo
+          user: affine
       - name: Pack & push .nupkg via OIDC
         working-directory: sdk-dotnet
         run: |

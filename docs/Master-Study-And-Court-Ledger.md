@@ -1,13 +1,14 @@
-# Master Study & Court Ledger (`170` Architectural Courts · `134` Empirical Studies)
+# Master Study & Court Ledger (`172` Architectural Courts · `134` Empirical Studies)
 
-This archive organizes all 170 deterministic verification courts and 134 empirical studies without cluttering the executive front door.
+This archive organizes all 172 deterministic verification courts and 134 empirical studies without cluttering the executive front door.
 
-## Latest Release Wave (`v1.1.0-sovereign-workstation-os` — Courts `#154–#170` & Studies `133–134`)
+## Latest Release Wave (`v1.1.2-complete-172courts-fusion-rt-os` — Courts `#154–#172` & Studies `133–134`)
 * **Courts `#154–#157` (`-32857..-32866`):** Real zero-float `world0_core.wasm` + `11/11` European edge `SHA256Exact` lockstep, `RFC 9421` edge guard, cold-laptop `< 10s` audit + dual-ABI Android (`arm64-v8a`/`x86_64`, `fp=0`), and explicit workstation lifecycle hygiene (`0` `KeepAlive` LaunchAgents).
 * **[[Courts #158–#162: Affine Workstation OS v1.1.0 Dual-Arch ISO (-32867..-32881)|Affine-Workstation-OS-Download-And-Install]]:** `affy-devd`, `affy-kms-compositor`, `affy-alsad`, `affy-portald`, atomic A/B `dm-verity` updater, KVM `vVM` legacy window diode, and clean-room `ARM64` + `x86_64` persistent-vault QEMU boot proof (`12.25 MiB` ISO).
 * **[[Courts #163–#166: Universal 8-Domain LLVM Jump-Table MoE & Inline Red-Team Spine (-32882..-32893)|Universal-8-Domain-LLVM-MoE-And-RedTeam-Architecture]]:** 64-slot constant jump-table MoE across all 8 domains (`0xFF`), every-frame & every-sound Red-Team inspection (`64,800`-frame / `51.84M`-sample movie kernel + live zero-float LLVM TED Keynote).
 * **[[Court #167 & Study 133: Self-Hosting LLVM MoE Coding Agent (-32894..-32898)|Study-133-Long-Horizon-LLVM-MoE-Coding-Agent-Building-Affine-Workstation-OS]]:** 5-Epoch Workstation UI OS closure (`0x001F`), direct AArch64 `.text` machine-word FP/SIMD scanner, 5/5 adversarial fault interceptions, `24 KiB` bounded STM.
 * **[[Courts #168–#170 & Study 134: AffineCLib, affy distro-pipe, AffineBLAS & Softmax-Free AI (-32899..-32910)|Study-134-Recompiling-R-Python-SAS-And-Replacing-AI-Softmax-Without-Floats]]:** Multiarch zero-float POSIX `AffineCLib` (`arm64`/`x86_64`/`wasm32`, `0` FP/`0` SIMD/`0` softfloat), `affy distro-pipe`, Kulisch `Int128` + Bareiss exact `5×5` Hilbert & SAS `PROC REG` solver, Exact Rational Simplex Softmax replacement (`-32908` OOD abstention), and `10,000`-step `$S^4$` Rotor norm conservation.
+* **[[Court #171: Ring-0 100 kHz Fusion MHD Confinement Daemon, 3D Tokamak Cartridge & Starter #05 (-32911..-32914)|Fusion-And-Hard-Realtime-Control-OS]]:** `affy-rt-fusiond` `7,056`-Flick (`10.0 µs`) RT control loop, `1,000,000` sustained ticks in `0.031 s`, `div(B) === 0 µWb`, Slot-7 Shattered-Pellet Quench (`0x04`), live 3D Tokamak cartridge on `/play/`, and runnable `examples/05-fusion-mhd-rt-control/`.
 * **[[Court #172: Permissive MIT wlroots-pixman + Xwayland -shm + HarfBuzz/FreeType-FTL/fcft + Live Mac/Win11/Cobot Skinning (-32915..-32918)|Permissive-Wayland-Wlroots-HarfBuzz-And-Live-Mac-Win11-Skinning]]:** 100% permissive C11 Wayland + Rootless X11 windowing stack, 25-language integer shaping, `0` copyleft/proprietary hits, `1`-frame (`4.0 ms`) `affy desktop skin mac | win11 | cobot` hot-swap, terminal `Ctrl+C` `SIGINT` protection, and 3 live `1920×1080` `Court #164` SWAR Red-Team verified frames.
 
 ## Prior Release Wave (`v1.0.3` — Courts `#137–#151` & Study `132`)
