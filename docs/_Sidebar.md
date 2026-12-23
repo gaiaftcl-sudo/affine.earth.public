@@ -7,6 +7,7 @@
 * **[[100 kHz Fusion MHD & Hard-RT OS (Court #171)|Fusion-And-Hard-Realtime-Control-OS]]**
 * **[[Polyglot JVM, .NET, Rosetta & Mac Apps (Courts #173–#174)|Polyglot-JVM-DotNet-Rosetta-And-Mac-Apps]]**
 * **[[Apple Transition Pattern & affy-oahd 16K (Court #175)|Apple-Transition-Pattern-And-Affy-Oahd-16K]]**
+* **[[FOT Public-Flourishing Law & .dmg/.app/.exe (Courts #176–#177)|FOT-Public-Flourishing-Law-And-Dmg-Exe-Support]]**
 * **[[Category Thesis & 6-Market TAM|Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]]**
 * **[[File Managers & Visual Workflows|Complete-Visual-Workflows-And-File-Managers-Showcase]]**
 
@@ -23,7 +24,7 @@
 * [[Courts #137–#150 & Study 132 Summary|Universal-K8s-OCI-Multimodal-Worlds-And-Triad-Players-Courts-137-150]]
 * [[Global Evaluators & Leaderboards|Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL]]
 * [[How We Tested|How-We-Tested]]
-* [[Master Study & Court Ledger (175 Courts)|Master-Study-And-Court-Ledger]]
+* [[Master Study & Court Ledger (177 Courts)|Master-Study-And-Court-Ledger]]
 
 ### Drop-In Integration
 * **[[Build Your Own Container in 5 Min|Build-Your-Own-Enterprise-Container]]**
