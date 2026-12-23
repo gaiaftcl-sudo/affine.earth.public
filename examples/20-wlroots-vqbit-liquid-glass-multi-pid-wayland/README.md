@@ -1,0 +1,2 @@
+# Starter #20 — Standard Distro `wlroots` (`MIT`) Wayland + `Xwayland`, `vQbit` Zero-GPU Display, 6-Pass Liquid Glass & Multi-PID Native Apps (`Courts #215–#219`, `-33069..-33086`)
+Verifies 3-pass 16-tap integer Gaussian frosted glass, `vQbit` `16×16` L1D `AMB-64` zero-GPU display driver, MIT `wlroots` (`-Drenderers=[]`) + `Xwayland :0` distro compatibility (`0` GLES2/Vulkan, `0` FreeType/Ubuntu taint), and responsive multi-PID native Wayland client binaries.

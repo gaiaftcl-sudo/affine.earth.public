@@ -1,0 +1,2 @@
+# Starter #19 — Parallels-Class Mac Coherence, Non-Destructive UEFI Dual-Boot & Orphaned 2012–2020 Intel Mac T2 Rescue (`Courts #212–#214`, `-33059..-33068`)
+Verifies `vsock:7057` floating Coherence privacy (`-33059`), non-destructive EFI Boot Manager preservation (`-33061`), Apple Silicon bare-metal flash interlock (`-33063`), zero Apple Broadcom Wi-Fi blobs in public ISOs (`-33065`), and pure integer `applesmc-t2` fan control.
