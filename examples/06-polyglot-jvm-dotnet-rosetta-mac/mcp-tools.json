@@ -1,0 +1,20 @@
+{
+  "tools": [
+    {
+      "name": "affy_jvm_aot",
+      "description": "Rewrite JVM float/double bytecodes onto exact Int128 Q32.32 and compile via GraalVM LLVM AOT against AffineCLib (0 RWX JIT pages)."
+    },
+    {
+      "name": "affy_dotnet_aot",
+      "description": "Rewrite .NET CIL float32/float64 instructions onto System.Decimal / Int128 Q32.32 and compile via MIT .NET NativeAOT (clang -mgeneral-regs-only)."
+    },
+    {
+      "name": "affy_rosetta_lift",
+      "description": "Lift zero-float x86_64 <-> arm64 ELF64 binaries to LLVM IR at VFS OCI pull time with Slot-7 SHA256Exact cross-ISA parity verification."
+    },
+    {
+      "name": "affy_mac_retarget",
+      "description": "Execute Swift/C/Cocoa Mac apps natively on wlroots-pixman (SKIN_MACOS_AQUA), route Apple Silicon macOS .app bundles via legal VZVirtualMachine diode, or isolate generic PC Mach-O in Ring-2 vVM."
+    }
+  ]
+}
