@@ -1,0 +1,132 @@
+{
+  "schema": "AFFINE_DOM55_WASM32_BENCH_V1",
+  "platform": "wasm32_webtv_portal",
+  "binary_bytes": 1186,
+  "cold_init_us": 152,
+  "wasm_fp_opcodes": 0,
+  "gpu_watts": 0,
+  "fp_opcodes": 0,
+  "games": [
+    {
+      "game": "SuperTuxKart",
+      "elapsed_flicks": 443704,
+      "flicks_per_frame": 246,
+      "final_x": -170278,
+      "final_y": 3570,
+      "amb128": "amb128:5ba3a46d1eed6162fda3bf60cb5a3100",
+      "frame_1800_hash": "0xcacec3525fd60e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Xonotic",
+      "elapsed_flicks": 406014,
+      "flicks_per_frame": 225,
+      "final_x": 93428,
+      "final_y": -55607,
+      "amb128": "amb128:4817e74495bf266e6e4694efb3076489",
+      "frame_1800_hash": "0xab4cf89e52280e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Freedoom",
+      "elapsed_flicks": 299439,
+      "flicks_per_frame": 166,
+      "final_x": 25913,
+      "final_y": 10732,
+      "amb128": "amb128:88788d3f815bb13d4dc496dd1cea1e0d",
+      "frame_1800_hash": "0x1246236dccd70e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Luanti",
+      "elapsed_flicks": 295852,
+      "flicks_per_frame": 164,
+      "final_x": -88415,
+      "final_y": 155861,
+      "amb128": "amb128:fa8a29abeb49e158e530231735004208",
+      "frame_1800_hash": "0x8e5a572e42a80e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "OpenTTD",
+      "elapsed_flicks": 297234,
+      "flicks_per_frame": 165,
+      "final_x": 177891,
+      "final_y": -29410,
+      "amb128": "amb128:8dc02d6dc17f6345aef13e7d7a104615",
+      "frame_1800_hash": "0x2773b9909fbf0e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Wesnoth",
+      "elapsed_flicks": 293794,
+      "flicks_per_frame": 163,
+      "final_x": -52024,
+      "final_y": -17245,
+      "amb128": "amb128:e28f9cee20f02275560056d37a241470",
+      "frame_1800_hash": "0x6595cb82376e0e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Veloren",
+      "elapsed_flicks": 294000,
+      "flicks_per_frame": 163,
+      "final_x": -155844,
+      "final_y": 69650,
+      "amb128": "amb128:232cdc6318429d45023a36b4b2df001c",
+      "frame_1800_hash": "0x10055cd94c120e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "OpenMW",
+      "elapsed_flicks": 343980,
+      "flicks_per_frame": 191,
+      "final_x": 197130,
+      "final_y": -104222,
+      "amb128": "amb128:2b760be74723838c2e97e5c8f2c79ad3",
+      "frame_1800_hash": "0xc3ced0a149d30e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Unvanquished",
+      "elapsed_flicks": 299439,
+      "flicks_per_frame": 166,
+      "final_x": -106572,
+      "final_y": 160990,
+      "amb128": "amb128:60ceada7313ac2628ed1833f3955c251",
+      "frame_1800_hash": "0x7b6a7183e7860e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Sauerbraten",
+      "elapsed_flicks": 355063,
+      "flicks_per_frame": 197,
+      "final_x": -43561,
+      "final_y": -338551,
+      "amb128": "amb128:4d4ad6ee6535570f0867d4c78af134f4",
+      "frame_1800_hash": "0xf8de935127aa0e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "uHexen2-GZDoom",
+      "elapsed_flicks": 299703,
+      "flicks_per_frame": 166,
+      "final_x": -186852,
+      "final_y": 320059,
+      "amb128": "amb128:d5a1936a05a6a0de314efcf5698f8f56",
+      "frame_1800_hash": "0x8b8a55e9c13d0e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    }
+  ]
+}
