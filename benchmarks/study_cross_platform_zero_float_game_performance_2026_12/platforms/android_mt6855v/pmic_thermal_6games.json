@@ -1,0 +1,98 @@
+{
+  "schema": "AFFINE_DOM55_GAME_BENCH_V1",
+  "ticks": 10000,
+  "frames": 1800,
+  "gpu_watts": 0,
+  "fp_opcodes": 0,
+  "games": [
+    {
+      "game": "SuperTuxKart",
+      "elapsed_flicks": 1569960,
+      "flicks_per_frame": 872,
+      "throughput_fps_x100": 80898876,
+      "final_x": -170278,
+      "final_y": 3570,
+      "amb128": "amb128:5ba3a46d1eed6162fda3bf60cb5a3100",
+      "frame_1800_hash": "0xcacec3525fd60e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Xonotic",
+      "elapsed_flicks": 1836080,
+      "flicks_per_frame": 1020,
+      "throughput_fps_x100": 69173456,
+      "final_x": 93428,
+      "final_y": -55607,
+      "amb128": "amb128:4817e74495bf266e6e4694efb3076489",
+      "frame_1800_hash": "0xab4cf89e52280e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Freedoom",
+      "elapsed_flicks": 1896002,
+      "flicks_per_frame": 1053,
+      "throughput_fps_x100": 66987271,
+      "final_x": 25913,
+      "final_y": 10732,
+      "amb128": "amb128:88788d3f815bb13d4dc496dd1cea1e0d",
+      "frame_1800_hash": "0x1246236dccd70e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Luanti",
+      "elapsed_flicks": 1936818,
+      "flicks_per_frame": 1076,
+      "throughput_fps_x100": 65575598,
+      "final_x": -88415,
+      "final_y": 155861,
+      "amb128": "amb128:fa8a29abeb49e158e530231735004208",
+      "frame_1800_hash": "0x8e5a572e42a80e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "OpenTTD",
+      "elapsed_flicks": 1878470,
+      "flicks_per_frame": 1043,
+      "throughput_fps_x100": 67612471,
+      "final_x": 177891,
+      "final_y": -29410,
+      "amb128": "amb128:8dc02d6dc17f6345aef13e7d7a104615",
+      "frame_1800_hash": "0x2773b9909fbf0e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    },
+    {
+      "game": "Wesnoth",
+      "elapsed_flicks": 1379448,
+      "flicks_per_frame": 766,
+      "throughput_fps_x100": 92071611,
+      "final_x": -52024,
+      "final_y": -17245,
+      "amb128": "amb128:e28f9cee20f02275560056d37a241470",
+      "frame_1800_hash": "0x6595cb82376e0e2a",
+      "gpu_watts": 0,
+      "fp_opcodes": 0
+    }
+  ],
+  "unit_id": "MT6855V-UNIT-A",
+  "soc": "MediaTek Dimensity 7020 (MT6855V/AZA)",
+  "pmic_before": {
+    "voltage_uv": 4456000,
+    "current_ua": 0,
+    "power_uw": 0,
+    "thermal_mc": 25000,
+    "battery_pct": 100
+  },
+  "pmic_after": {
+    "voltage_uv": 4455000,
+    "current_ua": 600,
+    "power_uw": 2673,
+    "thermal_mc": 25000,
+    "battery_pct": 100
+  },
+  "thermal_delta_mc": 0
+}
